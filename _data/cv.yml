@@ -466,12 +466,12 @@ teaching:
   dept_ja: 鮮文大学校 言論広告学部
   dept_zh: 鲜文大学 新闻广告学部
 awards:
-- field: 교육·연구
+- field: 논문
   year: '2026'
   text: 2026년 홍콩 TOP FACULTY AWARD (Top Faculty Paper Award, International Conference on AI, Technology & Emerging Media, AI-TEM 2026, 홍콩침례대학교)
-  field_en: Education & Research
-  field_ja: 教育・研究
-  field_zh: 教学与研究
+  field_en: Paper
+  field_ja: 論文
+  field_zh: 论文
   text_en: 2026 Top Faculty Award, Hong Kong (Top Faculty Paper Award, International Conference on AI, Technology & Emerging Media, AI-TEM 2026, Hong Kong Baptist University)
   text_ja: 2026年 香港 TOP FACULTY AWARD(Top Faculty Paper Award、International Conference on AI, Technology & Emerging Media、AI-TEM 2026、香港バプテスト大学)
   text_zh: 2026年 香港 TOP FACULTY AWARD(Top Faculty Paper Award,International Conference on AI, Technology & Emerging Media,AI-TEM 2026,香港浸会大学)
