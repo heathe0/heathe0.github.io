@@ -2,6 +2,6 @@ page_mismatch: []
 scholar_unmatched: []
 cv_only: []
 status:
-  kci: skipped/failed
+  kci: ok
   scholar: skipped/failed
   run: '2026-12-05'

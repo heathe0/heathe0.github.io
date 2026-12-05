@@ -40,7 +40,7 @@ articles:
   kci_id: ART002161296
   kci_cites: 54
   doi: 10.20879/kjjcs.2016.60.5.013
-  title_en: 'Automated Time Series Content Analysis with News Big Data Analytics: Analyzing Sources and Quotes in One Million News Articles for 26 Years'
+  title_en: 'Automated Time Series Content Analysis with News Big Data Analytics : Analyzing Sources and Quotes in One Million News Articles for 26 Years'
   title_en_source: KCI
   role_label: 단독저자
   gs_cites: 47
@@ -87,7 +87,7 @@ articles:
   lang: ko
   kci_id: ART002090283
   kci_cites: 34
-  title_en: 'Natural Language Processing of News Articles: A Case of ‘NewsSource beta’'
+  title_en: 'Natural Language Processing of News Articles: A Case of ‘NewsSource beta'
   title_en_source: KCI
   role_label: 단독저자
   gs_cites: 36
@@ -247,7 +247,7 @@ articles:
   kci_id: ART003178887
   kci_cites: 2
   doi: 10.20879/kjjcs.2025.69.1.004
-  title_en: 'Analyzing Synchronized Fragmentation in Korean Media: Using the Ranked Fragmentation Index of News Sources'
+  title_en: 'Analyzing Synchronized Fragmentation in Korean Media : Using the Ranked Fragmentation Index of News Sources'
   title_en_source: KCI
   role_label: 단독저자
   gs_cites: 0
@@ -327,7 +327,7 @@ articles:
   lang: ko
   kci_id: ART003032744
   kci_cites: 3
-  title_en: 'Topology of Media Bias: Fat-Tailed Distribution as Universal Distribution of Quotation by Analyzing News Source Networks with 16.5 Million Articles'
+  title_en: 'Topology of Media Bias : Fat-Tailed Distribution as Universal Distribution of Quotation by Analyzing News Source Networks with 16.5 Million Articles'
   title_en_source: KCI
   role_label: 단독저자
   gs_cites: 2
@@ -420,7 +420,7 @@ articles:
   lang: ko
   kci_id: ART002935279
   kci_cites: 1
-  title_en: 'The Four Principles of Media Blockchain Business Models: Case Studies of the Press'
+  title_en: 'The Four Principles of Media Blockchain Business Models : Case Studies of the Press'
   title_en_source: KCI
   role_label: 제1저자
   gs_cites: 1
@@ -489,7 +489,7 @@ articles:
   lang: ko
   kci_id: ART002831246
   kci_cites: 15
-  title_en: 'Industrialization, Financialization, and Startupization of the Korean Wave: New Big Data Analysis of Hallyu and K-POP for 21 Years'
+  title_en: Industrialization, Financialization, and Startupization of the Korean Wave New Big Data Analysis of Hallyu and K-POP for 21 Years
   title_en_source: KCI
   role_label: 제1저자
   gs_cites: 8
@@ -571,7 +571,7 @@ articles:
   kci_id: ART002645007
   kci_cites: 12
   doi: 10.22174/jcr.2020.57.4.55
-  title_en: 'Artificial Intelligence and Informational Governmentality: Critics on Algorithmic Governmentality Studies'
+  title_en: 'Artificial Intelligence and Inforatmational Governmentality: Critics on Algorithmic Governmentality Studies'
   title_en_source: KCI
   role_label: 단독저자
   gs_cites: 5
@@ -616,7 +616,7 @@ articles:
   kci_id: ART002459366
   kci_cites: 5
   doi: 10.20879/kjjcs.2019.63.2.006
-  title_en: 'Informational Governmentality as a Market Liberal Government: A Genealogical Analysis of Startup Discourse'
+  title_en: Informational governmentality as a market liberal government A genealogical analysis of startup discourse
   title_en_source: KCI
   role_label: 단독저자
   gs_cites: 4
@@ -664,7 +664,7 @@ articles:
   kci_id: ART002383963
   kci_cites: 3
   doi: 10.20879/ct.2018.14.3.005
-  title_en: A News Sentence Network Analysis Algorithm Based on Similarity, Cooccurrence, and News Sources
+  title_en: A news sentence network analysis algorithm based on similarity, cooccurrence, and news sources
   title_en_source: KCI
   role_label: 제1저자
   gs_cites: 0
@@ -827,7 +827,7 @@ articles:
   lang: ko
   kci_id: ART001929438
   kci_cites: 3
-  title_en: A News Visualization Based on an Algorithm by Journalistic Values
+  title_en: A news visualization based on an algorithm by journalistic values
   title_en_source: KCI
   role_label: 제1저자
   gs_cites: 3
@@ -849,7 +849,7 @@ articles:
   lang: ko
   kci_id: ART001913486
   kci_cites: 0
-  title_en: 'Representation of Governmental Mechanism in Computer Games: A Case of <Romance of Three Kingdoms>'
+  title_en: 'Representation of governmental mechanism in computer games: a case of <Romance of three kingdoms>'
   title_en_source: KCI
   role_label: 제1저자
   gs_cites: 0
@@ -871,7 +871,7 @@ articles:
   lang: ko
   kci_id: ART001900245
   kci_cites: 3
-  title_en: The General Mass Media System Theory Based on Theories of Habermas, Luhmann, Deleuze, Guattari, and Derrida
+  title_en: The General Mass Media System Theory Based on Theories of Habermas, Luhmann, Delueze, Guattari, and Derrida
   title_en_source: KCI
   role_label: 단독저자
   gs_cites: 2
@@ -935,7 +935,7 @@ articles:
   lang: ko
   kci_id: ART001501204
   kci_cites: 9
-  title_en: 'Online Science Shop: An Improved Participatory Model for Social Science and Technology'
+  title_en: 'Online Science Shop: an Improved Participatory Model for Social Science and Technology'
   title_en_source: KCI
   role_label: 제1저자
   gs_cites: 5
@@ -2060,5 +2060,5 @@ conferences:
   gs_cites: null
   in_scholar: false
 sources:
-  kci: null
+  kci: '2026-12-05'
   scholar: '2026-12-05'
