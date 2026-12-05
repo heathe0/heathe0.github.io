@@ -1,0 +1,822 @@
+# 발표·강연·보고서·기고 번역 (scripts/seed/build_tr_items.py 가 생성)
+c001:
+  en: 'The Value of News Content in the AI Era and Strategies for Publishers'' Copyright Business. Seoul: Ruby Hall, FKI Tower, Yeouido.'
+  ja: AI時代のニュースコンテンツの価値と報道機関の著作権事業の推進方策. ソウル:汝矣島 FKIタワー ルビーホール.
+  zh: 人工智能时代新闻内容的价值与媒体著作权业务推进方案. 首尔:汝矣岛FKI大厦红宝石厅.
+c002:
+  en: 'Journalism AX Strategy. Fall Regular Conference, Cybercommunication Academic Society. Seoul: Hanyang University.'
+  ja: ジャーナリズムAX戦略. 사이버커뮤니케이션학회 秋季定期学術大会. ソウル:漢陽大學校.
+  zh: 新闻业AX战略. 사이버커뮤니케이션학회 秋季学术年会. 首尔:漢陽大學校.
+c005:
+  en: 'AI Collective Agreement Guidelines for News Organizations from a Labor Perspective for Journalism''s AI Transition. Fall Regular Conference, Korean Association for Communication and Information Studies. Seoul: Yonsei University.'
+  ja: ジャーナリズムのAI転換に向けた労働の観点からの報道機関AI団体協約ガイドライン. 한국언론정보학회 秋季定期学術大会。ソウル:延世大学校.
+  zh: 面向新闻业人工智能转型的劳动视角媒体人工智能集体协议指南. 한국언론정보학회 秋季学术年会。首尔:延世大学.
+c006:
+  en: 'Normalizing Degree Centrality for Time-Series Analysis of News Semantic Networks: A Base-Year Z-Score Standardization of Log-Transformed Degree Centrality. 2026 Fall Regular Conference, Korean Society for Journalism and Communication Studies. Gyeonggi: Ajou University.'
+  ja: ニュース意味ネットワークの時系列分析のための次数中心性の正規化:対数変換次数中心性の基準年ベースZスコア標準化手法. 2026年 한국언론학회 秋季定期学術大会. 京畿:亜洲大学校.
+  zh: 面向新闻语义网络时间序列分析的度中心性标准化:基于基准年份的对数变换度中心性Z分数标准化方法. 2026年 한국언론학회 秋季学术年会. 京畿:亚洲大学.
+c007:
+  en: 'ITization, Industrialization, and Socialization of Korean Science and Technology Reporting: A News Big Data Analysis. 2026 Fall Regular Conference, Korean Society for Journalism and Communication Studies. Gyeonggi: Ajou University.'
+  ja: ニュースビッグデータ分析から見た韓国の科学技術報道のIT化・産業化・社会化. 2026年 한국언론학회 秋季定期学術大会. 京畿:亜洲大学校.
+  zh: 从新闻大数据分析看韩国科技报道的IT化、产业化与社会化. 2026年 한국언론학회 秋季学术年会. 京畿:亚洲大学.
+c008:
+  en: 'Communication Augmented by Artificial Intelligence. Spring Regular Conference, Korea Speech, Media & Communication Association (Kakao-Sponsored Session). Gyeonggi: Joongbu University.'
+  ja: 人工知能で拡張されたコミュニケーション. 한국소통학회 春季定期学術大会 カカオ後援セッション. 京畿:中部大学校.
+  zh: 人工智能增强的沟通. 한국소통학회 春季学术年会 Kakao赞助专场. 京畿:中部大学.
+c009:
+  en: 'Building AI Training Data for Political News and Analyzing Tone. Spring Regular Conference, Cybercommunication Academic Society. Gyeongju: Commodore Hotel.'
+  ja: AIベースの政治ニュース学習データの構築と論調分析. 사이버커뮤니케이션학회 春季定期学術大会. 慶州:コモドホテル.
+  zh: 基于人工智能的政治新闻训练数据构建与论调分析. 사이버커뮤니케이션학회 春季学术年会. 庆州:科莫多酒店.
+c010:
+  en: 'A Study of Contemporary Market-Liberal Governmentality. 2026 Planning Seminar, Journalism and Society. Seoul: Sogang University.'
+  ja: 現代市場自由主義統治性研究. 2026年 『言論と社会』企画セミナー. ソウル:西江大学校.
+  zh: 当代市场自由主义治理性研究. 2026年《言论与社会》策划研讨会. 首尔:西江大学.
+c011:
+  en: 'Optimizing a Quotation QA Dataset with Qwen-Based DQN Reinforcement Learning. 2025 Fall Comprehensive Conference, Korean Institute of Information Technology. Jeju: Maison Glad Jeju. (Co-corresponding author; Excellent Paper Award, General Category, Fall Comprehensive Conference, Korean Institute of Information Technology).'
+  ja: Qwenベース DQN強化学習を用いた引用文QAデータセットの最適化研究. 2025 한국정보기술학회 秋季総合学術大会. 済州:メゾングラッド済州. (共同責任著者、한국정보기술학회 秋季総合学術大会 一般部門優秀論文賞).
+  zh: 基于Qwen的DQN强化学习的引文QA数据集优化研究. 2025 한국정보기술학회 秋季综合学术大会. 济州:Maison Glad济州酒店. (共同通讯作者,한국정보기술학회 秋季综合学术大会 普通组优秀论文奖).
+c012:
+  en: 'From New Materialism to New Media Theory. Fall Regular Conference, Korean Association for Communication and Information Studies (Main Theme Session). Seoul: Seoul National University.'
+  ja: 新唯物論から新メディア論へ. 한국언론정보학회 秋季定期学術大会 大主題セッション. ソウル:서울大學校.
+  zh: 从新唯物主义到新媒介论. 한국언론정보학회 秋季学术年会 主题专场. 首尔:서울大學校.
+c013:
+  en: 'Local News Organizations'' Responses to AI Crawlers: A Content Analysis of robots.txt. Fall Regular Conference, Cybercommunication Academic Society. Seoul: Sookmyung Women''s University.'
+  ja: 地域報道機関のAIクローラー対応:robots.txt内容分析. 사이버커뮤니케이션학회 秋季定期学術大会. ソウル:淑明女子大学校.
+  zh: 地方媒体对AI爬虫的应对:robots.txt内容分析. 사이버커뮤니케이션학회 秋季学术年会. 首尔:淑明女子大学.
+c014:
+  en: 'How Local Media Should Respond in the Age of AI Search. Chuncheon: Seminar, Gangwon Society for Journalism Studies.'
+  ja: AI検索時代における地域報道機関の対応策. 春川:강원언론학회 セミナー.
+  zh: AI搜索时代地方媒体的应对方案. 春川:강원언론학회 研讨会.
+c015:
+  en: 'A QA Dataset Using News Quotations. Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Sungkyunkwan University. (Co-corresponding author).'
+  ja: ニュース引用文を活用したQAデータセット. 한국언론학회 秋季定期学術大会. ソウル:成均館大学校. (共同責任著者).
+  zh: 利用新闻引文的QA数据集. 한국언론학회 秋季学术年会. 首尔:成均馆大学. (共同通讯作者).
+c016:
+  en: 'Implementation Strategies for AI Engine Optimization (AIEO) of News Articles. Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Sungkyunkwan University.'
+  ja: ニュース記事のAI検索エンジン最適化(AIEO)実行戦略. 한국언론학회 秋季定期学術大会. ソウル:成均館大学校.
+  zh: 新闻报道的AI搜索引擎优化(AIEO)实施策略. 한국언론학회 秋季学术年会. 首尔:成均馆大学.
+c017:
+  en: 'AI Crawler Policies of Korean News Organizations: Focusing on robots.txt Analysis. Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Sungkyunkwan University.'
+  ja: 韓国報道機関のAIクローラー方針:robots.txt分析を中心に. 한국언론학회 秋季定期学術大会. ソウル:成均館大学校.
+  zh: 韩国媒体的AI爬虫政策:以robots.txt分析为中心. 한국언론학회 秋季学术年会. 首尔:成均馆大学.
+c018:
+  en: 'Trustworthy Journalism AI as Public AI. Seminar, Korean Society for Media Policy Studies. Seoul: Pine Hall, FKI Tower.'
+  ja: 公共人工知能としての信頼できるジャーナリズム人工知能. 한국미디어정책학회 セミナー. ソウル:FKIタワー パイン.
+  zh: 作为公共人工智能的可信赖新闻人工智能. 한국미디어정책학회 研讨会. 首尔:FKI大厦松厅.
+c019:
+  en: 'The Politicization of AI Discourse in Korea: A News Big Data Analysis of Korean AI Coverage, 2000–2025. Spring Regular Conference, Korean Association for Communication and Information Studies (Main Theme Session). Busan: Pukyong National University.'
+  ja: 韓国AI言説の政治化:2000〜2025年の韓国AI報道に関するニュースビッグデータ分析. 한국언론정보학회 春季定期学術大会 大主題セッション. 釜山:釜慶大学校.
+  zh: 韩国人工智能话语的政治化:对2000—2025年韩国人工智能报道的新闻大数据分析. 한국언론정보학회 春季学术年会 主题专场. 釜山:釜庆大学.
+c020:
+  en: 'Converting Between Accuracy and Krippendorff''s Alpha for AI Training and Automated Content Analysis. Spring Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Ewha Womans University.'
+  ja: 人工知能学習と自動化された内容分析のための正確度とクリッペンドルフのアルファの換算. 한국언론학회 春季定期学術大会. ソウル:梨花女子大学校.
+  zh: 面向人工智能训练与自动化内容分析的准确率与克里彭多夫阿尔法系数之间的换算. 한국언론학회 春季学术年会. 首尔:梨花女子大学.
+c021:
+  en: 'Tone Bias in Korean Economic Reporting: A Large-Scale Content Analysis Using a KLUE-RoBERTa-Based Mixture-of-Experts Model. Spring Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Ewha Womans University.'
+  ja: 韓国経済報道の論調偏向:KLUE-RoBERTaベースの専門家混合モデルを用いた大規模内容分析. 한국언론학회 春季定期学術大会. ソウル:梨花女子大学校.
+  zh: 韩国经济报道的论调偏向:基于KLUE-RoBERTa混合专家模型的大规模内容分析. 한국언론학회 春季学术年会. 首尔:梨花女子大学.
+c022:
+  en: 'A Big Data Analysis of China-Related Economic News in Korean Media. Spring Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Ewha Womans University. (Corresponding author).'
+  ja: 韓国メディアの中国関連経済ニュースのビッグデータ分析. 한국언론학회 春季定期学術大会. ソウル:梨花女子大学校. (責任著者).
+  zh: 韩国媒体中国相关经济新闻的大数据分析. 한국언론학회 春季学术年会. 首尔:梨花女子大学. (通讯作者).
+c023:
+  en: 'An Essay Toward Science and Technology Cultural Studies. New Year Seminar, Media Blockchain & Startup Research Group, Korean Society for Journalism and Communication Studies. Daegu: Kyungpook National University.'
+  ja: 科学技術文化研究のための試論. 한국언론학회 メディアブロックチェーン&スタートアップ研究会 新年セミナー. 大邱:慶北大学校.
+  zh: 科学技术文化研究试论. 한국언론학회 媒体区块链与创业研究会 新年研讨会. 大邱:庆北大学.
+c024:
+  en: 'A Study of Bias in Economic Reporting Using a Fine-Tuned RoBERTa-Based Model. Fall Regular Conference, Korean Society for Communication Studies. Seoul: Kyung Hee University.'
+  ja: RoBERTaベースの微調整モデルを用いた経済報道の偏向研究. 한국커뮤니케이션학회 秋季定期学術大会. ソウル:慶熙大学校.
+  zh: 基于RoBERTa微调模型的经济报道偏向研究. 한국커뮤니케이션학회 秋季学术年会. 首尔:庆熙大学.
+c025:
+  en: 'A Study of Contemporary Market-Liberal Governmentality: Objects, Theory, Methods, and East Asian Significance. Fall Regular Conference, Korean Association for Communication and Information Studies (Main Theme Session). Seoul: Yonsei University.'
+  ja: 現代市場自由主義統治性研究:対象、理論、方法、そして東アジア的意義. 한국언론정보학회 秋季定期学術大会 大主題セッション. ソウル:延世大学校.
+  zh: 当代市场自由主义治理性研究:对象、理论、方法及其东亚意义. 한국언론정보학회 秋季学术年会 主题专场. 首尔:延世大学.
+c026:
+  en: 'Building a Tone Training Dataset for Economic News Analysis and Developing a Fine-Tuned Ensemble Model for Tone Analysis. Fall Regular Conference, Korean Society for Journalism and Communication Studies. Gongju: Kongju National University.'
+  ja: 経済ニュース分析のための論調学習データセットの構築と論調分析のための微調整アンサンブルモデルの開発. 한국언론학회 秋季定期学術大会. 公州:公州大学校.
+  zh: 面向经济新闻分析的论调训练数据集构建与论调分析微调集成模型开发. 한국언론학회 秋季学术年会. 公州:公州大学.
+c027:
+  en: 'On My Way of Writing Papers: Focusing on "21 Years of Hallyu Coverage: Industrialization, Financialization, and Startupization of Hallyu Seen through News Big Data". Relay Delivery Seminar, Korean Association for Communication and Information Studies. Daejeon: Chungnam National University.'
+  ja: 私の論文執筆について:「韓流報道21年:ニュースビッグデータから見た韓流の産業化・金融化・スタートアップ化」を中心に. 한국언론정보학회 リレー出前セミナー. 大田:忠南大学校.
+  zh: 谈我的论文写作:以《韩流报道21年:从新闻大数据看韩流的产业化、金融化与创业化》为中心. 한국언론정보학회 接力送教研讨会. 大田:忠南大学.
+c028:
+  en: 'The AI Transition of Media and Communication Education. Special Seminar "Media Education in the AI Era: Exploring New Concepts and Methodologies," Korean Association for Broadcasting & Telecommunication Studies. Seoul: Korea Press Center.'
+  ja: メディア・コミュニケーション教育の人工知能転換. 한국방송학회「AI時代のメディア教育:新たな概念と方法論の探索」特別セミナー. ソウル:韓国プレスセンター.
+  zh: 媒体传播教育的人工智能转型. 한국방송학회“人工智能时代的媒体教育:新概念与方法论探索”特别研讨会. 首尔:韩国新闻中心.
+c029:
+  en: 'News Big Data Analysis of ESG Issues and the Role of the Press. Korean Society for Journalism and Communication Studies, "Corporate Environmental, Social, and Governance (ESG) Activities and the Mutually Beneficial Role of the Press and Media". Symposium, Korean Society for Journalism and Communication Studies. Seoul: Kwanhun Club Jeong Sin-young Fund. (Corresponding author).'
+  ja: ESG課題に関するニュースビッグデータ分析と報道機関の役割. 한국언론학회「企業の環境・社会責任活動である『環境(Environment)・社会(Social)・ガバナンス(Governance)』とメディアの共生的役割」. 한국언론학회 シンポジウム. ソウル:寛勲クラブ 鄭信永基金. (責任著者).
+  zh: 关于ESG议题的新闻大数据分析与媒体的作用. 한국언론학회“企业环境社会责任活动‘环境(Environment)·社会(Social)·治理(Governance)’与媒体的共生作用”. 한국언론학회 研讨会. 首尔:宽勋俱乐部郑信永基金. (通讯作者).
+c030:
+  en: 'Media Artificial Intelligence: Focusing on Deep Learning Applications in Video. AI Media Literacy Seminar, Media Blockchain & Startup Research Group, Korean Society for Journalism and Communication Studies. Seoul: Sogang University.'
+  ja: メディア人工知能:映像分野でのディープラーニング活用を中心に. 한국언론학회 メディアブロックチェーン&スタートアップ研究会 人工知能(AI)メディアリテラシーセミナー. ソウル:西江大学校.
+  zh: 媒体人工智能:以视频领域深度学习应用为中心. 한국언론학회 媒体区块链与创业研究会 人工智能(AI)媒介素养研讨会. 首尔:西江大学.
+c031:
+  en: 'The Values of Journalism AI: Transparency and Diversity as Conditions of Factuality and Fairness. 2023 Fall Regular Conference, Korean Association for Communication and Information Studies (Main Theme Session). Daejeon: Chungnam National University.'
+  ja: ジャーナリズム人工知能の価値:事実性と公正性の条件としての透明性と多様性. 2023年 한국언론정보학회 秋季定期学術大会 大主題セッション. 大田:忠南大学校.
+  zh: 新闻人工智能的价值:作为真实性与公正性条件的透明性与多样性. 2023年 한국언론정보학회 秋季学术年会 主题专场. 大田:忠南大学.
+c032:
+  en: 'Can Generative AI Create Works of Popular Art? Aesthetics as a Value of Media AI. 2023 Fall Regular Conference, Korean Association for Broadcasting & Telecommunication Studies (Main Theme Session). Ansan: Hanyang University ERICA Campus.'
+  ja: 生成人工知能は大衆芸術作品を創作できるか?:メディア人工知能の価値としての審美性. 2023年 한국방송학회 秋季定期学術大会 大主題セッション. 安山:漢陽大學校 ERICAキャンパス.
+  zh: 生成式人工智能能否创作大众艺术作品?作为媒体人工智能价值的审美性. 2023年 한국방송학회 秋季学术年会 主题专场. 安山:漢陽大學校 ERICA校区.
+c033:
+  en: 'Commensurability between Media Trust and Trustworthy AI: Exploring Journalism AI Based on Trustworthy AI. 2023 Planning Seminar, Journalism and Society. Seoul: Forest 99.'
+  ja: 報道への信頼と信頼できる人工知能の通約可能性:信頼できる人工知能に基づくジャーナリズム人工知能の模索. 2023年 『言論と社会』企画セミナー. ソウル:フォレスト99.
+  zh: 媒体信任度与可信赖人工智能之间的可通约性:探索基于可信赖人工智能的新闻人工智能. 2023年《言论与社会》策划研讨会. 首尔:Forest 99.
+c034:
+  en: 'Semantic Networks Are Not Social Networks: Some Methodological Issues. 2023 Spring Regular Conference, Korean Society for Journalism and Communication Studies. Jeju: Jeju Shinhwa World. 56–57.'
+  ja: 意味ネットワークは社会ネットワークではない:いくつかの方法論的課題. 2023年 한국언론학회 春季定期学術大会. 済州:済州神話ワールド. 56-57.
+  zh: 语义网络不是社会网络:若干方法论问题. 2023年 한국언론학회 春季学术年会. 济州:济州神话世界. 56-57.
+c035:
+  en: 'Standardizing AI Training Data from Broadcast Video: Focusing on the Classes of the AI Hub Broadcast Video Dataset. Korea Software Congress, AI Data Quality Improvement Open Lab Workshop. Jeju: Ramada Plaza Jeju Hotel.'
+  ja: 放送動画を活用したAI学習データの標準化:AIハブ放送動画データセットのクラスを中心に. 韓国ソフトウェア総合学術大会 AIデータ品質改善オープンラボ・ワークショップ. 済州:ラマダプラザ済州ホテル.
+  zh: 广播视频AI训练数据的标准化:以AI Hub广播视频数据集的类别为中心. 韩国软件综合学术大会 AI数据质量改善开放实验室工作坊. 济州:济州华美达广场酒店.
+c037:
+  en: 'Can We Build an AI Whose Output Counts as Fact Once It Passes? An Essay on Reconstructing the Press as an Institution of Factuality through Explainable AI. 2022 Planning Seminar, Journalism and Society: The Legitimacy Crisis of Journalism. Seoul: Forest 99.'
+  ja: 通過すれば事実と認められる人工知能は作れるか?説明可能な人工知能を通じた事実性制度としての報道の再構成に関する試論. 2022年 『言論と社会』企画セミナー:ジャーナリズムの正当性の危機. ソウル:フォレスト99.
+  zh: 能否打造通过即被认定为事实的人工智能?借助可解释人工智能重构作为真实性制度的新闻业试论. 2022年《言论与社会》策划研讨会:新闻业的正当性危机. 首尔:Forest 99.
+c038:
+  en: 'A Pilot Study on the Design and Standardization of AI Training Data from Broadcast Video. 2022 Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Seoul National University.'
+  ja: 放送動画を活用したAI学習データの設計と標準化に関する試行研究. 2022年 한국언론학회 秋季定期学術大会. ソウル:서울大學校.
+  zh: 广播视频AI训练数据设计与标准化的试点研究. 2022年 한국언론학회 秋季学术年会. 首尔:서울大學校.
+c039:
+  en: 'Zero Click: A Critique of the Construction of the Real and the Virtual through Remediation in Digital Imagery, from Visualization to the Metaverse. 20th Cultural Studies Camp. Seoul: Sogang University.'
+  ja: ゼロクリック:可視化からメタバースまで、デジタル映像における再媒介を通じた実在と仮想の構成の批判. 第20回カルチュラル・スタディーズ・キャンプ. ソウル:西江大学校.
+  zh: 零点击:从可视化到元宇宙——对数字影像中通过再媒介化构建真实与虚拟的批判. 第20届文化研究营. 首尔:西江大学.
+c040:
+  en: 'A Case Study of Blockchain-Based Business Models of Korean News Organizations. 2022 Spring Regular Conference, Korean Society for Journalism and Communication Studies. Gongju: Kongju National University.'
+  ja: 国内報道機関のブロックチェーンベースのビジネスモデル事例研究. 2022年 한국언론학회 春季定期学術大会. 公州:国立公州大学校.
+  zh: 国内媒体基于区块链的商业模式案例研究. 2022年 한국언론학회 春季学术年会. 公州:国立公州大学.
+c041:
+  en: '21 Years of Hallyu Coverage: Industrialization, Financialization, and Startupization of Hallyu Seen through News Big Data. 2021 Fall Regular Conference, Korean Association for Communication and Information Studies. Seoul: Media Research Institute, Korea Press Foundation.'
+  ja: 韓流報道21年:ニュースビッグデータから見た韓流の産業化・金融化・スタートアップ化. 한국언론정보학회 2021 秋季定期学術大会. ソウル:한국언론진흥재단 メディア研究院.
+  zh: 韩流报道21年:从新闻大数据看韩流的产业化、金融化与创业化. 한국언론정보학회 2021 秋季学术年会. 首尔:한국언론진흥재단 媒体研究院.
+c042:
+  en: 'Building AI Training Data from Broadcast Video and the Potential of AI in Public Relations. 2021 Fall Regular Conference, Korean Academic Society for Public Relations. Seoul: Kyung Hee University.'
+  ja: 放送動画に基づく人工知能学習データの構築とPR分野における人工知能の活用可能性. 한국PR학회 2021 秋季定期学術大会. ソウル:慶熙大学校.
+  zh: 基于广播视频的人工智能训练数据构建与人工智能在公关领域的应用可能性. 한국PR학회 2021 秋季学术年会. 首尔:庆熙大学.
+c043:
+  en: 'Factuality Practices in the Age of Information Governmentality. Seminar on the Journalistic Role and Responsibilities of News Agencies in the Age of Algorithmic Platforms, Korean Association for Communication and Information Studies. Seoul: Press Center.'
+  ja: 情報統治性時代の事実性慣行. 한국언론정보학회 アルゴリズム・プラットフォーム時代の通信社のジャーナリズム的役割と責務セミナー. ソウル:プレスセンター.
+  zh: 信息治理性时代的真实性实践. 한국언론정보학회 算法平台时代通讯社的新闻角色与责任研讨会. 首尔:新闻中心.
+c044:
+  en: 'Strategies for Establishing the Korean Popular Culture Archive Research Institute. Building a Korean Popular Culture Archive: Technology, Institutions, and Implementation Strategy. Siheung: Seoul National University.'
+  ja: 韓国大衆文化アーカイブ研究院の構築戦略. 韓国大衆文化アーカイブの構築:技術、制度、推進戦略. 始興:서울大學校.
+  zh: 韩国大众文化档案研究院建设战略. 构建韩国大众文化档案:技术、制度与推进战略. 始兴:서울大學校.
+c045:
+  en: 'Revisiting the Periodical Ecosystem as a Domain of Media Innovation: Focusing on Independent Magazines and Newsletters. 2021 Fall Regular Conference, Korean Society for Journalism and Communication Studies. Chuncheon: Hallym University.'
+  ja: メディア革新の領域としての定期刊行物エコシステムの再考:独立雑誌とニュースレターを中心に. 한국언론학회 2021 秋季定期学術大会. 春川:翰林大学校.
+  zh: 重新审视作为媒体创新领域的期刊生态:以独立杂志与新闻通讯为中心. 한국언론학회 2021 秋季学术年会. 春川:翰林大学.
+c047:
+  en: 'Aura in the Age of Technological Reproduction: Non-Fungible Tokens as Media Blockchain and the Decentralization of the Art World. 2021 Spring Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Korea Chamber of Commerce and Industry.'
+  ja: 技術複製時代のアウラ:メディア・ブロックチェーンとしての非代替性トークンと芸術界の脱中央集権化. 한국언론학회 2021 春季定期学術大会. ソウル:大韓商工会議所.
+  zh: 技术复制时代的灵晕:作为媒体区块链的非同质化代币与艺术界的去中心化. 한국언론학회 2021 春季学术年会. 首尔:大韩商工会议所.
+c048:
+  en: 'Dataru''s Sustainable Data Journalism Strategy. 2020 Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Media Education Institute, Korea Press Foundation. (Corresponding author).'
+  ja: データルの持続可能なデータジャーナリズム戦略. 한국언론학회 2020 秋季定期学術大会. ソウル:한국언론진흥재단 メディア教育院. (責任著者).
+  zh: Dataru的可持续数据新闻战略. 한국언론학회 2020 秋季学术年会. 首尔:한국언론진흥재단 媒体教育院. (通讯作者).
+c049:
+  en: 'An Exploratory Analysis of Domestic Big Data Exchanges: Category Characteristics by Publicness. 2020 Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Media Education Institute, Korea Press Foundation.'
+  ja: 国内ビッグデータ取引所の探索的分析:公共性に応じたカテゴリ特性. 한국언론학회 2020 秋季定期学術大会. ソウル:한국언론진흥재단 メディア教育院.
+  zh: 国内大数据交易所的探索性分析:按公共性划分的类别特征. 한국언론학회 2020 秋季学术年会. 首尔:한국언론진흥재단 媒体教育院.
+c050:
+  en: 'Defining Classes of AI Training Data for Large-Scale News Video. 2020 Spring Regular Conference, Korean Society for Journalism and Communication Studies. Daegu: Kyungpook National University.'
+  ja: 大容量報道動画の人工知能学習データのクラス定義. 한국언론학회 2020 春季定期学術大会. 大邱:慶北大学校.
+  zh: 大容量新闻视频人工智能训练数据的类别定义. 한국언론학회 2020 春季学术年会. 大邱:庆北大学.
+c051:
+  en: 'Network Analysis of Media Startup Investment. 2019 Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Hankuk University of Foreign Studies.'
+  ja: メディアスタートアップ投資ネットワーク分析. 한국언론학회 2019 秋季定期学術大会. ソウル:韓国外国語大学校.
+  zh: 媒体创业公司投资网络分析. 한국언론학회 2019 秋季学术年会. 首尔:韩国外国语大学.
+c052:
+  en: 'The History of Local Platforms: Platform Competition and Platformlessness. Seminar "Local Platforms, the Future of Platforms," Korean Society for Journalism and Communication Studies. Seoul: HJ Business Center.'
+  ja: ローカルプラットフォームの歴史:プラットフォーム競争とプラットフォームレス. 한국언론학회「ローカルプラットフォーム、プラットフォームの未来」セミナー. ソウル:HJビジネスセンター.
+  zh: 本地平台的历史:平台竞争与无平台化. 한국언론학회“本地平台,平台的未来”研讨会. 首尔:HJ商务中心.
+c053:
+  en: 'An Essay Toward Mathematical Journalism Research Based on News Big Data. 2019 Spring Regular Conference, Korean Society for Journalism and Communication Studies (Main Theme Session). Gwangju: National Asian Culture Complex.'
+  ja: ニュースビッグデータに基づく数理的ジャーナリズム研究のための試論. 한국언론학회 2019 春季定期学術大会 大主題セッション. 光州:国立アジア文化殿堂.
+  zh: 基于新闻大数据的数理新闻学研究试论. 한국언론학회 2019 春季学术年会 主题专场. 光州:国立亚洲文化殿堂.
+c055:
+  en: 'The Rationality of Media Blockchain: Platformlessness. 2018 Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Hanyang University.'
+  ja: メディア・ブロックチェーンの合理性、プラットフォームレス. 한국언론학회 2018 秋季定期学術大会. ソウル:漢陽大學校.
+  zh: 媒体区块链的合理性:无平台化. 한국언론학회 2018 秋季学术年会. 首尔:漢陽大學校.
+c056:
+  en: 'What Problems Does Media Blockchain Try to Solve? 2018 Fall Regular Conference, Korea Speech, Media & Communication Association. Seoul: Hanyang University.'
+  ja: メディア・ブロックチェーンはどんな問題を解決しようとするのか?한국소통학회 2018 秋季定期学術大会. ソウル:漢陽大學校.
+  zh: 媒体区块链试图解决什么问题?한국소통학회 2018 秋季学术年会. 首尔:漢陽大學校.
+c057:
+  en: 'Information Governmentality as Market-Liberal Governmentality: A Genealogical Analysis of Startup Discourse. Spring Regular Conference, Cybercommunication Academic Society. La Kai Sand Pine Resort, Gangneung. (Early Career Scholar Excellent Paper Award).'
+  ja: 市場自由主義統治性としての情報統治性:スタートアップ言説の系譜学的分析. 사이버커뮤니케이션학회 春季定期学術大会. ラカイサンドパインリゾート、江陵. (新進学者優秀論文賞).
+  zh: 作为市场自由主义治理性的信息治理性:创业话语的谱系学分析. 사이버커뮤니케이션학회 春季学术年会. 江陵 La Kai Sand Pine度假村. (新锐学者优秀论文奖).
+c058:
+  en: 'Blockchain for Media Innovation: Envisioning a Blockchain-Based Media Startup Network. Spring Regular Conference, Korean Association for Communication and Information Studies. Seoul: Korea National University of Arts.'
+  ja: メディア革新のためのブロックチェーン:ブロックチェーンベースのメディアスタートアップ・ネットワーク構想. 한국언론정보학회 春季定期学術大会. ソウル:韓国芸術総合学校.
+  zh: 面向媒体创新的区块链:基于区块链的媒体创业网络构想. 한국언론정보학회 春季学术年会. 首尔:韩国艺术综合学校.
+c059:
+  en: 'Business Modeling of Media Startups: The Media Business Model Triangle. HCI Korea Conference, High1 Resort Convention Center, Jeongseon.'
+  ja: メディアスタートアップのビジネスモデリング:メディアビジネスモデル三角形. 한국HCI学術大会、ハイワンリゾート・コンベンションセンター、旌善.
+  zh: 媒体创业公司的商业模式构建:媒体商业模式三角形. 한국HCI学术大会,High1度假村会议中心,旌善.
+c060:
+  en: 'News Media Startups in the Age of Information Governmentality. Fall Regular Conference, Korean Association for Telecommunications Policy. Seoul: Seoul Chamber of Commerce and Industry.'
+  ja: 情報統治性時代のニュースメディア・スタートアップ. 정보통신정책학회 秋季定期学術大会、ソウル:ソウル商工会議所.
+  zh: 信息治理性时代的新闻媒体创业公司. 정보통신정책학회 秋季学术年会,首尔:首尔商工会议所.
+c062:
+  en: 'An Automated Discourse Analysis Method Using Semantic Network Analysis. First-Half Regular Conference, Korea Health Communication Association. Seoul: Sogang University.'
+  ja: 意味ネットワーク分析を用いた自動化された言説分析手法. 한국헬스커뮤니케이션학회 前期定期学術大会. ソウル:西江大学校.
+  zh: 利用语义网络分析的自动化话语分析方法. 한국헬스커뮤니케이션학회 上半年学术年会. 首尔:西江大学.
+c065:
+  en: 'Images of Children in Newspapers and News. 15th Regular Conference, Institute for Integrated Humanities, Korea National Open University. Seoul: Korea National Open University. (Corresponding author).'
+  ja: 新聞・ニュースに現れた児童の姿. 韓國放送通信大學校 統合人文学研究所 第15回定期学術大会. ソウル:韓國放送通信大學校. (責任著者).
+  zh: 报纸与新闻中呈现的儿童形象. 韓國放送通信大學校 综合人文学研究所 第15届学术年会. 首尔:韓國放送通信大學校. (通讯作者).
+c066:
+  en: 'The Potential of a News Big Data Innovation Ecosystem. Spring Regular Conference, Korean Association for Communication and Information Studies. Ansan: Hanyang University ERICA Campus.'
+  ja: ニュースビッグデータ革新エコシステムの可能性. 한국언론정보학회 春季定期学術大会、安山:漢陽大學校 ERICAキャンパス.
+  zh: 新闻大数据创新生态的可能性. 한국언론정보학회 春季学术年会,安山:漢陽大學校 ERICA校区.
+c067:
+  en: '26 Years of Newspapers: The Complex Bias of the Press Seen through a News Big Data Analysis of 1.5 Million Articles. Spring Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Ewha Womans University.'
+  ja: 新聞26年:150万件の記事のニュースビッグデータ分析から見た報道の複合的偏向性. 한국언론학회 春季定期学術大会、ソウル:梨花女子大学校.
+  zh: 报纸26年:从150万篇报道的新闻大数据分析看媒体的复合偏向性. 한국언론학회 春季学术年会,首尔:梨花女子大学.
+c068:
+  en: 'The Potential of Broadcast News Big Data Analysis. Spring Regular Conference, Korean Association for Broadcasting & Telecommunication Studies. Jeonju: Jeonbuk National University.'
+  ja: 放送ニュースビッグデータ分析の可能性. 한국방송학회 春季定期学術大会、全州:全北大学校.
+  zh: 广播新闻大数据分析的可能性. 한국방송학회 春季学术年会,全州:全北大学.
+c070:
+  en: 'News media network analysis: Comparing media systems mathematically by news sources. Fall Regular Conference, Cybercommunication Academic Society. Seoul: Seoul National University.'
+  ja: 'News media network analysis: Comparing media systems mathematically by news sources. 사이버커뮤니케이션학회 秋季定期学術大会. ソウル:서울大學校.'
+  zh: 'News media network analysis: Comparing media systems mathematically by news sources. 사이버커뮤니케이션학회 秋季学术年会. 首尔:서울大學校.'
+c071:
+  en: 'News Semantic Network Analysis Methods and Cases as a Foundation for News Big Data Analysis. Fall Regular Conference, Korean Association for Broadcasting & Telecommunication Studies. Yongin: Dankook University Jukjeon Campus.'
+  ja: ニュースビッグデータ分析の基盤としてのニュース意味ネットワーク分析手法と事例. 한국방송학회 秋季定期学術大会. 龍仁:檀国大学校 竹田キャンパス.
+  zh: 作为新闻大数据分析基础的新闻语义网络分析方法与案例. 한국방송학회 秋季学术年会. 龙仁:檀国大学竹田校区.
+c072:
+  en: 'Is a Debating Machine Possible? A Proposal for a Rule-Based News Sentence Network Analysis Model. Fall Regular Conference, Korean Association for Broadcasting & Telecommunication Studies. Yongin: Dankook University Jukjeon Campus.'
+  ja: 討論機械は可能か:ルールベースのニュース文ネットワーク分析モデルの提案. 한국방송학회 秋季定期学術大会. 龍仁:檀国大学校 竹田キャンパス.
+  zh: 辩论机器是否可能:基于规则的新闻句子网络分析模型提案. 한국방송학회 秋季学术年会. 龙仁:檀国大学竹田校区.
+c073:
+  en: 'News Semantic Network Analysis Centered on Named Entities and Topics. Fall Regular Conference, Korean Society for Journalism and Communication Studies. Daejeon: Chungnam National University.'
+  ja: 固有表現と主題を中心としたニュース意味ネットワーク分析. 한국언론학회 秋季定期学術大会. 大田:忠南大学校.
+  zh: 以命名实体和主题为中心的新闻语义网络分析. 한국언론학회 秋季学术年会. 大田:忠南大学.
+c074:
+  en: 'News Natural Language Processing. Spring Regular Conference, Korean Society for Journalism and Communication Studies. Pohang: POSTECH.'
+  ja: ニュース自然言語処理. 한국언론학회 春季定期学術大会. 浦項:POSTECH.
+  zh: 新闻自然语言处理. 한국언론학회 春季学术年会. 浦项:POSTECH.
+c075:
+  en: 'Financial Journalism of Developmentalism and Neoliberalism: An Analysis of Sources and Quotations in Mass Media Discourse on "Quantitative Easing". Fall Regular Conference, Korean Association for Communication and Information Studies. Seoul: Seoul National University.'
+  ja: 発展主義と新自由主義の金融ジャーナリズム:「量的緩和」に関するマスメディア言説の情報源と引用文分析. 한국언론정보학회 秋季定期学術大会. ソウル:서울大學校.
+  zh: 发展主义与新自由主义的金融新闻:“量化宽松”相关大众媒体话语的信息源与引文分析. 한국언론정보학회 秋季学术年会. 首尔:서울大學校.
+c076:
+  en: 'The Social That Is Not Social: Social Legitimation of the Financial Discourse on Housing for Ordinary People and the Rise of Financial Governmentality. Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Korea University.'
+  ja: 社会ならぬ社会:庶民住宅金融言説の社会的正当化と金融統治性の台頭. 한국언론학회 秋季定期学術大会. ソウル:高麗大学校.
+  zh: 非社会的社会:平民住宅金融话语的社会正当化与金融治理性的兴起. 한국언론학회 秋季学术年会. 首尔:高丽大学.
+c077:
+  en: 'Representations of Governing Mechanisms in Computer Games: The Case of the Strategy Simulation Game "Romance of the Three Kingdoms III". Spring Regular Conference, Korean Society for Journalism and Communication Studies. Chungju: Konkuk University Chungju Campus. (Corresponding author).'
+  ja: コンピューターゲームに現れた統治メカニズムの表象:戦略シミュレーションゲーム『三国志3』の事例. 한국언론학회 春季定期学術大会. 忠州:建国大学校 忠州キャンパス. (責任著者).
+  zh: 电脑游戏中治理机制的再现:以战略模拟游戏《三国志3》为例. 한국언론학회 春季学术年会. 忠州:建国大学忠州校区. (通讯作者).
+c078:
+  en: 'News Visualization Using Algorithms Based on Journalistic Values. HCI Korea Conference. Jeongseon: High1 Resort Convention Center.'
+  ja: ジャーナリズムの価値に基づくアルゴリズムを用いたニュースの可視化. 한국HCI学会 学術大会. 旌善:ハイワンリゾート・コンベンションセンター.
+  zh: 基于新闻价值的算法的新闻可视化. 한국HCI学会 学术大会. 旌善:High1度假村会议中心.
+c079:
+  en: 'Scale-Free Network Phenomena in the Citation of News Sources and Media Bias. Fall Regular Conference, Korean Society for Journalism and Communication Studies. Seoul: Konkuk University.'
+  ja: ニュース情報源の引用におけるスケールフリー・ネットワーク現象と報道の偏向性. 한국언론학회 秋季定期学術大会. ソウル:建国大学校.
+  zh: 新闻信息源引用中的无标度网络现象与媒体偏向. 한국언론학회 秋季学术年会. 首尔:建国大学.
+c081:
+  en: 'Financial Cultural Studies: An Inquiry into the Surface of Financial Markets. Spring Regular Conference, Korean Society for Journalism and Communication Studies. Yeosu: The Ocean Hotel.'
+  ja: 金融文化研究:金融市場の表面に関する探究. 한국언론학회 春季定期学術大会. 麗水:ジ・オーシャンホテル.
+  zh: 金融文化研究:对金融市场表面的探究. 한국언론학회 春季学术年会. 丽水:The Ocean酒店.
+c082:
+  en: 'Source Network Analysis as Computer-Assisted Discourse Analysis. Fall Conference, Cybercommunication Academic Society. Seoul: Hankuk University of Foreign Studies.'
+  ja: コンピューター支援言説分析としての情報源ネットワーク分析. 사이버커뮤니케이션학회 秋季学術大会. ソウル:韓国外国語大学校.
+  zh: 作为计算机辅助话语分析的信息源网络分析. 사이버커뮤니케이션학회 秋季学术大会. 首尔:韩国外国语大学.
+c083:
+  en: 'How Newspapers Respond to Demands for Validity through Source Use: A Source Network Analysis of Four Rivers Project Coverage in the Dong-A Ilbo and the Hankyoreh. 15th Graduate Student Conference, Korean Society for Journalism and Communication Studies. Yongin: Hanwha Resort (Best Paper Award, Graduate Student Conference).'
+  ja: 情報源の活用による新聞社の妥当性要求への応答戦略:東亜日報とハンギョレ新聞の四大河関連情報源ネットワーク分析. 第15回 한국언론학회 大学院生カンファレンス. 龍仁:ハンファリゾート(大学院生最優秀論文賞).
+  zh: 通过信息源使用回应有效性诉求的报社策略:《东亚日报》与《韩民族日报》四大江相关信息源网络分析. 第15届 한국언론학회 研究生会议. 龙仁:韩华度假村(研究生最佳论文奖).
+c084:
+  en: 'Economic Parallelism: The Relationship between the Media System and the Economic System. 10th Cultural Studies Camp. Yangpyeong: Yangpyeong Resort Ho.'
+  ja: 経済並行性:メディアシステムと経済システムの関係. 第10回カルチュラル・スタディーズ・キャンプ. 楊平:楊平リゾート号.
+  zh: 经济平行性:媒体系统与经济系统的关系. 第10届文化研究营. 杨平:杨平度假村号.
+c088:
+  en: 'The Low-Price Phenomenon of News Organizations as Colonization of the Cultural System. Proceedings of the 10th Graduate Student Paper Presentation, Department of Communication, Seoul National University, 152–176. Seoul: Seoul National University.'
+  ja: 文化システムの植民地化としての報道機関の低価格現象. 『서울大學校 言論情報学科 第10回大学院生論文発表会論文集』、152-176。ソウル:서울大學校.
+  zh: 作为文化系统殖民化的媒体低价现象. 《서울大學校 新闻与传播系 第10届研究生论文发表会论文集》,152-176。首尔:서울大學校.
+c090:
+  en: 'Linguisticality and Imagery in Music. 1st Cultural Studies Camp. Chuncheon: Kangwon National University.'
+  ja: 音楽における言語性とイメージ性. 第1回カルチュラル・スタディーズ・キャンプ. 春川:江原大学校.
+  zh: 音乐中的语言性与意象性. 第1届文化研究营. 春川:江原大学.
+t001:
+  en: 'The Value of News in the Age of Sovereign AI. Seminar "The Value of News and the Evolution of Fact-Checking in the AI Era," Korea Press Foundation. Seoul: Korea Press Center.'
+  ja: ソブリンAI時代のニュースの価値. 한국언론진흥재단「AI時代のニュースの価値とファクトチェックの進化」セミナー. ソウル:韓国プレスセンター.
+  zh: 主权人工智能时代新闻的价值. 한국언론진흥재단“AI时代新闻的价值与事实核查的演进”研讨会. 首尔:韩国新闻中心.
+t002:
+  en: 'Competencies Our Children Need in the AI Era. Seoul: Namdaemun Middle School.'
+  ja: AI時代に子どもが備えるべき力量. ソウル:南大門中学校.
+  zh: 人工智能时代我们的孩子应具备的能力. 首尔:南大门中学.
+t003:
+  en: 'Artificial Intelligence and Innovation in Journalism. 2026 Journalism Outreach Lecture Series, Korea Press Foundation. Gangwon: Commonsfield Chuncheon.'
+  ja: 人工知能とジャーナリズムの革新. 한국언론진흥재단「2026年 出張ジャーナリズム特別講義」. 江原:コモンズフィールド春川.
+  zh: 人工智能与新闻业创新. 한국언론진흥재단“2026年 走进式新闻学特别讲座”. 江原:Commonsfield春川.
+t004:
+  en: 'Using AI for Investigative Reporting: Focusing on Cases of AI Use by Overseas Media. New Reporter Training, Yonhap News Agency.'
+  ja: 探査報道のためのAI活用:海外メディアのAI活用事例を中心に. 聯合ニュース 新人記者研修.
+  zh: 面向调查报道的人工智能应用:以海外媒体的人工智能应用案例为中心. 联合通讯社新人记者培训.
+t005:
+  en: Understanding AI Search for News Organizations. Practical Training on Strengthening Journalism Capacity through Digital Innovation, Korea Newspaper Association.
+  ja: 報道機関のためのAI検索の理解. 한국신문협회 デジタル革新によるジャーナリズム力量強化実務研修.
+  zh: 面向媒体机构的AI搜索入门. 한국신문협회 通过数字创新增强新闻业能力实务培训.
+t006:
+  en: Media Artificial Intelligence. August Invited Lecture, Cyber Sensibility Research Institute, Yeungnam University.
+  ja: メディア人工知能. 嶺南大学校 サイバー感性研究所 8月招請特別講義.
+  zh: 媒体人工智能. 岭南大学 网络感性研究所 8月特邀讲座.
+t007:
+  en: Trustworthy AI-Based Journalism AI. 2024 Science Journalists Conference. Korea Science Journalists Association.
+  ja: 信頼できる人工知能基盤ジャーナリズム人工知能. 『2024 科学記者大会』. 과학기자협회.
+  zh: 基于可信赖人工智能的新闻人工智能. 《2024科学记者大会》. 과학기자협회.
+t008:
+  en: Lecture on Media Artificial Intelligence. Premier Department AI Education Seminar. Hallym University.
+  ja: メディア人工知能講義. 『名品学科 AI教育セミナー』. 翰林大学校.
+  zh: 媒体人工智能讲座. 《名品学科AI教育研讨会》. 翰林大学.
+t009:
+  en: Blockchain and the Media Ecosystem. 1st Hashed Open Research Policy Seminar. Hashed Open Research.
+  ja: ブロックチェーンとメディアエコシステム. 『第1回 ハッシュド・オープンリサーチ政策セミナー』. ハッシュド・オープンリサーチ.
+  zh: 区块链与媒体生态. 《第1届Hashed Open Research政策研讨会》. Hashed Open Research.
+t010:
+  en: Media Blockchain. Special Lecture, Financial News.
+  ja: メディア・ブロックチェーン. 파이낸셜뉴스 特別講義.
+  zh: 媒体区块链. 파이낸셜뉴스 特别讲座.
+t011:
+  en: (Local) Universities x Local Creators. Chungnam Forum.
+  ja: (ローカル)大学×ローカルクリエイター. 忠南フォーラム.
+  zh: (本地)大学×本地创作者. 忠南论坛.
+t012:
+  en: Blockchain- and NFT-Based Business Models for Newspapers. 2022 Future of Journalism Conference. Media Today.
+  ja: ブロックチェーンとNFTに基づく新聞社のビジネスモデル. 『2022 ジャーナリズムの未来カンファレンス』. 미디어오늘.
+  zh: 基于区块链与NFT的报社商业模式. 《2022新闻业的未来会议》. 미디어오늘.
+t013:
+  en: Blockchain-Based Business Models for Newspapers. Regional Media Innovation Strategy. Special Lecture, Korea Press Foundation.
+  ja: ブロックチェーンに基づく新聞社のビジネスモデル. 『地域メディア革新戦略』. 한국언론진흥재단 特別講義.
+  zh: 基于区块链的报社商业模式. 《地方媒体创新战略》. 한국언론진흥재단 特别讲座.
+t014:
+  en: Special Lecture on Big Data Analysis Cases and Methodology. Jeonbuk National University.
+  ja: ビッグデータ分析の事例と方法論 特別講義. 全北大学校.
+  zh: 大数据分析案例与方法论特别讲座. 全北大学.
+t015:
+  en: (Local) Universities * Local Creators. Chungnam Social Innovation Forum. Chungnam Social Innovation Center.
+  ja: (ローカル)大学*ローカルクリエイター. 『忠南社会革新フォーラム』. 忠南社会革新センター.
+  zh: (本地)大学*本地创作者. 《忠南社会创新论坛》. 忠南社会创新中心.
+t016:
+  en: Understanding Data Transactions. Special Lecture, Testworks.
+  ja: データ取引の理解. 테스트웍스 特別講義.
+  zh: 数据交易入门. 테스트웍스 特别讲座.
+t017:
+  en: Big Data. Special Lecture, Industry-Academic Cooperation Foundation, Pukyong National University.
+  ja: ビッグデータ. 釜慶大学校 産学協力団 特別講義.
+  zh: 大数据. 釜庆大学 产学合作团 特别讲座.
+t018:
+  en: 'Large-Scale Video Content AI Data: Korea Data Exchange (KDX). Best Practice, Data Dam Project Results Briefing. 2020 Data Promotion Week: Digital New Deal, Data Dam Project Results Briefing.'
+  ja: 大容量動画コンテンツAIデータ-KDX韓国データ取引所. データダム構築成果報告会 優秀事例. 『2020 データ振興週間:デジタル・ニューディール、データダム構築成果報告会』.
+  zh: 大容量视频内容AI数据—KDX韩国数据交易所. 数据大坝建设成果报告会优秀案例. 《2020数据振兴周:数字新政,数据大坝建设成果报告会》.
+t019:
+  en: 'Platform Publicness in the Age of Information Governmentality. Post-COVID-19 and the Age of Information Governmentality: Data and Platform Publicness in the Green New Deal Smart City. Korea Internet Governance Alliance.'
+  ja: 情報統治性時代のプラットフォーム公共性. 『ポスト・コロナ19と情報統治性時代、グリーン・ニューディール・スマートシティのデータとプラットフォーム公共性』. 다자간인터넷거버넌스협의회.
+  zh: 信息治理性时代的平台公共性. 《后新冠与信息治理性时代:绿色新政智慧城市的数据与平台公共性》. 다자간인터넷거버넌스협의회.
+t020:
+  en: The Future of the Korea Data Exchange Leading AI-Based Disruptive Innovation in Distribution. K-Data Grand Conference 2020.
+  ja: 流通分野のAIベース破壊的革新を牽引する韓国データ取引所の未来. K-データ(Data)グランドカンファレンス2020.
+  zh: 引领流通领域AI颠覆式创新的韩国数据交易所之未来. K-数据(Data)大型会议2020.
+t021:
+  en: Platformless Media Blockchain. Crypto MBA, Seoul School of Integrated Sciences and Technologies.
+  ja: プラットフォームレス・メディア・ブロックチェーン. 서울과학종합대학원대학교 クリプトMBA.
+  zh: 无平台媒体区块链. 서울과학종합대학원대학교 加密MBA.
+t022:
+  en: Media Big Data. Special Lecture, Department of Information and Records Studies, Hankuk University of Foreign Studies.
+  ja: メディアビッグデータ. 韓国外国語大学校 情報記録学科 特別講義.
+  zh: 媒体大数据. 韩国外国语大学 信息记录学系 特别讲座.
+t023:
+  en: Case of Building the News Data Analysis System BIGKinds. 2019 Cultural Big Data Analysis and Utilization Training, Korea Culture Information Service Agency.
+  ja: ニュースデータ分析システム「BIGKinds構築」事例. 한국문화정보원 2019 文化ビッグデータ分析・活用教育.
+  zh: 新闻数据分析系统“BIGKinds建设”案例. 한국문화정보원 2019 文化大数据分析与应用培训.
+t024:
+  en: News Big Data Analysis. Special Lecture, Graduate School of Journalism and Broadcasting, Chung-Ang University.
+  ja: ニュースビッグデータ分析. 中央大学校 新聞放送大学院 特別講義.
+  zh: 新闻大数据分析. 中央大学 新闻广播研究生院 特别讲座.
+t025:
+  en: Platformless Media Blockchain. Special Lecture, Department of Media and Communication, Sejong University.
+  ja: プラットフォームレス・メディア・ブロックチェーン. 世宗大学校 メディアコミュニケーション学科 特別講義.
+  zh: 无平台媒体区块链. 世宗大学 媒体传播学系 特别讲座.
+t026:
+  en: News Big Data-Based Journalism Research. Special Lecture, Department of Information and Records Studies, Hankuk University of Foreign Studies.
+  ja: ニュースビッグデータに基づくジャーナリズム研究. 韓国外国語大学校 情報記録学科 特別講義.
+  zh: 基于新闻大数据的新闻学研究. 韩国外国语大学 信息记录学系 特别讲座.
+t027:
+  en: Innovation in News Media Startups. Special Lecture, Department of Journalism and Information, Inha University.
+  ja: ニュースメディア・スタートアップの革新. 仁荷大学校 言論情報学科 特別講義.
+  zh: 新闻媒体创业公司创新. 仁荷大学 言论信息学系 特别讲座.
+t028:
+  en: News Media Startups. Special Lecture, Division of Media and Communication, Hankuk University of Foreign Studies.
+  ja: ニュースメディア・スタートアップ. 韓国外国語大学校 メディアコミュニケーション学部 特別講義.
+  zh: 新闻媒体创业公司. 韩国外国语大学 媒体传播学部 特别讲座.
+t029:
+  en: The Future of Big Data. Special Lecture, Department of Information and Records Studies, Hankuk University of Foreign Studies.
+  ja: ビッグデータの未来. 韓国外国語大学校 情報記録学科 特別講義.
+  zh: 大数据的未来. 韩国外国语大学 信息记录学系 特别讲座.
+t030:
+  en: (News+Media)*Startup. New Media Forum 2017 "Start News Up!", Korea Internet Newspaper Association.
+  ja: (News+Media)*Startup. 한국인터넷신문협회 ニューメディアフォーラム2017「スタート・ニュース・アップ(Start News Up)!」.
+  zh: (News+Media)*Startup. 한국인터넷신문협회 新媒体论坛2017“Start News Up!”.
+t031:
+  en: F8, SV, and Governmentality. Special Lecture, Graduate School of Convergence Science and Technology, Seoul National University.
+  ja: F8, SV, and Governmentality. 서울大學校 融合科学技術大学院 特別講義.
+  zh: F8, SV, and Governmentality. 서울大學校 融合科学技术研究生院 特别讲座.
+t032:
+  en: F8 and Silicon Valley. Special Lecture, KBS.
+  ja: F8 and Silicon Valley. KBS 特別講義.
+  zh: F8 and Silicon Valley. KBS 特别讲座.
+t033:
+  en: BIGKinds and the Future of News Big Data Archives. Colloquium, Department of Information and Records Studies, Hankuk University of Foreign Studies.
+  ja: BIGKindsとニュースビッグデータ・アーカイブの未来. 韓国外国語大学校 情報記録学科 コロキウム.
+  zh: BIGKinds与新闻大数据档案的未来. 韩国外国语大学 信息记录学系 学术沙龙.
+t034:
+  en: How to do things with 'Big Data’. Qualitative Methods Workshop, Korean Association for Communication and Information Studies.
+  ja: How to do things with 'Big Data’. 한국언론정보학회 質的方法論ワークショップ.
+  zh: How to do things with 'Big Data’. 한국언론정보학회 质性方法论工作坊.
+t035:
+  en: Policy Foundations through News Big Data Innovation. Special Lecture, Chungnam National University.
+  ja: ニュースビッグデータ革新による政策基盤. 忠南大学校 特別講義.
+  zh: 通过新闻大数据创新构建政策基础. 忠南大学 特别讲座.
+t036:
+  en: News Big Data Analysis Using BIGKinds. Special Lecture, School of Media, Sookmyung Women's University.
+  ja: BIGKindsを活用したニュースビッグデータ分析. 淑明女子大学校 メディア学部 特別講義.
+  zh: 利用BIGKinds的新闻大数据分析. 淑明女子大学 媒体学部 特别讲座.
+t037:
+  en: News Big Data Analysis Methods. Workshop, Fall Regular Conference, Korean Society for Journalism and Communication Studies.
+  ja: ニュースビッグデータ分析方法. 한국언론학회 秋季定期学術大会 ワークショップ.
+  zh: 新闻大数据分析方法. 한국언론학회 秋季学术年会 工作坊.
+t038:
+  en: News Big Data Analytics. Expert Workshop, Research Institute of Korean Studies, Korea University.
+  ja: News Big Data Analytics. 高麗大学校 民族文化研究所 専門家ワークショップ.
+  zh: News Big Data Analytics. 高丽大学 民族文化研究所 专家工作坊.
+t039:
+  en: The Future of News and the Innovation of News Big Data. Future of Journalism Conference, Media Today.
+  ja: ニュースの未来、ニュースビッグデータの革新. 미디어오늘 ジャーナリズムの未来カンファレンス.
+  zh: 新闻的未来与新闻大数据的创新. 미디어오늘 新闻业的未来会议.
+t040:
+  en: Big Data Composition and Utilization of the News Database (BIGKinds). Innovation in News Big Data. Seminar, Korea Speech, Media & Communication Association.
+  ja: 報道DB(BIGKinds)のビッグデータ構成と活用方法. ニュースビッグデータの革新. 한국소통학회 セミナー.
+  zh: 新闻报道数据库(BIGKinds)的大数据构成与应用方法. 新闻大数据的创新. 한국소통학회 研讨会.
+t041:
+  en: News Big Data Research Using BIGKinds. Seminar, Journalism Research Group, Korean Society for Journalism and Communication Studies.
+  ja: BIGKindsを活用したニュースビッグデータ研究. 한국언론학회 ジャーナリズム研究会セミナー.
+  zh: 利用BIGKinds的新闻大数据研究. 한국언론학회 新闻学研究会研讨会.
+t042:
+  en: News Big Data Research Methods. Special Lecture, Department of Media and Communication, Konkuk University.
+  ja: ニュースビッグデータ研究方法. 建国大学校 メディアコミュニケーション学科 特別講義.
+  zh: 新闻大数据研究方法. 建国大学 媒体传播学系 特别讲座.
+t043:
+  en: Trends and Issues in Building News Big Data Systems. 2nd Invited Expert Seminar, Korea Information Society Development Institute.
+  ja: ニュースビッグデータシステム構築の動向と課題. 한국정보통신정책연구원 第2回専門家招請セミナー.
+  zh: 新闻大数据系统建设的趋势与议题. 한국정보통신정책연구원 第2次专家邀请研讨会.
+t044:
+  en: News Big Data Analysis Methods. Special Lecture, Department of Communication, Seoul National University.
+  ja: ニュースビッグデータ分析方法. 서울大學校 言論情報学科 特別講義.
+  zh: 新闻大数据分析方法. 서울大學校 新闻与传播系 特别讲座.
+t045:
+  en: News Big Data Analysis Methods. Special Lecture, Department of Journalism and Broadcasting, Sejong University.
+  ja: ニュースビッグデータ分析方法. 世宗大学校 新聞放送学科 特別講義.
+  zh: 新闻大数据分析方法. 世宗大学 新闻广播学系 特别讲座.
+t046:
+  en: '26 Years of Newspapers: The History of Newspapers through News Big Data Visualization of 1.5 Million Articles. 117th Communication Studies Forum, Institute of Communication Research, Seoul National University.'
+  ja: 新聞26年:150万件の記事のニュースビッグデータ可視化から見た新聞の歴史. 서울大學校 言論情報研究所 第117回言論情報学フォーラム.
+  zh: 报纸26年:从150万篇报道的新闻大数据可视化看报纸的历史. 서울大學校 言论信息研究所 第117届言论信息学论坛.
+t047:
+  en: '26 Years of Newspapers: The History of Newspapers through News Big Data Visualization of 3.1 Million Articles. BIGKinds Launch Event, Korea Press Foundation.'
+  ja: 新聞26年:310万件の記事のニュースビッグデータ可視化から見た新聞の歴史. 한국언론진흥재단 BIGKinds発足イベント.
+  zh: 报纸26年:从310万篇报道的新闻大数据可视化看报纸的历史. 한국언론진흥재단 BIGKinds启动仪式.
+t048:
+  en: Special Lecture on Big Data. Special Lecture, Graduate School of Policy and Management, Dankook University.
+  ja: ビッグデータ特別講義. 檀国大学校 政策経営大学院 特別講義.
+  zh: 大数据特别讲座. 檀国大学 政策经营研究生院 特别讲座.
+t049:
+  en: 'Analyzing Media-Related Social Phenomena with Big Data 2: News Big Data Analysis Cases. Institute for Media and Culture Studies, Sogang University.'
+  ja: ビッグデータを活用したメディア関連社会現象の分析2:ニュースビッグデータ分析事例. 西江大学校 言論文化研究所.
+  zh: 利用大数据分析媒体相关社会现象2:新闻大数据分析案例. 西江大学 言论文化研究所.
+t050:
+  en: News Big Data Analysis and Utilization. Special Lecture on Digital Journalism, Korea Press Foundation.
+  ja: ニュースビッグデータの分析と活用. 한국언론진흥재단 デジタルジャーナリズム特別講義.
+  zh: 新闻大数据的分析与应用. 한국언론진흥재단 数字新闻特别讲座.
+t051:
+  en: 'Traveling Cinema: "Journal of Musan". Korean Film Archive.'
+  ja: 出張映画館:『ムサンの日記』. 韓国映像資料院.
+  zh: 流动电影院:《茂山日记》. 韩国映像资料院.
+t052:
+  en: 'The Seoul Skyline and the Direction of Urban Growth. National New Growth Engine: The Super High-Rise Construction Industry. 10th International Symposium, Korea Super High-Rise Building Forum.'
+  ja: ソウルのスカイラインと都市成長の方向. 『国家新成長動力、超高層建築産業』. 第10回 韓国超高層建築フォーラム 国際シンポジウム.
+  zh: 首尔天际线与城市增长方向. 《国家新增长动力:超高层建筑产业》. 第10届韩国超高层建筑论坛国际研讨会.
+r001:
+  en: 'Innovation Challenges for Journalism in the AX Era. Seoul: Korea Press Foundation.'
+  ja: 『AX時代のジャーナリズムの革新課題』. ソウル:한국언론진흥재단.
+  zh: 《AX时代新闻业的创新课题》. 首尔:한국언론진흥재단.
+r002:
+  en: '2024–25 Statistical Survey of Domestic Science News Coverage. Seoul: Korea Foundation for the Advancement of Science and Creativity.'
+  ja: 『2024-25年 国内科学報道の現況統計調査』. ソウル:한국과학창의재단.
+  zh: 《2024—25年国内科学新闻报道现状统计调查》. 首尔:한국과학창의재단.
+r003:
+  en: 'How Should Yonhap News Articles Change in the AI Era?. Seoul: Korea News Agency Commission.'
+  ja: 『AI時代に連合ニュースの記事はどう変わるべきか』. ソウル:뉴스통신진흥회.
+  zh: 《人工智能时代联合通讯社的报道应如何改变》. 首尔:뉴스통신진흥회.
+r004:
+  en: 'Chapter 4: Trustworthy Artificial Intelligence and AI Ethics. In C. Park (Ed.), Ethics in the Age of AI or Ethical AI: Technology, Policy, Philosophy. Daegu: Electronic Information Devices Project Group, Daegu-Gyeongbuk Regional Innovation Platform. URL: https://aiethics.netlify.app/tai.'
+  ja: '第4章 信頼できる人工知能と人工知能倫理. 朴賛景(編)『人工知能時代の倫理または倫理的人工知能:技術、政策、哲学』. 大邱:大邱慶北地域革新プラットフォーム 電子情報機器事業団. URL: https://aiethics.netlify.app/tai.'
+  zh: '第4章 可信赖人工智能与人工智能伦理. 朴赞京(编)《人工智能时代的伦理或伦理的人工智能:技术、政策、哲学》. 大邱:大邱庆北地区创新平台电子信息设备事业团. URL: https://aiethics.netlify.app/tai.'
+r005:
+  en: 'Ten Years of China Coverage: The Ten Major Events Seen through News Big Data Analysis. Media Issue, Vol. 3, No. 5. Seoul: Korea Press Foundation.'
+  ja: 中国報道10年:ニュースビッグデータ分析から見た10大事件. 『Media Issue』第3巻第5号. ソウル:한국언론진흥재단.
+  zh: 中国报道10年:从新闻大数据分析看十大事件. 《Media Issue》第3卷第5期. 首尔:한국언론진흥재단.
+r006:
+  en: 'Chapter 4: Internet News Big Data Analysis. 2016 Internet Journalism White Paper, 85–142. Seoul: Korea Press Foundation. (Book chapter).'
+  ja: 第4章 インターネットニュースのビッグデータ分析. 『2016 インターネット言論白書』、85-142。ソウル:한국언론진흥재단. (書籍の章).
+  zh: 第4章 网络新闻大数据分析. 《2016网络舆论白皮书》,85-142。首尔:한국언론진흥재단. (图书章节).
+r007:
+  en: 'News Big Data Analysis of Reporting during Economic Crises: The Foreign Exchange Crisis and the Financial Crisis. News Big Data Analytics & Insights, Vol. 1, No. 5. Seoul: Korea Press Foundation.'
+  ja: 経済危機期の報道のニュースビッグデータ分析:通貨危機と金融危機. 『News Big Data Analytics & Insights』第1巻第5号. ソウル:한국언론진흥재단.
+  zh: 经济危机时期报道的新闻大数据分析:外汇危机与金融危机. 《News Big Data Analytics & Insights》第1卷第5期. 首尔:한국언론진흥재단.
+r008:
+  en: 'Twenty Years of Child-Related Reporting through News Big Data: From "Underfed Children" through "Sex Crimes" to "Child Abuse". News Big Data Analytics & Insights, Vol. 1, No. 4. Seoul: Korea Press Foundation.'
+  ja: ニュースビッグデータで見る児童報道20年:「欠食児童」から「性犯罪」を経て「児童虐待」へ. 『News Big Data Analytics & Insights』第1巻第4号. ソウル:한국언론진흥재단.
+  zh: 从新闻大数据看儿童报道20年:从“失餐儿童”经“性犯罪”到“虐待儿童”. 《News Big Data Analytics & Insights》第1卷第4期. 首尔:한국언론진흥재단.
+r009:
+  en: '16 Years of Hallyu: Hallyu Coverage Seen through News Big Data, and Now the K-pop Era. News Big Data Analytics & Insights, Vol. 1, No. 3. Seoul: Korea Press Foundation.'
+  ja: 韓流16年:ニュースビッグデータで見る韓流報道、今はK-POPの時代. 『News Big Data Analytics & Insights』第1巻第3号. ソウル:한국언론진흥재단.
+  zh: 韩流16年:从新闻大数据看韩流报道,如今是K-pop时代. 《News Big Data Analytics & Insights》第1卷第3期. 首尔:한국언론진흥재단.
+r010:
+  en: '21 Years of Artificial Intelligence: The History of AI through News Big Data. News Big Data Analytics & Insights, Vol. 1, No. 2. Seoul: Korea Press Foundation.'
+  ja: 人工知能21年:ニュースビッグデータで見る人工知能の歴史. 『News Big Data Analytics & Insights』第1巻第2号. ソウル:한국언론진흥재단.
+  zh: 人工智能21年:从新闻大数据看人工智能的历史. 《News Big Data Analytics & Insights》第1卷第2期. 首尔:한국언론진흥재단.
+r011:
+  en: '26 Years of Newspapers: The History of Newspaper Reporting through News Big Data. News Big Data Analytics & Insights, Vol. 1, No. 1. Seoul: Korea Press Foundation.'
+  ja: 新聞26年:ニュースビッグデータで見る新聞報道の歴史. 『News Big Data Analytics & Insights』第1巻第1号. ソウル:한국언론진흥재단.
+  zh: 报纸26年:从新闻大数据看报纸报道的历史. 《News Big Data Analytics & Insights》第1卷第1期. 首尔:한국언론진흥재단.
+r012:
+  en: 'Chapter 6: Structured Journalism, Beyond Data Journalism. 2015 Overseas Media Trends. 213–255. Seoul: Korea Press Foundation. (Book chapter).'
+  ja: 第6章 ストラクチャー・ジャーナリズム、データジャーナリズムを超えて. 『2015 海外メディア動向』. 213-255。ソウル:한국언론진흥재단. (書籍の章).
+  zh: 第6章 结构化新闻,超越数据新闻. 《2015海外媒体动态》. 213-255。首尔:한국언론진흥재단. (图书章节).
+r013:
+  en: 'Explanations of 100 IT Terms Seen in Newspapers. Media Issue, Vol. 1, No. 17. Seoul: Korea Press Foundation.'
+  ja: 新聞で見たIT用語100語の解説. 『Media Issue』第1巻第17号. ソウル:한국언론진흥재단.
+  zh: 报纸中的100个IT术语解读. 《Media Issue》第1卷第17期. 首尔:한국언론진흥재단.
+r014:
+  en: 'IT Dictionary 365 in Plain Language. Seoul: Korea Press Foundation.'
+  ja: 『やさしく解説したIT用語辞典365』. ソウル:한국언론진흥재단.
+  zh: 《通俗易懂的IT术语词典365》. 首尔:한국언론진흥재단.
+r015:
+  en: 'Youth Unemployment: Press Coverage and Public Perception. Media Issue, Vol. 1, No. 14. Seoul: Korea Press Foundation.'
+  ja: 若者の失業:報道と国民意識. 『Media Issue』第1巻第14号. ソウル:한국언론진흥재단.
+  zh: 青年失业:媒体报道与国民认知. 《Media Issue》第1卷第14期. 首尔:한국언론진흥재단.
+r016:
+  en: 'The Network of Outrageous Remarks: A Ten-Year History of Coverage of Japanese Outrageous Remarks through Newspaper News Big Data Analysis. Media Issue, Vol. 1, No. 12. Seoul: Korea Press Foundation.'
+  ja: 妄言のネットワーク:新聞ニュースビッグデータ分析から見た日本の妄言報道10年史. 『Media Issue』第1巻第12号. ソウル:한국언론진흥재단.
+  zh: 妄言的网络:从报纸新闻大数据分析看日本妄言报道十年史. 《Media Issue》第1卷第12期. 首尔:한국언론진흥재단.
+r017:
+  en: 'Accuracy, independence, and impartiality: How legacy media and digital natives approach standards in the digital age. Translated by D. Park, J. Yang, & S. Kim (2015.1.), Journalism Principles in the Digital Age. Korea Press Foundation. (Co-responsible translation).'
+  ja: 'Accuracy, independence, and impartiality: How legacy media and digital natives approach standards in the digital age. 朴大旻、梁廷愛、金善鎬 訳(2015.1.)『デジタル時代のジャーナリズム原則』. 한국언론진흥재단. (共同責任翻訳).'
+  zh: 'Accuracy, independence, and impartiality: How legacy media and digital natives approach standards in the digital age. 朴大旻、梁廷爱、金善镐 译(2015.1.)《数字时代的新闻原则》. 한국언론진흥재단. (共同负责翻译).'
+m001:
+  en: '[Media Forum]. 2022 Data Journalism Korea Conference: The Fifth Korea Data Journalism Awards Focus on the Rights of Children, Women, and Minorities. Newspaper & Broadcasting. Seoul: Korea Press Foundation.'
+  ja: '[メディアフォーラム]. 2022 データジャーナリズム・コリア・カンファレンス:第5回を迎えた韓国データジャーナリズム・アワード、児童・女性・マイノリティの人権に注目. 『新聞と放送』. ソウル:한국언론진흥재단.'
+  zh: '[媒体论坛]. 2022数据新闻韩国会议:迎来第五届的韩国数据新闻奖关注儿童、女性与少数群体人权. 《报纸与广播》. 首尔:한국언론진흥재단.'
+m002:
+  en: 'AI: Cases of Building AI Training Data from Domestic Broadcast Video, Focusing on AI Hub. Media Issue & Trend, Vol. 52. Naju: Korea Radio Promotion Association.'
+  ja: AI_国内放送動画に基づくAI学習データ構築事例:AIハブを中心に. 『メディア・イシュー&トレンド』第52巻. 羅州:한국방송통신전파진흥원.
+  zh: AI_国内广播视频AI训练数据构建案例:以AI Hub为中心. 《媒体议题与趋势》第52卷. 罗州:한국방송통신전파진흥원.
+m003:
+  en: '[Focus Check: Reviewing Cryptocurrency Reporting] Problems in Cryptocurrency Reporting Seen through the Luna Coin Crisis. Newspaper & Broadcasting. Seoul: Korea Press Foundation.'
+  ja: '[集中点検:暗号資産報道の点検]ルナコイン事態から見た暗号資産報道の問題点. 『新聞と放送』. ソウル:한국언론진흥재단.'
+  zh: '[重点检查:加密货币报道检视]从Luna币事件看加密货币报道的问题. 《报纸与广播》. 首尔:한국언론진흥재단.'
+m004:
+  en: 'Media Is the Core of the AI Revolution: Introducing AI Training Data from Large-Scale Video Content. AI·DATA INSIGHT. Vol. 11. Daegu: National Information Society Agency.'
+  ja: メディアは人工知能革命の核心:大容量動画コンテンツ人工知能学習用データの紹介. 『AI·DATA INSIGHT』. 第11巻. 大邱:한국정보화진흥원.
+  zh: 媒体是人工智能革命的核心:大容量视频内容人工智能训练数据介绍. 《AI·DATA INSIGHT》. 第11卷. 大邱:한국정보화진흥원.
+m005:
+  en: From Investment Attraction to Listing for Content Startups. Venture Square.
+  ja: コンテンツ・スタートアップの投資誘致から上場まで. 『ベンチャースクエア』.
+  zh: 内容创业公司从融资到上市. 《Venture Square》.
+m006:
+  en: 'Media Blockchain: Between Innovation and Revolution. Venture Square.'
+  ja: メディア・ブロックチェーン、革新と革命の間. 『ベンチャースクエア』.
+  zh: 媒体区块链:创新与革命之间. 《Venture Square》.
+m007:
+  en: 'Toward "End of War and Peace" with "Denuclearization" as Leverage: The Third Inter-Korean Summit through News Big Data. Newspaper & Broadcasting. Seoul: Korea Press Foundation.'
+  ja: 「非核化」をテコに「終戦と平和」へ:ニュースビッグデータで見る第3回南北首脳会談. 『新聞と放送』. ソウル:한국언론진흥재단.
+  zh: 以“无核化”为杠杆迈向“终战与和平”:从新闻大数据看第三次朝韩首脑会谈. 《报纸与广播》. 首尔:한국언론진흥재단.
+m008:
+  en: 'New Year Special: New Year Keywords of the Past Decade: "Competitiveness" and "North Korea". Newspaper & Broadcasting. Seoul: Korea Press Foundation.'
+  ja: 新年企画:10年間の新年の話題:「競争力」「北朝鮮」. 『新聞と放送』. ソウル:한국언론진흥재단.
+  zh: 新年策划:十年间的新年话题:“竞争力”“朝鲜”. 《报纸与广播》. 首尔:한국언론진흥재단.
+m009:
+  en: 'How Big Data Is Used by Different Users and Business Models for News Organizations. Newspaper & Broadcasting. Seoul: Korea Press Foundation.'
+  ja: 利用者別ビッグデータ活用法と報道機関の事業モデルの提示. 『新聞と放送』. ソウル:한국언론진흥재단.
+  zh: 面向不同用户的大数据应用方法与媒体机构业务模式提议. 《报纸与广播》. 首尔:한국언론진흥재단.
+m010:
+  en: '[Book Review] Stefan Weitz, Search: How the Data Explosion Makes Us Smarter (Korean edition). KISO Journal, No. 20. Seoul: Korea Internet Self-Governance Organization.'
+  ja: <書評>ステファン・ワイツ著『検索が変える未来を検索する』. 『KISOジャーナル』第20号. ソウル:한국인터넷자율정책기구.
+  zh: <书评>斯特凡·魏茨 著《搜索改变的未来》. 《KISO期刊》第20期. 首尔:한국인터넷자율정책기구.
+m011:
+  en: 'Is "Democracy Technology" Evolving? A Short History of Information and Communication Technology for Democracy. ICT Humanities and Social Science Convergence Trends. Vol. 12, 79–83. Jincheon: Korea Information Society Development Institute.'
+  ja: 「民主主義の技術」は進化するのか? - 民主主義のための情報通信技術の短い歴史. 『ICT人文社会融合動向』. 第12巻、79-83。鎮川:한국정보통신정책연구원.
+  zh: “民主技术”在进化吗?—民主主义信息通信技术简史. 《ICT人文社会融合动态》. 第12卷,79-83。镇川:한국정보통신정책연구원.
+m012:
+  en: 'The Need for a Sharing Economy between News Organizations and Big Data Analytics Startups. Newspaper & Broadcasting. Seoul: Korea Press Foundation.'
+  ja: 報道機関とビッグデータ分析スタートアップ間のシェアリングエコノミーの必要性. 『新聞と放送』. ソウル:한국언론진흥재단.
+  zh: 媒体机构与大数据分析创业公司之间需要共享经济. 《报纸与广播》. 首尔:한국언론진흥재단.
+m013:
+  en: 'Broadened Research Scope Draws Attention, with a Pledge to Resolve Social Conflict: 2014 Fall Regular Conference of the Korean Society for Journalism and Communication Studies. Newspaper & Broadcasting. Seoul: Korea Press Foundation.'
+  ja: 研究の外延拡大が注目、「社会葛藤解決への努力」も誓う-2014年 한국언론학회 秋季定期学術大会. 『新聞と放送』. ソウル:한국언론진흥재단.
+  zh: 研究外延扩大引人关注,亦承诺“努力化解社会冲突”—2014年 한국언론학회 秋季学术年会. 《报纸与广播》. 首尔:한국언론진흥재단.
+b001:
+  en: 'Media Artificial Intelligence: Focusing on Deep Learning Applications in Video (Foundation for Broadcast Culture Series 238)'
+  ja: メディア人工知能:映像分野でのディープラーニング活用を中心に(放送文化振興叢書238)
+  zh: 媒体人工智能:以视频领域深度学习应用为中心(广播文化振兴丛书238)
+  pub_en: 'Seoul: Yulgok Publishing'
+  pub_ja: ソウル:栗谷出版社
+  pub_zh: 首尔:栗谷出版社
+b002:
+  en: Blockchain-Based Business Models for Newspapers
+  ja: ブロックチェーンベースの新聞社ビジネスモデル
+  zh: 基于区块链的报社商业模式
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:한국언론진흥재단
+  pub_zh: 首尔:한국언론진흥재단
+b003:
+  en: Media Innovation and News Storytelling
+  ja: メディア革新とニュースストーリーテリング
+  zh: 媒体创新与新闻叙事
+  pub_en: 'Seoul: Korea National Open University Press'
+  pub_ja: ソウル:韓國放送通信大學校出版文化院
+  pub_zh: 首尔:韓國放送通信大學校出版文化院
+b004:
+  en: 'Media Blockchain: The Technology of Platformlessness'
+  ja: メディア・ブロックチェーン、プラットフォームレスの技術
+  zh: 媒体区块链:无平台化的技术
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:한국언론진흥재단
+  pub_zh: 首尔:한국언론진흥재단
+b005:
+  en: News Media Startup Accelerators
+  ja: ニュースメディア・スタートアップ・アクセラレーター
+  zh: 新闻媒体创业加速器
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:한국언론진흥재단
+  pub_zh: 首尔:한국언론진흥재단
+b006:
+  en: 'News Media Startups: Ecosystem and Business Models'
+  ja: ニュースメディア・スタートアップ:エコシステムとビジネスモデル
+  zh: 新闻媒体创业公司:生态与商业模式
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:한국언론진흥재단
+  pub_zh: 首尔:한국언론진흥재단
+b007:
+  en: Strategies for Revitalizing Media Culture Technology
+  ja: メディア文化技術の活性化方策
+  zh: 媒体文化技术活跃化方案
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:한국언론진흥재단
+  pub_zh: 首尔:한국언론진흥재단
+b008:
+  en: A Study of User-Participatory News Big Data Services
+  ja: 利用者参加型ニュースビッグデータサービス研究
+  zh: 用户参与型新闻大数据服务研究
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:한국언론진흥재단
+  pub_zh: 首尔:한국언론진흥재단
+b009:
+  en: A Study of News Big Data Analysis Systems
+  ja: ニュースビッグデータ分析システム研究
+  zh: 新闻大数据分析系统研究
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:한국언론진흥재단
+  pub_zh: 首尔:한국언론진흥재단
+b010:
+  en: Innovation Strategies for the Smart Media News Ecosystem
+  ja: スマートメディア・ニュースエコシステムの革新戦略
+  zh: 智能媒体新闻生态创新战略
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:한국언론진흥재단
+  pub_zh: 首尔:한국언론진흥재단
+2025.10.24|연합뉴스:
+  en: Gangwon Journalists Association, Korean Society for Journalism and Communication Studies, and Press Arbitration Commission Hold AI Utilization Strategy Seminar
+  ja: 江原記者協会・한국언론학회・言論仲裁委員会、AI活用戦略セミナー
+  zh: 江原记者协会、한국언론학회、新闻仲裁委员会举办AI应用战略研讨会
+  press_en: Yonhap News Agency
+  press_ja: 聯合ニュース
+  press_zh: 联合通讯社
+2025.8.27|스포츠동아:
+  en: Korean Society for Media Policy Studies Holds Academic Seminar on 'Coexistence of AI and Journalism'
+  ja: 한국미디어정책학회、『AIとジャーナリズムの共存』学術セミナー
+  zh: 한국미디어정책학회举办“人工智能与新闻业共存”学术研讨会
+  press_en: Sports Donga
+  press_ja: スポーツ東亜
+  press_zh: 体育东亚
+2025.4.30|반론보도닷컴:
+  en: 'Similar Articles across Media: Healthy Journalism Depends on the Diversity of Sources'
+  ja: メディアごとに似た記事…健全なジャーナリズムは取材源の多様性にかかっている
+  zh: 各家媒体报道雷同……健康的新闻业取决于信息来源的多样性
+  press_en: Banron Bodo (Rebuttal Report)
+  press_ja: 反論報道ドットコム
+  press_zh: 反论报道网
+2025.1.17|내일신문:
+  en: Democratic Party Mounts 'Public Opinion Campaign' Ahead of Veto on 'AI Textbooks'
+  ja: 『AI教科書』拒否権を前に民主党が『世論戦』
+  zh: “AI教科书”否决权在即,民主党展开“舆论战”
+  press_en: Naeil Shinmun
+  press_ja: 内日新聞
+  press_zh: 内日新闻
+2024.9.24|중도일보:
+  en: Forum Opens to Explore Generative AI Use and Innovation in Newsrooms
+  ja: 生成AI技術のニュースルーム活用と革新を探る場が開かれる
+  zh: 探讨生成式AI技术在新闻编辑室应用与创新的论坛举行
+  press_en: Joongdo Ilbo
+  press_ja: 中道日報
+  press_zh: 中道日报
+2024.7.18|아주경제:
+  en: '''What Is the Role of Science Journalism in the AI Era?''... Science Journalists Conference Opens Today'
+  ja: 「AI時代の科学報道の役割は」…本日科学記者大会開催
+  zh: “人工智能时代科学新闻的作用是什么”……科学记者大会今日举行
+  press_en: Ajunews
+  press_ja: 亜洲経済
+  press_zh: 亚洲经济
+2024.6.18|경향신문:
+  en: Controversy over Lee Jae-myung's 'Inappropriate View of the Press' Spreads... 'Encourages Partisan Journalism'
+  ja: 李在明氏の「不適切な言論観」論争拡大…「党派的ジャーナリズムを助長」
+  zh: 李在明“不当媒体观”争议扩大……“助长党派性新闻”
+  press_en: The Kyunghyang Shinmun
+  press_ja: 京郷新聞
+  press_zh: 京乡新闻
+2024.5.30|한국경제:
+  en: '[Book Village] If AI Is Applied to Media... ''Media Artificial Intelligence,'' a Book Combining Theory and Practice'
+  ja: '[本の村]AIをメディアに適用するなら…理論と実務を兼ね備えた本『メディア人工知能』'
+  zh: '[图书村]如果把AI应用于媒体……兼具理论与实务的《媒体人工智能》'
+  press_en: The Korea Economic Daily
+  press_ja: 韓国経済新聞
+  press_zh: 韩国经济新闻
+2024.3.6|미디어펜:
+  en: Korean Society for Journalism and Communication Studies Symposium on 'Corporate ESG and the Mutually Beneficial Role of the Press and Media'
+  ja: 한국언론학회「企業ESGとメディアの共生的役割」シンポジウム
+  zh: 한국언론학회“企业ESG与媒体的共生作用”研讨会
+  press_en: MediaPen
+  press_ja: メディアペン
+  press_zh: MediaPen
+2023.12.11|충청뉴스:
+  en: Professors Park Han-na and Park Dae-min of Sun Moon University Win Paper of the Year from the Korean Society for Advertising and PR Practices
+  ja: 鮮文大学校の朴ハンナ・朴大旻教授、広告PR実学会『今年の論文賞』
+  zh: 鲜文大学朴汉娜、朴大旻教授荣获广告PR实学会“年度论文奖”
+  press_en: Chungcheong News
+  press_ja: 忠清ニュース
+  press_zh: 忠清新闻
+2023.11.14|한국기자협회:
+  en: '''AI Companies Should Consider the News Ecosystem and Cooperate with the Press on Technology'''
+  ja: 「AI企業は報道・ニュースエコシステムを考慮し技術協力を」
+  zh: “人工智能企业应关注媒体与新闻生态并开展技术合作”
+  press_en: Journalists Association of Korea
+  press_ja: 韓国記者協会
+  press_zh: 韩国记者协会
+2022.7.12|매경이코노미:
+  en: 'A Strong NFT Country Is a Cultural Powerhouse: ''Beyond Artworks to a New Financial Industry'''
+  ja: NFT強国が文化強国…「芸術品を超えて新金融産業へ」
+  zh: NFT强国即文化强国……“超越艺术品,迈向新金融产业”
+  press_en: Maekyung Economy
+  press_ja: 毎経エコノミー
+  press_zh: 每经经济
+2022.06.01|미디어오늘:
+  en: Crypto for Reading Articles? News Organizations Introduce 'Reader Reward Systems'
+  ja: 記事を読めばコイン?「読者報酬システム」を導入する報道機関
+  zh: 读文章就能赚币?推出“读者奖励系统”的媒体机构
+  press_en: Media Today
+  press_ja: メディア・トゥデイ
+  press_zh: Media Today
+2021.11.22|헬스인뉴스:
+  en: Korea Health Communication Association Second-Half Conference Concludes Korea Press Foundation Session on 'Quality Evaluation of Infectious Disease Reporting'
+  ja: 한국헬스커뮤니케이션학회 後期学術大会「感染症報道の品質評価」言論振興財団セッション盛況
+  zh: 한국헬스커뮤니케이션학회下半年学术大会“传染病报道质量评估”言论振兴财团专场圆满结束
+  press_en: Health in News
+  press_ja: ヘルス・イン・ニュース
+  press_zh: Health in News
+2021.8.9|IPN뉴스:
+  en: Sejong Center for Creative Economy and Innovation Joins Sun Moon University to Foster Local Creators
+  ja: 世宗創造経済革新センター、鮮文大学校と提携しローカルクリエイター育成へ
+  zh: 世宗创造经济革新中心携手鲜文大学培育本地创作者
+  press_en: IPN News
+  press_ja: IPNニュース
+  press_zh: IPN新闻
+2020.6|MBN:
+  en: '''The News Footage You Are Watching Now Is Building Artificial Intelligence'''
+  ja: 「いまご覧のニュース映像が人工知能を作ります」
+  zh: “您现在观看的新闻视频正在造就人工智能”
+  press_en: MBN
+  press_ja: MBN
+  press_zh: MBN
+2020.6.4|매일경제신문:
+  en: KDX, Korea's Leading Data Exchange... Video Data Gives Wings to 'AI Hub'
+  ja: 韓国代表データ取引所KDX…動画データで『AIハブ』に翼
+  zh: 韩国代表性数据交易所KDX……视频数据为“AI Hub”插上翅膀
+  press_en: Maeil Business Newspaper
+  press_ja: 毎日経済新聞
+  press_zh: 每日经济新闻

@@ -67,9 +67,9 @@ positions:
   title_zh: 《地区与传播》 编委
 - period: 2025.7.-2025.12.
   title: <한국PD연합회> 교육운영위원
-  title_en: Member, Education Committee, Korea Producers' Association (한국PD연합회)
-  title_ja: 韓国PD連合会 教育運営委員
-  title_zh: 韩国PD联合会 教育运营委员
+  title_en: Member, Education Committee, Korean Producers & Directors Association
+  title_ja: 한국PD연합회 (Korean Producers & Directors Association) 教育運営委員
+  title_zh: 한국PD연합회 (Korean Producers & Directors Association) 教育运营委员
 - period: 2024.10.-2025.11.
   title: 한국언론학회 연구이사
   title_en: Research Director, Korean Society for Journalism and Communication Studies
@@ -77,9 +77,9 @@ positions:
   title_zh: 한국언론학회 (Korean Society for Journalism and Communication Studies) 研究理事
 - period: 2024.08.-2025.05.
   title: 사이언스미디어센터 설립위원
-  title_en: Founding Committee Member, Science Media Centre (Korea)
-  title_ja: サイエンスメディアセンター 設立委員
-  title_zh: 科学媒体中心 创设委员
+  title_en: Founding Committee Member, Science Media Center Korea
+  title_ja: 사이언스미디어센터 (Science Media Center Korea) 設立委員
+  title_zh: 사이언스미디어센터 (Science Media Center Korea) 创设委员
 - period: 2023.3.-2024.12.
   title: 뉴스통신진흥회 연구학술위원
   title_en: Research and Academic Committee Member, Korea News Agency Commission
@@ -131,10 +131,10 @@ positions:
   title_ja: 한국언론학회 (Korean Society for Journalism and Communication Studies) 研究理事
   title_zh: 한국언론학회 (Korean Society for Journalism and Communication Studies) 研究理事
 - period: 2020.11.
-  title: 중소기업벤처기업부 주최 인공지능 챔피언십 2020 멘토
+  title: 중소벤처기업부 주최 인공지능 챔피언십 2020 멘토
   title_en: Mentor, AI Championship 2020, hosted by the Ministry of SMEs and Startups
-  title_ja: 중소기업벤처기업부 (Ministry of SMEs and Startups)主催 AIチャンピオンシップ2020 メンター
-  title_zh: 중소기업벤처기업부 (Ministry of SMEs and Startups)主办 AI冠军赛2020 导师
+  title_ja: 중소벤처기업부 (Ministry of SMEs and Startups)主催 AIチャンピオンシップ2020 メンター
+  title_zh: 중소벤처기업부 (Ministry of SMEs and Startups)主办 AI冠军赛2020 导师
 - period: 2020.11.
   title: 한국정보화진흥원 주최 AI해커톤 심사위원
   title_en: Judge, AI Hackathon, hosted by the National Information Society Agency
@@ -182,9 +182,9 @@ positions:
   title_zh: 漢陽大學校 言论信息研究生院 兼职教授
 - period: 2018.1.
   title: 한국HCI학회 학술위원
-  title_en: Academic Committee Member, Human-Computer Interaction Korea (HCI Korea)
-  title_ja: 韓国HCI学会 学術委員
-  title_zh: 韩国HCI学会 学术委员
+  title_en: Academic Committee Member, The HCI Society of Korea
+  title_ja: 한국HCI학회 (The HCI Society of Korea) 学術委員
+  title_zh: 한국HCI학회 (The HCI Society of Korea) 学术委员
 - period: 2017.6. –2017.12.
   title: 서울특별시 행정데이터 통합 및 열린데이터광장 사업 자문위원
   title_en: Advisory Member, Seoul Metropolitan Government Administrative Data Integration and Open Data Plaza Project
@@ -499,9 +499,9 @@ awards:
   field_en: Paper
   field_ja: 論文
   field_zh: 论文
-  text_en: Paper of the Year, Korean Society for Advertising and PR Practices (A Big Data Analysis of News on ESG Issues)
-  text_ja: 広告PR実学会 今年の論文賞(ESG課題に関するニュースビッグデータ分析研究)
-  text_zh: 广告PR实学会 年度论文奖(关于ESG议题的新闻大数据分析研究)
+  text_en: Paper of the Year, Korea Academy of Practical Advertising and Public Relations (A Big Data Analysis of News on ESG Issues)
+  text_ja: 광고PR실학회 (Korea Academy of Practical Advertising and Public Relations) 今年の論文賞(ESG課題に関するニュースビッグデータ分析研究)
+  text_zh: 광고PR실학회 (Korea Academy of Practical Advertising and Public Relations) 年度论文奖(关于ESG议题的新闻大数据分析研究)
 - field: 논문
   year: '2018'
   text: '<사이버커뮤니케이션학회> 신진학자 우수논문상 (시장 자유주의 통치성의 계보학: 스타트업 담론을 통해 본 정보통치성의 대두)'
@@ -789,9 +789,9 @@ projects:
   title_en: Economic Journalism Research Support Program
   title_ja: 経済ジャーナリズム研究支援事業
   title_zh: 经济新闻研究资助项目
-  funder_en: Korean Society for Communication Studies
-  funder_ja: 韓国コミュニケーション学会
-  funder_zh: 韩国传播学会
+  funder_en: Korean Communication Association
+  funder_ja: 한국커뮤니케이션학회 (Korean Communication Association)
+  funder_zh: 한국커뮤니케이션학회 (Korean Communication Association)
   role_en: Principal Investigator
   role_ja: 研究責任者
   role_zh: 项目负责人

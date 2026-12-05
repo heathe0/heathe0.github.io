@@ -1,0 +1,130 @@
+AI 시대 뉴스 콘텐츠의 가치와 언론사의 저작권 사업 추진 방안 ||| The Value of News Content in the AI Era and Strategies for Publishers' Copyright Business ||| AI時代のニュースコンテンツの価値と報道機関の著作権事業の推進方策 ||| 人工智能时代新闻内容的价值与媒体著作权业务推进方案
+서울: 여의도 FKI타워 루비홀 ||| Seoul: Ruby Hall, FKI Tower, Yeouido ||| ソウル:汝矣島 FKIタワー ルビーホール ||| 首尔:汝矣岛FKI大厦红宝石厅
+저널리즘 AX 전략 ||| Journalism AX Strategy ||| ジャーナリズムAX戦略 ||| 新闻业AX战略
+사이버커뮤니케이션학회 가을철정기학술대회 ||| Fall Regular Conference, Cybercommunication Academic Society ||| 사이버커뮤니케이션학회 秋季定期学術大会 ||| 사이버커뮤니케이션학회 秋季学术年会
+서울: 한양대학교 ||| Seoul: Hanyang University ||| ソウル:漢陽大學校 ||| 首尔:漢陽大學校
+저널리즘 AI 전환을 위한 노동 관점의 언론사 AI 단체협약 가이드라인 ||| AI Collective Agreement Guidelines for News Organizations from a Labor Perspective for Journalism's AI Transition ||| ジャーナリズムのAI転換に向けた労働の観点からの報道機関AI団体協約ガイドライン ||| 面向新闻业人工智能转型的劳动视角媒体人工智能集体协议指南
+한국언론정보학회 가을철 정기학술대회 서울: 연세대학교 ||| Fall Regular Conference, Korean Association for Communication and Information Studies. Seoul: Yonsei University ||| 한국언론정보학회 秋季定期学術大会。ソウル:延世大学校 ||| 한국언론정보학회 秋季学术年会。首尔:延世大学
+뉴스 의미연결망 시계열 분석을 위한 연결정도 중앙성의 정규화: 로그 변환 연결정도 중앙성의 기준연도 기반 Z-score 표준화 방법 ||| Normalizing Degree Centrality for Time-Series Analysis of News Semantic Networks: A Base-Year Z-Score Standardization of Log-Transformed Degree Centrality ||| ニュース意味ネットワークの時系列分析のための次数中心性の正規化:対数変換次数中心性の基準年ベースZスコア標準化手法 ||| 面向新闻语义网络时间序列分析的度中心性标准化:基于基准年份的对数变换度中心性Z分数标准化方法
+2026년 한국언론학회 가을철 정기학술대회 ||| 2026 Fall Regular Conference, Korean Society for Journalism and Communication Studies ||| 2026年 한국언론학회 秋季定期学術大会 ||| 2026年 한국언론학회 秋季学术年会
+경기: 아주대학교 ||| Gyeonggi: Ajou University ||| 京畿:亜洲大学校 ||| 京畿:亚洲大学
+뉴스 빅데이터 분석을 통해 본 한국 과학기술 보도의 IT화, 산업화, 사회화 ||| ITization, Industrialization, and Socialization of Korean Science and Technology Reporting: A News Big Data Analysis ||| ニュースビッグデータ分析から見た韓国の科学技術報道のIT化・産業化・社会化 ||| 从新闻大数据分析看韩国科技报道的IT化、产业化与社会化
+인공지능으로 증강된 소통 ||| Communication Augmented by Artificial Intelligence ||| 人工知能で拡張されたコミュニケーション ||| 人工智能增强的沟通
+한국소통학회 봄철 정기학술대회 카카오 후원세션 ||| Spring Regular Conference, Korea Speech, Media & Communication Association (Kakao-Sponsored Session) ||| 한국소통학회 春季定期学術大会 カカオ後援セッション ||| 한국소통학회 春季学术年会 Kakao赞助专场
+경기: 중부대학교 ||| Gyeonggi: Joongbu University ||| 京畿:中部大学校 ||| 京畿:中部大学
+AI 기반 정치 뉴스 학습 데이터 구축 및 논조 분석 ||| Building AI Training Data for Political News and Analyzing Tone ||| AIベースの政治ニュース学習データの構築と論調分析 ||| 基于人工智能的政治新闻训练数据构建与论调分析
+사이버커뮤니케이션학회 봄철정기학술대회 ||| Spring Regular Conference, Cybercommunication Academic Society ||| 사이버커뮤니케이션학회 春季定期学術大会 ||| 사이버커뮤니케이션학회 春季学术年会
+경주: 코모도호텔 ||| Gyeongju: Commodore Hotel ||| 慶州:コモドホテル ||| 庆州:科莫多酒店
+현대 시장 자유주의 통치성 연구 ||| A Study of Contemporary Market-Liberal Governmentality ||| 現代市場自由主義統治性研究 ||| 当代市场自由主义治理性研究
+2026년 언론과사회 기획세미나 ||| 2026 Planning Seminar, Journalism and Society ||| 2026年 『言論と社会』企画セミナー ||| 2026年《言论与社会》策划研讨会
+서울: 서강대학교 ||| Seoul: Sogang University ||| ソウル:西江大学校 ||| 首尔:西江大学
+Qwen 기반 DQN 강화학습을 활용한 인용문 QA 데이터셋 최적화 연구 ||| Optimizing a Quotation QA Dataset with Qwen-Based DQN Reinforcement Learning ||| Qwenベース DQN強化学習を用いた引用文QAデータセットの最適化研究 ||| 基于Qwen的DQN强化学习的引文QA数据集优化研究
+2025 한국정보기술학회 추계 종합학술대회 ||| 2025 Fall Comprehensive Conference, Korean Institute of Information Technology ||| 2025 한국정보기술학회 秋季総合学術大会 ||| 2025 한국정보기술학회 秋季综合学术大会
+제주: 메종 글래드 제주 ||| Jeju: Maison Glad Jeju ||| 済州:メゾングラッド済州 ||| 济州:Maison Glad济州酒店
+(공동교신저자, 한국정보기술학회 추계종합술학술대회 일반 부문 우수논문상) ||| (Co-corresponding author; Excellent Paper Award, General Category, Fall Comprehensive Conference, Korean Institute of Information Technology) ||| (共同責任著者、한국정보기술학회 秋季総合学術大会 一般部門優秀論文賞) ||| (共同通讯作者,한국정보기술학회 秋季综合学术大会 普通组优秀论文奖)
+신유물론에서 신미디어론으로 ||| From New Materialism to New Media Theory ||| 新唯物論から新メディア論へ ||| 从新唯物主义到新媒介论
+한국언론정보학회 가을철 정기학술대회 대주제 세션 ||| Fall Regular Conference, Korean Association for Communication and Information Studies (Main Theme Session) ||| 한국언론정보학회 秋季定期学術大会 大主題セッション ||| 한국언론정보학회 秋季学术年会 主题专场
+서울: 서울대학교 ||| Seoul: Seoul National University ||| ソウル:서울大學校 ||| 首尔:서울大學校
+지역 언론사의 AI 크롤러 대응: robots.txt 내용분석 ||| Local News Organizations' Responses to AI Crawlers: A Content Analysis of robots.txt ||| 地域報道機関のAIクローラー対応:robots.txt内容分析 ||| 地方媒体对AI爬虫的应对:robots.txt内容分析
+사이버커뮤니케이션학회 가을철 정기학술대회 ||| Fall Regular Conference, Cybercommunication Academic Society ||| 사이버커뮤니케이션학회 秋季定期学術大会 ||| 사이버커뮤니케이션학회 秋季学术年会
+서울: 숙명여자대학교 ||| Seoul: Sookmyung Women's University ||| ソウル:淑明女子大学校 ||| 首尔:淑明女子大学
+AI 검색 시대의 지역 언론의 대응 방안 ||| How Local Media Should Respond in the Age of AI Search ||| AI検索時代における地域報道機関の対応策 ||| AI搜索时代地方媒体的应对方案
+춘천: 강원언론학회 세미나 ||| Chuncheon: Seminar, Gangwon Society for Journalism Studies ||| 春川:강원언론학회 セミナー ||| 春川:강원언론학회 研讨会
+뉴스 인용문 활용 QA 데이터세트 ||| A QA Dataset Using News Quotations ||| ニュース引用文を活用したQAデータセット ||| 利用新闻引文的QA数据集
+한국언론학회 가을철 정기학술대회 ||| Fall Regular Conference, Korean Society for Journalism and Communication Studies ||| 한국언론학회 秋季定期学術大会 ||| 한국언론학회 秋季学术年会
+서울: 성균관대학교 ||| Seoul: Sungkyunkwan University ||| ソウル:成均館大学校 ||| 首尔:成均馆大学
+(공동교신저자) ||| (Co-corresponding author) ||| (共同責任著者) ||| (共同通讯作者)
+뉴스 기사의 AI 검색엔진 최적화(AIEO) 실행 전략 ||| Implementation Strategies for AI Engine Optimization (AIEO) of News Articles ||| ニュース記事のAI検索エンジン最適化(AIEO)実行戦略 ||| 新闻报道的AI搜索引擎优化(AIEO)实施策略
+한국 언론사의 AI 크롤러 정책: robots.txt 분석을 중심으로 ||| AI Crawler Policies of Korean News Organizations: Focusing on robots.txt Analysis ||| 韓国報道機関のAIクローラー方針:robots.txt分析を中心に ||| 韩国媒体的AI爬虫政策:以robots.txt分析为中心
+공공 인공지능으로서 신뢰할 수 있는 저널리즘 인공지능 ||| Trustworthy Journalism AI as Public AI ||| 公共人工知能としての信頼できるジャーナリズム人工知能 ||| 作为公共人工智能的可信赖新闻人工智能
+한국미디어정책학회 세미나 ||| Seminar, Korean Society for Media Policy Studies ||| 한국미디어정책학회 セミナー ||| 한국미디어정책학회 研讨会
+서울: FKI타워 파인 ||| Seoul: Pine Hall, FKI Tower ||| ソウル:FKIタワー パイン ||| 首尔:FKI大厦松厅
+한국 AI 담론의 정치화: 2000-2025년 한국 AI 보도에 대한 뉴스 빅데이터 분석 ||| The Politicization of AI Discourse in Korea: A News Big Data Analysis of Korean AI Coverage, 2000–2025 ||| 韓国AI言説の政治化:2000〜2025年の韓国AI報道に関するニュースビッグデータ分析 ||| 韩国人工智能话语的政治化:对2000—2025年韩国人工智能报道的新闻大数据分析
+한국언론정보학회 봄철 정기학술대회 대주제 세션 ||| Spring Regular Conference, Korean Association for Communication and Information Studies (Main Theme Session) ||| 한국언론정보학회 春季定期学術大会 大主題セッション ||| 한국언론정보학회 春季学术年会 主题专场
+부산: 부경대학교 ||| Busan: Pukyong National University ||| 釜山:釜慶大学校 ||| 釜山:釜庆大学
+인공지능 학습과 자동화된 내용분석을 위한 정확도와 크리펜돌프 알파 간의 환산 ||| Converting Between Accuracy and Krippendorff's Alpha for AI Training and Automated Content Analysis ||| 人工知能学習と自動化された内容分析のための正確度とクリッペンドルフのアルファの換算 ||| 面向人工智能训练与自动化内容分析的准确率与克里彭多夫阿尔法系数之间的换算
+한국언론학회 봄철 정기학술대회 ||| Spring Regular Conference, Korean Society for Journalism and Communication Studies ||| 한국언론학회 春季定期学術大会 ||| 한국언론학회 春季学术年会
+서울: 이화여자대학교 ||| Seoul: Ewha Womans University ||| ソウル:梨花女子大学校 ||| 首尔:梨花女子大学
+한국 경제 보도의 논조 편향: KLUE-RoBERTa 기반 전문가 혼합 모델 이용 대규모 내용분석 ||| Tone Bias in Korean Economic Reporting: A Large-Scale Content Analysis Using a KLUE-RoBERTa-Based Mixture-of-Experts Model ||| 韓国経済報道の論調偏向:KLUE-RoBERTaベースの専門家混合モデルを用いた大規模内容分析 ||| 韩国经济报道的论调偏向:基于KLUE-RoBERTa混合专家模型的大规模内容分析
+한국언론의 중국 관련 경제 뉴스 빅데이터 분석 ||| A Big Data Analysis of China-Related Economic News in Korean Media ||| 韓国メディアの中国関連経済ニュースのビッグデータ分析 ||| 韩国媒体中国相关经济新闻的大数据分析
+(교신 저자) ||| (Corresponding author) ||| (責任著者) ||| (通讯作者)
+과학기술 문화연구를 위한 시론 ||| An Essay Toward Science and Technology Cultural Studies ||| 科学技術文化研究のための試論 ||| 科学技术文化研究试论
+한국언론학회 미디어 블록체인 & 스타트업 연구회 신년 세미나 ||| New Year Seminar, Media Blockchain & Startup Research Group, Korean Society for Journalism and Communication Studies ||| 한국언론학회 メディアブロックチェーン&スタートアップ研究会 新年セミナー ||| 한국언론학회 媒体区块链与创业研究会 新年研讨会
+대구: 경북대학교 ||| Daegu: Kyungpook National University ||| 大邱:慶北大学校 ||| 大邱:庆北大学
+RoBERTa 기반 미세조정 모델을 활용한 경제 보도의 편향 연구 ||| A Study of Bias in Economic Reporting Using a Fine-Tuned RoBERTa-Based Model ||| RoBERTaベースの微調整モデルを用いた経済報道の偏向研究 ||| 基于RoBERTa微调模型的经济报道偏向研究
+한국커뮤니케이션학회 가을철 정기학술대회 ||| Fall Regular Conference, Korean Society for Communication Studies ||| 한국커뮤니케이션학회 秋季定期学術大会 ||| 한국커뮤니케이션학회 秋季学术年会
+서울: 경희대학교 ||| Seoul: Kyung Hee University ||| ソウル:慶熙大学校 ||| 首尔:庆熙大学
+현대 시장 자유주의 통치성 연구: 대상, 이론, 방법, 그리고 동아시아적 의의 ||| A Study of Contemporary Market-Liberal Governmentality: Objects, Theory, Methods, and East Asian Significance ||| 現代市場自由主義統治性研究:対象、理論、方法、そして東アジア的意義 ||| 当代市场自由主义治理性研究:对象、理论、方法及其东亚意义
+서울: 연세대학교 ||| Seoul: Yonsei University ||| ソウル:延世大学校 ||| 首尔:延世大学
+경제 뉴스 분석을 위한 논조 학습데이터세트 구축 및 논조 분석을 위한 미세조정 앙상블 모델 개발 ||| Building a Tone Training Dataset for Economic News Analysis and Developing a Fine-Tuned Ensemble Model for Tone Analysis ||| 経済ニュース分析のための論調学習データセットの構築と論調分析のための微調整アンサンブルモデルの開発 ||| 面向经济新闻分析的论调训练数据集构建与论调分析微调集成模型开发
+공주: 공주대학교 ||| Gongju: Kongju National University ||| 公州:公州大学校 ||| 公州:公州大学
+나의 논문쓰기에 대하여: “한류 보도 21년: 뉴스 빅데이터로 본 한류의 산업화, 금융화, 그리고 스타트업화”를 중심으로 ||| On My Way of Writing Papers: Focusing on "21 Years of Hallyu Coverage: Industrialization, Financialization, and Startupization of Hallyu Seen through News Big Data" ||| 私の論文執筆について:「韓流報道21年:ニュースビッグデータから見た韓流の産業化・金融化・スタートアップ化」を中心に ||| 谈我的论文写作:以《韩流报道21年:从新闻大数据看韩流的产业化、金融化与创业化》为中心
+한국언론정보학회 릴레이 배달 세미나 ||| Relay Delivery Seminar, Korean Association for Communication and Information Studies ||| 한국언론정보학회 リレー出前セミナー ||| 한국언론정보학회 接力送教研讨会
+대전: 충남대학교 ||| Daejeon: Chungnam National University ||| 大田:忠南大学校 ||| 大田:忠南大学
+미디어 커뮤니케이션 교육의 인공지능 전환 ||| The AI Transition of Media and Communication Education ||| メディア・コミュニケーション教育の人工知能転換 ||| 媒体传播教育的人工智能转型
+한국방송학회 ‘AI 시대의 미디어 교육: 새로운 개념과 방법론의 탐색’ 특별 세미나 ||| Special Seminar "Media Education in the AI Era: Exploring New Concepts and Methodologies," Korean Association for Broadcasting & Telecommunication Studies ||| 한국방송학회「AI時代のメディア教育:新たな概念と方法論の探索」特別セミナー ||| 한국방송학회“人工智能时代的媒体教育:新概念与方法论探索”特别研讨会
+서울: 한국프레스센터 ||| Seoul: Korea Press Center ||| ソウル:韓国プレスセンター ||| 首尔:韩国新闻中心
+ESG 이슈에 대한 뉴스 빅데이터 분석과 언론의 역할 ||| News Big Data Analysis of ESG Issues and the Role of the Press ||| ESG課題に関するニュースビッグデータ分析と報道機関の役割 ||| 关于ESG议题的新闻大数据分析与媒体的作用
+한국언론학회 기업의 친환경 사회 책임 활동인 ‘환경(Environment)·사회(Social)·지배구조(Governance)’와 언론·미디어의 상생적 역할 ||| Korean Society for Journalism and Communication Studies, "Corporate Environmental, Social, and Governance (ESG) Activities and the Mutually Beneficial Role of the Press and Media" ||| 한국언론학회「企業の環境・社会責任活動である『環境(Environment)・社会(Social)・ガバナンス(Governance)』とメディアの共生的役割」 ||| 한국언론학회“企业环境社会责任活动‘环境(Environment)·社会(Social)·治理(Governance)’与媒体的共生作用”
+한국언론학회 심포지엄 ||| Symposium, Korean Society for Journalism and Communication Studies ||| 한국언론학회 シンポジウム ||| 한국언론학회 研讨会
+서울: 관훈클럽 정신영기금 ||| Seoul: Kwanhun Club Jeong Sin-young Fund ||| ソウル:寛勲クラブ 鄭信永基金 ||| 首尔:宽勋俱乐部郑信永基金
+미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로 ||| Media Artificial Intelligence: Focusing on Deep Learning Applications in Video ||| メディア人工知能:映像分野でのディープラーニング活用を中心に ||| 媒体人工智能:以视频领域深度学习应用为中心
+한국언론학회 미디어 블록체인 & 스타트업 연구회 인공지능(AI) 미디어 리터러시 세미나 ||| AI Media Literacy Seminar, Media Blockchain & Startup Research Group, Korean Society for Journalism and Communication Studies ||| 한국언론학회 メディアブロックチェーン&スタートアップ研究会 人工知能(AI)メディアリテラシーセミナー ||| 한국언론학회 媒体区块链与创业研究会 人工智能(AI)媒介素养研讨会
+저널리즘 인공지능의 가치: 사실성과 공정성의 조건으로 투명성과 다양성 ||| The Values of Journalism AI: Transparency and Diversity as Conditions of Factuality and Fairness ||| ジャーナリズム人工知能の価値:事実性と公正性の条件としての透明性と多様性 ||| 新闻人工智能的价值:作为真实性与公正性条件的透明性与多样性
+2023년 한국언론정보학회 가을철정기학술대회 대주제 세션 ||| 2023 Fall Regular Conference, Korean Association for Communication and Information Studies (Main Theme Session) ||| 2023年 한국언론정보학회 秋季定期学術大会 大主題セッション ||| 2023年 한국언론정보학회 秋季学术年会 主题专场
+생성 인공지능은 대중예술 작품을 창작할 수 있는가? : 미디어 인공지능의 가치로서 심미성 ||| Can Generative AI Create Works of Popular Art? Aesthetics as a Value of Media AI ||| 生成人工知能は大衆芸術作品を創作できるか?:メディア人工知能の価値としての審美性 ||| 生成式人工智能能否创作大众艺术作品?作为媒体人工智能价值的审美性
+2023년 한국방송학회 가을철정기학술대회 대주제 세션 ||| 2023 Fall Regular Conference, Korean Association for Broadcasting & Telecommunication Studies (Main Theme Session) ||| 2023年 한국방송학회 秋季定期学術大会 大主題セッション ||| 2023年 한국방송학회 秋季学术年会 主题专场
+안산: 한양대학교 에리카캠퍼스 ||| Ansan: Hanyang University ERICA Campus ||| 安山:漢陽大學校 ERICAキャンパス ||| 安山:漢陽大學校 ERICA校区
+언론 신뢰도와 신뢰할 수 있는 인공지능 간 통약 가능성: 신뢰할 수 있는 인공지능 기반 저널리즘 인공지능의 모색 ||| Commensurability between Media Trust and Trustworthy AI: Exploring Journalism AI Based on Trustworthy AI ||| 報道への信頼と信頼できる人工知能の通約可能性:信頼できる人工知能に基づくジャーナリズム人工知能の模索 ||| 媒体信任度与可信赖人工智能之间的可通约性:探索基于可信赖人工智能的新闻人工智能
+2023년 언론과사회 기획세미나 ||| 2023 Planning Seminar, Journalism and Society ||| 2023年 『言論と社会』企画セミナー ||| 2023年《言论与社会》策划研讨会
+서울: 포레스트구구 ||| Seoul: Forest 99 ||| ソウル:フォレスト99 ||| 首尔:Forest 99
+의미연결망은 사회연결망이 아니다: 몇 가지 방법론적 이슈들 ||| Semantic Networks Are Not Social Networks: Some Methodological Issues ||| 意味ネットワークは社会ネットワークではない:いくつかの方法論的課題 ||| 语义网络不是社会网络:若干方法论问题
+2023년 한국언론학회 봄철 정기학술대회 ||| 2023 Spring Regular Conference, Korean Society for Journalism and Communication Studies ||| 2023年 한국언론학회 春季定期学術大会 ||| 2023年 한국언론학회 春季学术年会
+제주: 제주신화월드 ||| Jeju: Jeju Shinhwa World ||| 済州:済州神話ワールド ||| 济州:济州神话世界
+56-57 ||| 56–57 ||| 56-57 ||| 56-57
+방송 동영상 활용 AI 학습데이터의 표준화: AI허브 방송 동영상 데이터셋의 클래스를 중심으로 ||| Standardizing AI Training Data from Broadcast Video: Focusing on the Classes of the AI Hub Broadcast Video Dataset ||| 放送動画を活用したAI学習データの標準化:AIハブ放送動画データセットのクラスを中心に ||| 广播视频AI训练数据的标准化:以AI Hub广播视频数据集的类别为中心
+한국소프트웨어종합학술대회 AI데이터질개선 오픈랩 워크샵 ||| Korea Software Congress, AI Data Quality Improvement Open Lab Workshop ||| 韓国ソフトウェア総合学術大会 AIデータ品質改善オープンラボ・ワークショップ ||| 韩国软件综合学术大会 AI数据质量改善开放实验室工作坊
+제주: 라마다플라자제주호텔 ||| Jeju: Ramada Plaza Jeju Hotel ||| 済州:ラマダプラザ済州ホテル ||| 济州:济州华美达广场酒店
+통과하면 사실로 인정되는 인공지능을 만들 수 있는가? 설명가능한 인공지능을 통한 사실성 제도로서 언론의 재구성에 대한 시론 ||| Can We Build an AI Whose Output Counts as Fact Once It Passes? An Essay on Reconstructing the Press as an Institution of Factuality through Explainable AI ||| 通過すれば事実と認められる人工知能は作れるか?説明可能な人工知能を通じた事実性制度としての報道の再構成に関する試論 ||| 能否打造通过即被认定为事实的人工智能?借助可解释人工智能重构作为真实性制度的新闻业试论
+2022년 언론과사회 기획세미나: 저널리즘의 정당성 위기 ||| 2022 Planning Seminar, Journalism and Society: The Legitimacy Crisis of Journalism ||| 2022年 『言論と社会』企画セミナー:ジャーナリズムの正当性の危機 ||| 2022年《言论与社会》策划研讨会:新闻业的正当性危机
+방송 동영상 활용 AI 학습데이터의 설계 및 표준화에 대한 시행 연구 ||| A Pilot Study on the Design and Standardization of AI Training Data from Broadcast Video ||| 放送動画を活用したAI学習データの設計と標準化に関する試行研究 ||| 广播视频AI训练数据设计与标准化的试点研究
+2022년 한국언론학회 가을철 정기학술대회 ||| 2022 Fall Regular Conference, Korean Society for Journalism and Communication Studies ||| 2022年 한국언론학회 秋季定期学術大会 ||| 2022年 한국언론학회 秋季学术年会
+제로클릭: 시각화에서 메타버스까지 디지털 영상에서 재매개를 통한 실재와 가상의 구성 비판 ||| Zero Click: A Critique of the Construction of the Real and the Virtual through Remediation in Digital Imagery, from Visualization to the Metaverse ||| ゼロクリック:可視化からメタバースまで、デジタル映像における再媒介を通じた実在と仮想の構成の批判 ||| 零点击:从可视化到元宇宙——对数字影像中通过再媒介化构建真实与虚拟的批判
+제20회 문화연구캠프 ||| 20th Cultural Studies Camp ||| 第20回カルチュラル・スタディーズ・キャンプ ||| 第20届文化研究营
+국내 언론사의 블록체인 기반 비즈니스모델 사례 연구 ||| A Case Study of Blockchain-Based Business Models of Korean News Organizations ||| 国内報道機関のブロックチェーンベースのビジネスモデル事例研究 ||| 国内媒体基于区块链的商业模式案例研究
+2022년 한국언론학회 봄철 정기학술대회 ||| 2022 Spring Regular Conference, Korean Society for Journalism and Communication Studies ||| 2022年 한국언론학회 春季定期学術大会 ||| 2022年 한국언론학회 春季学术年会
+공주: 국립공주대학교 ||| Gongju: Kongju National University ||| 公州:国立公州大学校 ||| 公州:国立公州大学
+한류 보도 21년: 뉴스 빅데이터로 본 한류의 산업화, 금융화, 그리고 스타트업화 ||| 21 Years of Hallyu Coverage: Industrialization, Financialization, and Startupization of Hallyu Seen through News Big Data ||| 韓流報道21年:ニュースビッグデータから見た韓流の産業化・金融化・スタートアップ化 ||| 韩流报道21年:从新闻大数据看韩流的产业化、金融化与创业化
+한국언론정보학회 2021 가을철 정기학술대회 ||| 2021 Fall Regular Conference, Korean Association for Communication and Information Studies ||| 한국언론정보학회 2021 秋季定期学術大会 ||| 한국언론정보학회 2021 秋季学术年会
+서울: 한국언론진흥재단 미디어연구원 ||| Seoul: Media Research Institute, Korea Press Foundation ||| ソウル:한국언론진흥재단 メディア研究院 ||| 首尔:한국언론진흥재단 媒体研究院
+방송 동영상 기반 인공지능 학습데이터 구축과 PR 분야에서 인공지능의 활용 가능성 ||| Building AI Training Data from Broadcast Video and the Potential of AI in Public Relations ||| 放送動画に基づく人工知能学習データの構築とPR分野における人工知能の活用可能性 ||| 基于广播视频的人工智能训练数据构建与人工智能在公关领域的应用可能性
+한국PR학회 2021 가을철 정기학술대회 ||| 2021 Fall Regular Conference, Korean Academic Society for Public Relations ||| 한국PR학회 2021 秋季定期学術大会 ||| 한국PR학회 2021 秋季学术年会
+정보 통치성 시대의 사실성 관행 ||| Factuality Practices in the Age of Information Governmentality ||| 情報統治性時代の事実性慣行 ||| 信息治理性时代的真实性实践
+한국언론정보학회 알고리즘 플랫폼 시대 뉴스통신사의 저널리즘 역할과 책무 세미나 ||| Seminar on the Journalistic Role and Responsibilities of News Agencies in the Age of Algorithmic Platforms, Korean Association for Communication and Information Studies ||| 한국언론정보학회 アルゴリズム・プラットフォーム時代の通信社のジャーナリズム的役割と責務セミナー ||| 한국언론정보학회 算法平台时代通讯社的新闻角色与责任研讨会
+서울: 프레스센터 ||| Seoul: Press Center ||| ソウル:プレスセンター ||| 首尔:新闻中心
+한국대중문화아카이브연구원 구축 전략 ||| Strategies for Establishing the Korean Popular Culture Archive Research Institute ||| 韓国大衆文化アーカイブ研究院の構築戦略 ||| 韩国大众文化档案研究院建设战略
+한국 대중문화아카이브 구축: 기술, 제도, 추진 전략 ||| Building a Korean Popular Culture Archive: Technology, Institutions, and Implementation Strategy ||| 韓国大衆文化アーカイブの構築:技術、制度、推進戦略 ||| 构建韩国大众文化档案:技术、制度与推进战略
+시흥: 서울대학교 ||| Siheung: Seoul National University ||| 始興:서울大學校 ||| 始兴:서울大學校
+미디어 혁신의 영역으로서 정기간행물 생태계 다시 보기: 독립잡지와 뉴스레터를 중심으로 ||| Revisiting the Periodical Ecosystem as a Domain of Media Innovation: Focusing on Independent Magazines and Newsletters ||| メディア革新の領域としての定期刊行物エコシステムの再考:独立雑誌とニュースレターを中心に ||| 重新审视作为媒体创新领域的期刊生态:以独立杂志与新闻通讯为中心
+한국언론학회 2021 가을철 정기학술대회 ||| 2021 Fall Regular Conference, Korean Society for Journalism and Communication Studies ||| 한국언론학회 2021 秋季定期学術大会 ||| 한국언론학회 2021 秋季学术年会
+춘천: 한림대학교 ||| Chuncheon: Hallym University ||| 春川:翰林大学校 ||| 春川:翰林大学
+기술 복제 시대의 아우라: 미디어 블록체인으로서 대체 불가능 토큰과 예술계의 탈중앙화 ||| Aura in the Age of Technological Reproduction: Non-Fungible Tokens as Media Blockchain and the Decentralization of the Art World ||| 技術複製時代のアウラ:メディア・ブロックチェーンとしての非代替性トークンと芸術界の脱中央集権化 ||| 技术复制时代的灵晕:作为媒体区块链的非同质化代币与艺术界的去中心化
+한국언론학회 2021 봄철 정기학술대회 ||| 2021 Spring Regular Conference, Korean Society for Journalism and Communication Studies ||| 한국언론학회 2021 春季定期学術大会 ||| 한국언론학회 2021 春季学术年会
+서울: 대한상공회의소 ||| Seoul: Korea Chamber of Commerce and Industry ||| ソウル:大韓商工会議所 ||| 首尔:大韩商工会议所
+데이터루의 지속가능한 데이터저널리즘 전략 ||| Dataru's Sustainable Data Journalism Strategy ||| データルの持続可能なデータジャーナリズム戦略 ||| Dataru的可持续数据新闻战略
+한국언론학회 2020 가을철 정기학술대회 ||| 2020 Fall Regular Conference, Korean Society for Journalism and Communication Studies ||| 한국언론학회 2020 秋季定期学術大会 ||| 한국언론학회 2020 秋季学术年会
+서울: 한국언론진흥재단 미디어교육원 ||| Seoul: Media Education Institute, Korea Press Foundation ||| ソウル:한국언론진흥재단 メディア教育院 ||| 首尔:한국언론진흥재단 媒体教育院
+국내 빅데이터 거래소의 탐색적 분석: 공공성에 따른 카테고리 특성 ||| An Exploratory Analysis of Domestic Big Data Exchanges: Category Characteristics by Publicness ||| 国内ビッグデータ取引所の探索的分析:公共性に応じたカテゴリ特性 ||| 国内大数据交易所的探索性分析:按公共性划分的类别特征
+대용량 보도 동영상의 인공지능 학습데이터 클래스 정의 ||| Defining Classes of AI Training Data for Large-Scale News Video ||| 大容量報道動画の人工知能学習データのクラス定義 ||| 大容量新闻视频人工智能训练数据的类别定义
+한국언론학회 2020 봄철 정기학술대회 ||| 2020 Spring Regular Conference, Korean Society for Journalism and Communication Studies ||| 한국언론학회 2020 春季定期学術大会 ||| 한국언론학회 2020 春季学术年会
+미디어 스타트업 투자연결망 분석 ||| Network Analysis of Media Startup Investment ||| メディアスタートアップ投資ネットワーク分析 ||| 媒体创业公司投资网络分析
+한국언론학회 2019 가을철 정기학술대회 ||| 2019 Fall Regular Conference, Korean Society for Journalism and Communication Studies ||| 한국언론학회 2019 秋季定期学術大会 ||| 한국언론학회 2019 秋季学术年会
+서울: 한국외국어대학교 ||| Seoul: Hankuk University of Foreign Studies ||| ソウル:韓国外国語大学校 ||| 首尔:韩国外国语大学
+로컬 플랫폼의 역사: 플랫폼 경쟁과 플랫폼리스 ||| The History of Local Platforms: Platform Competition and Platformlessness ||| ローカルプラットフォームの歴史:プラットフォーム競争とプラットフォームレス ||| 本地平台的历史:平台竞争与无平台化
+한국언론학회 로컬 플랫폼, 플랫폼의 미래 세미나 ||| Seminar "Local Platforms, the Future of Platforms," Korean Society for Journalism and Communication Studies ||| 한국언론학회「ローカルプラットフォーム、プラットフォームの未来」セミナー ||| 한국언론학회“本地平台,平台的未来”研讨会
+서울: HJ비즈니스센터 ||| Seoul: HJ Business Center ||| ソウル:HJビジネスセンター ||| 首尔:HJ商务中心
+뉴스 빅데이터 기반 수학적 저널리즘 연구를 위한 시론 ||| An Essay Toward Mathematical Journalism Research Based on News Big Data ||| ニュースビッグデータに基づく数理的ジャーナリズム研究のための試論 ||| 基于新闻大数据的数理新闻学研究试论
+한국언론학회 2019 봄철 정기학술대회 대주제 세션 ||| 2019 Spring Regular Conference, Korean Society for Journalism and Communication Studies (Main Theme Session) ||| 한국언론학회 2019 春季定期学術大会 大主題セッション ||| 한국언론학회 2019 春季学术年会 主题专场
+광주: 국립아시아문화전당 ||| Gwangju: National Asian Culture Complex ||| 光州:国立アジア文化殿堂 ||| 光州:国立亚洲文化殿堂
+미디어 블록체인의 합리성, 플랫폼리스 ||| The Rationality of Media Blockchain: Platformlessness ||| メディア・ブロックチェーンの合理性、プラットフォームレス ||| 媒体区块链的合理性:无平台化
+한국언론학회 2018 가을철 정기학술대회 ||| 2018 Fall Regular Conference, Korean Society for Journalism and Communication Studies ||| 한국언론학회 2018 秋季定期学術大会 ||| 한국언론학회 2018 秋季学术年会

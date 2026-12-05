@@ -218,6 +218,7 @@
 - key: mss
   url: https://www.mss.go.kr
   ko_m:
+  - 중소벤처기업부
   - 중소기업벤처기업부
   en_m:
   - Ministry of SMEs and Startups
@@ -245,6 +246,16 @@
   - 한국언론정보학회 (Korean Association for Communication and Information Studies)
   zh_m:
   - 한국언론정보학회 (Korean Association for Communication and Information Studies)
+- key: kabs
+  url: https://www.kabs.or.kr
+  ko_m:
+  - 한국방송학회
+  en_m:
+  - Korean Association for Broadcasting & Telecommunication Studies
+  ja_m:
+  - 한국방송학회 (Korean Association for Broadcasting & Telecommunication Studies)
+  zh_m:
+  - 한국방송학회 (Korean Association for Broadcasting & Telecommunication Studies)
 - key: ksmca
   url: https://ksmca.or.kr
   ko_m:
@@ -275,3 +286,73 @@
   - 사이버커뮤니케이션학회 (Cybercommunication Academic Society)
   zh_m:
   - 사이버커뮤니케이션학회 (Cybercommunication Academic Society)
+- key: kiit
+  url: http://ki-it.com
+  ko_m:
+  - 한국정보기술학회
+  en_m:
+  - Korean Institute of Information Technology
+  ja_m:
+  - 한국정보기술학회 (Korean Institute of Information Technology)
+  zh_m:
+  - 한국정보기술학회 (Korean Institute of Information Technology)
+- key: inec
+  url: https://www.inc.or.kr
+  ko_m:
+  - 인터넷신문윤리위원회
+  en_m:
+  - Internet Newspaper Ethics Committee
+  ja_m:
+  - 인터넷신문윤리위원회 (Internet Newspaper Ethics Committee)
+  zh_m:
+  - 인터넷신문윤리위원회 (Internet Newspaper Ethics Committee)
+- key: kapapr
+  url: http://www.kapapr.or.kr
+  ko_m:
+  - 광고PR실학회
+  en_m:
+  - Korea Academy of Practical Advertising and Public Relations
+  ja_m:
+  - 광고PR실학회 (Korea Academy of Practical Advertising and Public Relations)
+  zh_m:
+  - 광고PR실학회 (Korea Academy of Practical Advertising and Public Relations)
+- key: kca21
+  url: http://www.kca21.or.kr
+  ko_m:
+  - 한국커뮤니케이션학회
+  en_m:
+  - Korean Communication Association
+  ja_m:
+  - 한국커뮤니케이션학회 (Korean Communication Association)
+  zh_m:
+  - 한국커뮤니케이션학회 (Korean Communication Association)
+- key: hcik
+  url: https://www.hcikorea.org
+  ko_m:
+  - 한국HCI학회
+  en_m:
+  - The HCI Society of Korea
+  ja_m:
+  - 한국HCI학회 (The HCI Society of Korea)
+  zh_m:
+  - 한국HCI학회 (The HCI Society of Korea)
+- key: kpda
+  url: http://www.kpda.co
+  ko_m:
+  - 한국PD연합회
+  en_m:
+  - Korean Producers & Directors Association
+  ja_m:
+  - 한국PD연합회 (Korean Producers & Directors Association)
+  zh_m:
+  - 한국PD연합회 (Korean Producers & Directors Association)
+- key: smck
+  url: https://www.smck.or.kr
+  ko_m:
+  - 사이언스미디어센터
+  en_m:
+  - Science Media Center Korea
+  ja_m:
+  - 사이언스미디어센터 (Science Media Center Korea)
+  zh_m:
+  - 사이언스미디어센터 (Science Media Center Korea)

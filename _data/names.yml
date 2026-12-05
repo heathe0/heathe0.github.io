@@ -1,0 +1,178 @@
+# 공저자 로마자 표기와 학술지 영문명 (scripts/seed/tr_misc.py 가 생성)
+people:
+- ko: 박대민
+  en: Park, D.
+- ko: 강남용
+  en: Kang, N.-Y.
+- ko: 강지안
+  en: Kang, J.-A.
+- ko: 공훈의
+  en: Kong, H.-U.
+- ko: 곽은아
+  en: Kwak, E.-A.
+- ko: 김규찬
+  en: Kim, K.-C.
+- ko: 김기남
+  en: Kim, K.-N.
+- ko: 김상현
+  en: Kim, S.-H.
+- ko: 김선호
+  en: Kim, S.-H.
+- ko: 김수정
+  en: Kim, S.-J.
+- ko: 김예지
+  en: Kim, Y.-J.
+- ko: 김옥태
+  en: Kim, O.-T.
+- ko: 김창욱
+  en: Kim, C.-W.
+- ko: 나건웅
+  en: Na, K.-U.
+- ko: 명승은
+  en: Myung, S.-E.
+- ko: 문상진
+  en: Moon, S.-J.
+- ko: 민경영
+  en: Min, K.-Y.
+- ko: 박동혁
+  en: Park, D.-H.
+- ko: 박상현
+  en: Park, S.-H.
+- ko: 박서연
+  en: Park, S.-Y.
+- ko: 박소영
+  en: Park, S.-Y.
+- ko: 박소정
+  en: Park, S.-J.
+- ko: 박수호
+  en: Park, S.-H.
+- ko: 박영서
+  en: Park, Y.-S.
+- ko: 박용하
+  en: Park, Y.-H.
+- ko: 박정일
+  en: Park, J.-I.
+- ko: 박준규
+  en: Park, J.-K.
+- ko: 박진우
+  en: Park, J.-W.
+- ko: 박한나
+  en: Park, H.-N.
+- ko: 반진욱
+  en: Ban, J.-W.
+- ko: 배준희
+  en: Bae, J.-H.
+- ko: 백영민
+  en: Bai, Y.-M.
+- ko: 변기영
+  en: Byun, K.-Y.
+- ko: 서봉원
+  en: Suh, B.-W.
+- ko: 서희정
+  en: Seo, H.-J.
+- ko: 손재권
+  en: Son, J.-K.
+- ko: 송정우
+  en: Song, J.-W.
+- ko: 양정애
+  en: Yang, J.-A.
+- ko: 오다슬
+  en: Oh, D.-S.
+- ko: 오세욱
+  en: Oh, S.-W.
+- ko: 오창학
+  en: Oh, C.-H.
+- ko: 온병원
+  en: On, B.-W.
+- ko: 유경한
+  en: Yoo, K.-H.
+- ko: 유용민
+  en: Yoo, Y.-M.
+- ko: 유재연
+  en: Yoo, J.-Y.
+- ko: 유지선
+  en: Yoo, J.-S.
+- ko: 윤원미
+  en: Yoon, W.-M.
+- ko: 윤은별
+  en: Yoon, E.-B.
+- ko: 이규탁
+  en: Lee, K.-T.
+- ko: 이동인
+  en: Lee, D.-I.
+- ko: 이보라
+  en: Lee, B.-R.
+- ko: 이상규
+  en: Lee, S.-K.
+- ko: 이상은
+  en: Lee, S.-E.
+- ko: 이성민
+  en: Lee, S.-M.
+- ko: 이소은
+  en: Lee, S.-E.
+- ko: 이재원
+  en: Lee, J.-W.
+- ko: 이준희
+  en: Lee, J.-H.
+- ko: 이중식
+  en: Lee, J.-S.
+- ko: 이한종
+  en: Lee, H.-J.
+- ko: 이혜림
+  en: Lee, H.-R.
+- ko: 임소영
+  en: Ihm, S.-Y.
+- ko: 임정욱
+  en: Lim, J.-W.
+- ko: 정대수
+  en: Jung, D.-S.
+- ko: 정민화
+  en: Jung, M.-H.
+- ko: 정세훈
+  en: Jeong, S.-H.
+- ko: 정용국
+  en: Jung, Y.-K.
+- ko: 정재호
+  en: Jung, J.-H.
+- ko: 정정욱
+  en: Jung, J.-W.
+- ko: 조현미
+  en: Cho, H.-M.
+- ko: 최서인
+  en: Choi, S.-I.
+- ko: 최순욱
+  en: Choi, S.-W.
+- ko: 최승영
+  en: Choi, S.-Y.
+- ko: 최종찬
+  en: Choi, J.-C.
+- ko: 최민재
+  en: Choi, M.-J.
+- ko: 하수지
+  en: Ha, S.-J.
+- ko: 하효지
+  en: Ha, H.-J.
+- ko: 현옥란
+  en: Hyun, O.-R.
+- ko: 홍석경
+  en: Hong, S.-K.
+journals:
+  한국언론학보: Korean Journal of Journalism & Communication Studies
+  한국언론정보학보: Korean Journal of Communication & Information
+  사이버커뮤니케이션학보: Journal of Cybercommunication Academic Society
+  커뮤니케이션 이론: Communication Theories
+  커뮤니케이션이론: Communication Theories
+  광고PR실학연구: Journal of Practical Research in Advertising and Public Relations
+  정보과학회 논문지: Journal of KIISE
+  한국HCI학회 논문지: Journal of the HCI Society of Korea
+  언론과사회: Media & Society
+  언론정보연구: Journal of Communication Research
+  방송과커뮤니케이션: Broadcasting and Communication
+  방송문화연구: Broadcasting Culture Research
+  도서관: Library (Dosogwan)
+  정보통신정책연구: Information and Telecommunications Policy Research
+  정보화정책: Informatization Policy
+  중국지식네트워크: Chinese Knowledge Network
+  중소연구: Korea Small Business Review
+  통합인문학연구: Integrated Humanities Studies
+  현대중국연구: Journal of Modern China Studies

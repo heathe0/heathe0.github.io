@@ -1,12 +1,9 @@
-{% comment %} 저자(날짜). 본문 형식의 항목. 사용: {% include gen-item.html rec=x %} {% endcomment %}
+{% comment %} 저자(날짜). 본문 형식의 항목. 사용: {% include gen-item.html rec=x %} 번역은 _data/tr_items.yml (id 기준) {% endcomment %}
 {% assign r = include.rec %}
 {% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}
-{% if L == 'ko' %}
-  {% assign au = r.authors | escape | replace: '박대민', '<strong>박대민</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
-{% else %}
-  {% assign au = r.authors | escape | replace: '박대민', '<strong>Daemin Park</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
-{% endif %}
-<li>{% if r.authors %}{{ au }} ({{ r.date | escape }}). {{ r.text | escape }}{% else %}{{ r.raw | escape }}{% endif %}
+{% include au.html a=r.authors %}
+{% assign gx = r.text %}{% if L != 'ko' %}{% assign gt = site.data.tr_items[r.id] %}{% if gt %}{% assign gx = gt[L] | default: r.text %}{% endif %}{% endif %}
+<li>{% if r.authors %}{{ au_out }} ({% if L != 'ko' and r.date == '근간' %}{{ i.forthcoming[L] }}{% else %}{{ r.date | escape }}{% endif %}). {{ gx | escape }}{% else %}{{ r.raw | escape }}{% endif %}
   {% if r.award %}{% assign aw = i.award_map[r.award][L] | default: r.award %}<div class="pub-meta"><span class="award">{{ aw | escape }}</span></div>{% endif %}
   {% if r.cites != nil and r.cites > 0 %}<div class="pub-meta"><span>{{ i.cited[L] }} {{ r.cites | escape }} ({{ r.cites_source }})</span></div>{% endif %}
 </li>

@@ -39,6 +39,7 @@ view_books: {ko: 저서·보고서 보기, en: Books and reports, ja: 著書・�
 nav_publications: {ko: 논문, en: Papers, ja: 論文, zh: 论文}
 nav_books: {ko: 저서·보고서, en: Books & Reports, ja: 著書・報告書, zh: 著作与报告}
 nav_talks: {ko: 학술발표·강연, en: Talks, ja: 学会発表・講演, zh: 学术报告与讲座}
+nav_projects: {ko: 연구과제, en: Projects, ja: 研究課題, zh: 科研项目}
 nav_teaching: {ko: 강의, en: Teaching, ja: 講義, zh: 教学}
 nav_activities: {ko: 활동, en: Activities, ja: 活動, zh: 学术活动}
 nav_cv: {ko: CV, en: CV, ja: CV, zh: CV}
@@ -95,10 +96,10 @@ career_h: {ko: 경력, en: Career, ja: 経歴, zh: 经历}
 awards_h: {ko: 수상 및 장학, en: Awards and Scholarships, ja: 受賞・奨学金, zh: 获奖与奖学金}
 research_h: {ko: 연구 업적, en: Research Output, ja: 研究業績, zh: 研究成果}
 research_text:
-  ko: 논문, 저서, 보고서, 학술대회 발표 전체 목록은 각 쪽에, 연구 과제와 대외 활동은 활동 쪽에 있다.
-  en: Full lists of papers, books, reports, and conference presentations are on their own pages. Research projects and external activities are on the Activities page.
-  ja: 論文、著書、報告書、学会発表の全一覧は各ページに、研究課題と対外活動は「活動」ページにある。
-  zh: 论文、著作、报告和学术会议报告的完整列表见各自页面,研究项目与对外活动见“学术活动”页面。
+  ko: 논문, 저서, 보고서, 학술대회 발표 전체 목록은 각 쪽에, 연구 과제와 프로그램·서비스 기획은 연구과제 쪽에, 대외 활동은 활동 쪽에 있다.
+  en: Full lists of papers, books, reports, and conference presentations are on their own pages. Research projects and program and service planning are on the Projects page, and external activities are on the Activities page.
+  ja: 論文、著書、報告書、学会発表の全一覧は各ページに、研究課題とプログラム・サービス企画は「研究課題」ページに、対外活動は「活動」ページにある。
+  zh: 论文、著作、报告和学术会议报告的完整列表见各自页面,研究项目与程序·服务策划见“科研项目”页面,对外活动见“学术活动”页面。
 
 # 논문 역할 표기
 roles:
@@ -127,3 +128,6 @@ title_note:
   en: English titles of Korean-language papers follow KCI. Author names and journal names are given as in the original publication.
   ja: 韓国語論文の英語題目はKCIの表記に従う。著者名と学術誌名は原表記のままとする。
   zh: 韩文论文的英文题目依据KCI。作者姓名与期刊名保持原文写法。
+
+forthcoming: {ko: 근간, en: forthcoming, ja: 近刊, zh: 即将出版}
+eds: {ko: 편, en: Eds., ja: 編, zh: 编}

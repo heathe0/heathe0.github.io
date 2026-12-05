@@ -5,16 +5,15 @@
 {% assign r = include.rec %}
 {% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}
 {% if L == 'ko' %}
-  {% assign au = r.authors | escape | replace: '박대민', '<strong>박대민</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
   {% if r.title_ko %}{% assign t1 = r.title_ko %}{% assign t2 = r.title_en %}{% else %}{% assign t1 = r.title_en %}{% assign t2 = nil %}{% endif %}
 {% else %}
-  {% assign au = r.authors | escape | replace: '박대민', '<strong>Daemin Park</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
   {% if r.title_en %}{% assign t1 = r.title_en %}{% assign t2 = r.title_ko %}{% else %}{% assign t1 = r.title_ko %}{% assign t2 = nil %}{% endif %}
 {% endif %}
+{% include au.html a=r.authors %}
 <li>
-  {{ au }} ({{ r.year | escape }}).
+  {{ au_out }} ({{ r.year | escape }}).
   <span class="pub-title">{{ t1 | escape }}</span>.
-  {% if r.journal %}<em>{{ r.journal | escape }}</em>{% if r.vol %}, {{ r.vol | escape }}{% endif %}.{% endif %}
+  {% if r.journal %}{% if L == 'ko' %}{% assign jn = r.journal %}{% assign vl = r.vol %}{% else %}{% assign jn = site.data.names.journals[r.journal] | default: r.journal %}{% assign vl = r.vol | replace: '권 ', '(' | replace: '호', ')' | replace: '권', '' %}{% endif %}<em>{{ jn | escape }}</em>{% if vl %}, {{ vl | escape }}{% endif %}.{% endif %}
   {% if t2 %}<div class="pub-en"{% if L != 'ko' %} lang="ko"{% endif %}>{{ t2 | escape }}</div>{% endif %}
   <div class="pub-meta">
     {% if r.role_label %}{% assign rl = i.roles[r.role_label][L] | default: r.role_label %}<span>{{ rl | escape }}</span>{% endif %}
