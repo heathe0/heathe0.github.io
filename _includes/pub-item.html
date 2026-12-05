@@ -1,20 +1,24 @@
 {% comment %}
   학술지 논문 한 건. 사용: include pub-item.html rec=a  (언어 L 은 page.lang)
-  ko: 한국어 제목 + 영문 제목 병기 / 그 밖의 언어: 영문 제목을 앞에, 한국어 원제를 둘째 줄에 둔다.
+  ko: 한국어 제목 + 영문 제목 병기 / en: 영문 제목을 앞에, 한국어 원제를 둘째 줄에 / ja·zh: 원문 제목 + 해당 언어 번역(저자·학술지명은 원문 그대로).
 {% endcomment %}
 {% assign r = include.rec %}
 {% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}
 {% if L == 'ko' %}
   {% if r.title_ko %}{% assign t1 = r.title_ko %}{% assign t2 = r.title_en %}{% else %}{% assign t1 = r.title_en %}{% assign t2 = nil %}{% endif %}
+{% elsif L == 'ja' or L == 'zh' %}
+  {% comment %}일·중: 원문 제목(한국어 논문은 한국어, 영어 논문은 영어)을 앞에, 해당 언어 번역을 둘째 줄에. 저자·학술지명은 번역하지 않는다.{% endcomment %}
+  {% if r.lang == 'en' %}{% assign t1 = r.title_en %}{% else %}{% assign t1 = r.title_ko | default: r.title_en %}{% endif %}
+  {% assign trp = site.data.tr_papers.titles[r.id] %}{% assign t2 = trp[L] %}
 {% else %}
   {% if r.title_en %}{% assign t1 = r.title_en %}{% assign t2 = r.title_ko %}{% else %}{% assign t1 = r.title_ko %}{% assign t2 = nil %}{% endif %}
 {% endif %}
-{% include au.html a=r.authors %}
+{% if L == 'ja' or L == 'zh' %}{% assign L_keep = L %}{% assign L = 'ko' %}{% include au.html a=r.authors %}{% assign L = L_keep %}{% assign au_out = au_out | replace: 'Park, D.', '<strong>Park, D.</strong>' %}{% else %}{% include au.html a=r.authors %}{% endif %}
 <li>
   {{ au_out }} ({{ r.year | escape }}).
   <span class="pub-title">{{ t1 | escape }}</span>.
-  {% if r.journal %}{% if L == 'ko' %}{% assign jn = r.journal %}{% assign vl = r.vol %}{% else %}{% assign jn = site.data.names.journals[r.journal] | default: r.journal %}{% assign vl = r.vol | replace: '권 ', '(' | replace: '호', ')' | replace: '권', '' %}{% endif %}<em>{{ jn | escape }}</em>{% if vl %}, {{ vl | escape }}{% endif %}.{% endif %}
-  {% if t2 %}<div class="pub-en"{% if L != 'ko' %} lang="ko"{% endif %}>{{ t2 | escape }}</div>{% endif %}
+  {% if r.journal %}{% if L == 'ko' or L == 'ja' or L == 'zh' %}{% assign jn = r.journal %}{% else %}{% assign jn = site.data.names.journals[r.journal] | default: r.journal %}{% endif %}{% if L == 'ko' %}{% assign vl = r.vol %}{% else %}{% assign vl = r.vol | replace: '권 ', '(' | replace: '호', ')' | replace: '권', '' %}{% endif %}<em>{{ jn | escape }}</em>{% if vl %}, {{ vl | escape }}{% endif %}.{% endif %}
+  {% if t2 %}<div class="pub-en"{% if L == 'ja' or L == 'zh' %} lang="{{ L }}"{% elsif L != 'ko' %} lang="ko"{% endif %}>{{ t2 | escape }}</div>{% endif %}
   <div class="pub-meta">
     {% if r.role_label %}{% assign rl = i.roles[r.role_label][L] | default: r.role_label %}<span>{{ rl | escape }}</span>{% endif %}
     {% if r.indexing %}<span>{{ r.indexing | escape }}</span>{% endif %}
