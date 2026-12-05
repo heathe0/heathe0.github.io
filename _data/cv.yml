@@ -712,7 +712,7 @@ awards:
 projects:
 - 'no': '34'
   title: 2024-25년 국내 과학 언론 보도 현황 통계 조사
-  funder: 한국 과학창의재단
+  funder: 한국과학창의재단
   period: 2025.12-2026.1
   budget_kwon: 21,500
   role: 연구책임
@@ -763,7 +763,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '31'
   title: KCA 방송미디어 분야 <2025년 신규 연구과제 발굴 및 제안>
-  funder: 한국방송통신 전파진흥원
+  funder: 한국방송통신전파진흥원
   period: 2024.11.-2024.12.
   budget_kwon: 1,200
   role: 연구책임
@@ -831,7 +831,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '26'
   title: AI 데이터 품질 개선 오픈랩
-  funder: 한국지능정보 사회진흥원
+  funder: 한국지능정보사회진흥원
   period: 2022.08.-2022.12.
   budget_kwon: 2,000
   role: 연구책임
@@ -848,7 +848,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '25'
   title: 블록체인 기반 신문사 비즈니스 모델
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2022.04.-2022.11
   budget_kwon: 30,000
   role: 공동연구
@@ -865,7 +865,7 @@ projects:
   role_zh: 共同研究
 - 'no': '24'
   title: '제6회 언론 통계 활용 학술대회: KPOP 25년'
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2022.04.-2022.10
   budget_kwon: 3,000
   role: 연구책임
@@ -950,7 +950,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '19'
   title: 인공지능 학습데이터 구축 사업 대용량 동영상 AI콘텐츠 분야
-  funder: 한국정보화 진흥원
+  funder: 한국정보화진흥원
   period: 2020.07.-2020.12.
   budget_kwon: 2,546,020
   role: 총괄책임
@@ -967,7 +967,7 @@ projects:
   role_zh: 总负责人
 - 'no': '18'
   title: 유통/소비/물류 빅데이터 플랫폼 구축 사업 2차년
-  funder: 한국정보화 진흥원
+  funder: 한국정보화진흥원
   period: 2020.01.-2020.12.
   budget_kwon: 5,546,630
   role: 기술PM
@@ -984,7 +984,7 @@ projects:
   role_zh: 技术PM
 - 'no': '17'
   title: 유통/소비/물류 빅데이터 플랫폼 구축 사업 1차년
-  funder: 한국정보화 진흥원
+  funder: 한국정보화진흥원
   period: 2019.06.-2019.12.
   budget_kwon: 8,854,888
   role: 기술PM
@@ -1018,7 +1018,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '15'
   title: 미디어 블록체인, 플랫폼리스의 기술
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2018.05.-2018.11.
   budget_kwon: 17,370
   role: 연구책임
@@ -1035,7 +1035,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '14'
   title: 뉴스 미디어 스타트업 액셀러레이터
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2018.05.-2018.10.
   budget_kwon: 17,370
   role: 연구책임
@@ -1052,7 +1052,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '13'
   title: '뉴스 미디어 스타트업: 생태계와 비즈니스 모델'
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2017.04.-2017.12.
   budget_kwon: 35,190
   role: 연구책임
@@ -1069,7 +1069,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '12'
   title: 미디어 문화기술 활성화 방안
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2017.04.-2017.12.
   budget_kwon: 31,620
   role: 연구책임
@@ -1086,7 +1086,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '11'
   title: 사용자 참여 뉴스 빅데이터 서비스 연구
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2016.04.-2016.12.
   budget_kwon: 36,353
   role: 연구책임
@@ -1103,7 +1103,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '10'
   title: 뉴스 빅데이터 분석 시스템 연구
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2015.04.-2015.12.
   budget_kwon: 36,378
   role: 연구책임
@@ -1120,7 +1120,7 @@ projects:
   role_zh: 项目负责人
 - 'no': '9'
   title: 뉴스 빅데이터 분석 시스템
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2015.02.- 2015.12.
   budget_kwon: 1,782,000
   role: 총괄기획
@@ -1137,7 +1137,7 @@ projects:
   role_zh: 总策划
 - 'no': '8'
   title: 스마트 미디어 뉴스 생태계의 혁신 전략
-  funder: 한국언론 진흥재단
+  funder: 한국언론진흥재단
   period: 2014.10.-2014.12.
   budget_kwon: 30,088
   role: 공동 연구책임
@@ -1171,7 +1171,7 @@ projects:
   role_zh: 助理研究员
 - 'no': '6'
   title: 빅데이터 기술을 활용하여 스마트 뉴스를 제공하는 모바일 앱 개발
-  funder: 한국정보화 진흥원
+  funder: 한국정보화진흥원
   period: 2013.06.-2013.12.
   budget_kwon: 290,000
   role: 보조연구 (기획)
@@ -1239,7 +1239,7 @@ projects:
   role_zh: 客座研究员
 - 'no': '2'
   title: 주요 일간지의 정파성에 관한 연구
-  funder: 한국 방송공사
+  funder: 한국방송공사
   period: 2009.11.-2010.02.
   budget_kwon: 11,000
   role: 보조 연구원
@@ -1256,7 +1256,7 @@ projects:
   role_zh: 助理研究员
 - 'no': '1'
   title: '한류 확산을 위한 전략과 정책: 방송영상물을 중심으로'
-  funder: 한국콘텐츠 진흥원
+  funder: 한국콘텐츠진흥원
   period: 2009.3.-2009.10.
   budget_kwon: 미공개
   role: 보조 연구원
