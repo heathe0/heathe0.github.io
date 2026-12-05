@@ -297,7 +297,7 @@
   zh_m:
   - 한국정보기술학회 (Korean Institute of Information Technology)
 - key: inec
-  url: https://www.inc.or.kr
+  url: https://inec.or.kr
   ko_m:
   - 인터넷신문윤리위원회
   en_m:
@@ -349,10 +349,11 @@
 - key: smck
   url: https://www.smck.or.kr
   ko_m:
+  - 한국과학기술미디어센터
   - 사이언스미디어센터
   en_m:
   - Science Media Center Korea
   ja_m:
-  - 사이언스미디어센터 (Science Media Center Korea)
+  - 한국과학기술미디어센터 (Science Media Center Korea)
   zh_m:
-  - 사이언스미디어센터 (Science Media Center Korea)
+  - 한국과학기술미디어센터 (Science Media Center Korea)

@@ -43,12 +43,12 @@ O = [
  ("krcra","http://krcra.org",["한국지역언론학회"],"Korean Regional Communication Research Association","Korean Society for Regional Journalism","韓国地域言論学会","韩国地区言论学会",None,"한국지역언론학회"),
  ("cas","https://www.cybercom.or.kr/cas",["사이버커뮤니케이션학회"],"Cybercommunication Academic Society","Korean Association for Cyber Communication","サイバーコミュニケーション学会","网络传播学会",None,"사이버커뮤니케이션학회"),
  ("kiit","http://ki-it.com",["한국정보기술학회"],"Korean Institute of Information Technology","Korea Institute of Information Technology","韓国情報技術学会","韩国信息技术学会",None,"한국정보기술학회"),
- ("inec","https://www.inc.or.kr",["인터넷신문윤리위원회"],"Internet Newspaper Ethics Committee","Korea Internet Newspaper Ethics Commission","インターネット新聞倫理委員会","韩国网络报纸伦理委员会",None,"인터넷신문윤리위원회"),
+ ("inec","https://inec.or.kr",["인터넷신문윤리위원회"],"Internet Newspaper Ethics Committee","Korea Internet Newspaper Ethics Commission","インターネット新聞倫理委員会","韩国网络报纸伦理委员会",None,"인터넷신문윤리위원회"),
  ("kapapr","http://www.kapapr.or.kr",["광고PR실학회"],"Korea Academy of Practical Advertising and Public Relations","Korean Society for Advertising and PR Practices","広告PR実学会","广告PR实学会",None,"광고PR실학회"),
  ("kca21","http://www.kca21.or.kr",["한국커뮤니케이션학회"],"Korean Communication Association","Korean Society for Communication Studies","韓国コミュニケーション学会","韩国传播学会",None,"한국커뮤니케이션학회"),
  ("hcik","https://www.hcikorea.org",["한국HCI학회"],"The HCI Society of Korea","Human-Computer Interaction Korea (HCI Korea)","韓国HCI学会","韩国HCI学会",None,"한국HCI학회"),
  ("kpda","http://www.kpda.co",["한국PD연합회"],"Korean Producers & Directors Association","Korea Producers' Association (한국PD연합회)","韓国PD連合会","韩国PD联合会",None,"한국PD연합회"),
- ("smck","https://www.smck.or.kr",["사이언스미디어센터"],"Science Media Center Korea","Science Media Centre (Korea)","サイエンスメディアセンター","科学媒体中心",None,"사이언스미디어센터"),
+ ("smck","https://www.smck.or.kr",["한국과학기술미디어센터","사이언스미디어센터"],"Science Media Center Korea","Science Media Centre (Korea)","サイエンスメディアセンター","科学媒体中心",None,"한국과학기술미디어센터"),
 ]
 
 def final(o, lang):
