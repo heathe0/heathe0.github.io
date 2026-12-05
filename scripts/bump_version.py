@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""VERSION을 0.01씩 올리고 CHANGELOG.md 맨 위에 변경 이력을 추가한다.
+"""VERSION을 올리고 CHANGELOG.md 맨 위에 변경 이력을 추가한다.
 
 사용: python scripts/bump_version.py "변경 내용" [--minor | --set 1.0]
-  - 기본: 0.01 단위로 올린다 (0.8 -> 0.81 -> 0.82 ...)
+  - 기본: minor +1 (0.100 -> 0.101, patch 초기화)
+  - --minor: 오탈자·URL·라벨 등 마이너한 수정, patch +1 (0.100 -> 0.100.1)
   - --set: 버전을 직접 지정한다 ("정식 배포" 때 1.0)
 """
 import argparse, datetime
