@@ -2,33 +2,8 @@
 layout: archive
 title: "논문"
 permalink: /publications/
+lang: ko
+ref: publications
 author_profile: true
 ---
-{% include base_path %}
-{% assign d = site.data.publications %}
-{% assign gs = site.data.scholar_profile %}
-
-<div class="stat-box">
-  {% if gs.citations %}
-  <span>Google Scholar 피인용 <b>{{ gs.citations }}</b> (2021년 이후 {{ gs.citations_5y }})</span>
-  <span>h-index <b>{{ gs.h_index }}</b> ({{ gs.h_index_5y }})</span>
-  <span>i10-index <b>{{ gs.i10_index }}</b> ({{ gs.i10_index_5y }})</span>
-  {% endif %}
-  <span><a href="{{ site.author.googlescholar }}">Google Scholar 프로필</a></span>
-</div>
-<p class="updated-note">
-  출판 목록과 피인용 수는 KCI와 Google Scholar에서 주기적으로 가져와 갱신한다. 논문별 피인용 수는 두 곳 중 큰 값을 쓴다. 피인용 상위 5편을 먼저 두고, 나머지는 최신순으로 배열한다.
-  {% if gs.updated %}Scholar 기준일 {{ gs.updated }}.{% endif %}
-  {% if d.sources.kci %}KCI 기준일 {{ d.sources.kci }}.{% endif %}
-  한국어 논문의 영문 제목은 KCI 표기를 따른다.
-</p>
-
-<h2 id="featured">주요 논문 (피인용 상위)</h2><hr />
-<ol class="pub-list">
-{% for a in d.articles %}{% if a.featured %}{% include pub-item.html rec=a %}{% endif %}{% endfor %}
-</ol>
-
-<h2 id="journal">학술지 논문 (최신순)</h2><hr />
-<ol class="pub-list" reversed>
-{% for a in d.articles %}{% unless a.featured %}{% include pub-item.html rec=a %}{% endunless %}{% endfor %}
-</ol>
+{% include pages/publications.html %}

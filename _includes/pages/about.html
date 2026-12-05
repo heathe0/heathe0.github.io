@@ -1,0 +1,25 @@
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}{% include base_path %}
+{% assign pfx = '' %}{% if L != 'ko' %}{% assign pfx = '/' | append: L %}{% endif %}
+{% assign d = site.data.publications %}
+{% assign gs = site.data.scholar_profile %}
+
+<p>{{ i.about_intro[L] }}</p>
+<p>{{ i.about_research[L] }}</p>
+
+{% if gs.citations %}
+<div class="stat-box">
+  <span>{{ i.scholar_cites[L] }} <b>{{ gs.citations }}</b></span>
+  <span>h-index <b>{{ gs.h_index }}</b></span>
+  <span>i10-index <b>{{ gs.i10_index }}</b></span>
+  <span>{% if L == 'ko' %}학술지 논문 <b>{{ d.articles.size }}</b>편{% elsif L == 'en' %}<b>{{ d.articles.size }}</b> journal articles{% elsif L == 'ja' %}学術誌論文 <b>{{ d.articles.size }}</b>編{% else %}期刊论文 <b>{{ d.articles.size }}</b>篇{% endif %}</span>
+</div>
+{% endif %}
+
+<h1 id="recent">{{ i.recent_papers[L] }}</h1>
+<ol class="pub-list" start="1">
+{% for a in d.articles limit: 6 %}{% include pub-item.html rec=a %}{% endfor %}
+</ol>
+<p><a href="{{ base_path }}{{ pfx }}/publications/">{{ i.view_papers[L] }}</a> · <a href="{{ base_path }}{{ pfx }}/books/">{{ i.view_books[L] }}</a></p>
+
+<h1 id="contact">{{ i.contact[L] }}</h1>
+<p>dmpark@kw.ac.kr · {{ i.author_employer[L] }} · <a href="https://orcid.org/0000-0002-0789-9851">ORCID</a> · <a href="https://scholar.google.com/citations?user=GBD8cQUAAAAJ">Google Scholar</a></p>

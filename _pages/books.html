@@ -2,28 +2,8 @@
 layout: archive
 title: "저서·보고서"
 permalink: /books/
+lang: ko
+ref: books
 author_profile: true
 ---
-{% include base_path %}
-{% assign d = site.data.publications %}
-
-<p class="updated-note">단행본·연구서와 보고서·편서·북챕터·번역을 정리한다. 논문은 <a href="{{ base_path }}/publications/">논문</a> 쪽에 있다.</p>
-
-<h2 id="books">단행본·연구서</h2><hr />
-<ol class="pub-list" reversed>
-{% for b in d.books %}
-{% assign au = b.authors | escape | replace: '박대민', '<strong>박대민</strong>' %}
-<li>{{ au }} ({{ b.date | escape }}). <span class="pub-title">{{ b.title_ko | escape }}</span>. {{ b.publisher | escape }}.
-  <div class="pub-meta">
-    {% if b.isbn %}<span>ISBN {{ b.isbn | escape }}</span>{% endif %}
-    {% if b.award %}<span class="award">{{ b.award | escape }}</span>{% endif %}
-    {% if b.cites != nil %}<span>피인용 {{ b.cites | escape }} ({{ b.cites_source }})</span>{% endif %}
-  </div>
-</li>
-{% endfor %}
-</ol>
-
-<h2 id="reports">보고서·편서·북챕터·번역</h2><hr />
-<ol class="pub-list" reversed>
-{% for r in d.reports %}{% include gen-item.html rec=r %}{% endfor %}
-</ol>
+{% include pages/books.html %}

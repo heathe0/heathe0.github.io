@@ -1,14 +1,29 @@
-# 머리글 메뉴 순서
-main:
-  - title: "논문"
-    url: /publications/
-  - title: "저서·보고서"
-    url: /books/
-  - title: "학술발표·강연"
-    url: /talks/
-  - title: "강의"
-    url: /teaching/
-  - title: "활동"
-    url: /activities/
-  - title: "CV"
-    url: /cv/
+# 머리글 메뉴 (언어별). 제목은 _data/i18n.yml 의 nav_* 와 같게 유지한다.
+ko:
+  - {title: "논문", url: /publications/}
+  - {title: "저서·보고서", url: /books/}
+  - {title: "학술발표·강연", url: /talks/}
+  - {title: "강의", url: /teaching/}
+  - {title: "활동", url: /activities/}
+  - {title: "CV", url: /cv/}
+en:
+  - {title: "Papers", url: /en/publications/}
+  - {title: "Books & Reports", url: /en/books/}
+  - {title: "Talks", url: /en/talks/}
+  - {title: "Teaching", url: /en/teaching/}
+  - {title: "Activities", url: /en/activities/}
+  - {title: "CV", url: /en/cv/}
+ja:
+  - {title: "論文", url: /ja/publications/}
+  - {title: "著書・報告書", url: /ja/books/}
+  - {title: "学会発表・講演", url: /ja/talks/}
+  - {title: "講義", url: /ja/teaching/}
+  - {title: "活動", url: /ja/activities/}
+  - {title: "CV", url: /ja/cv/}
+zh:
+  - {title: "论文", url: /zh/publications/}
+  - {title: "著作与报告", url: /zh/books/}
+  - {title: "学术报告与讲座", url: /zh/talks/}
+  - {title: "教学", url: /zh/teaching/}
+  - {title: "学术活动", url: /zh/activities/}
+  - {title: "CV", url: /zh/cv/}

@@ -2,30 +2,8 @@
 layout: archive
 title: "활동"
 permalink: /activities/
+lang: ko
+ref: activities
 author_profile: true
 ---
-<h2 id="positions">경력·학회 및 편집 활동</h2><hr />
-<table class="cv-table"><tbody>
-{% for p in site.data.cv.positions %}<tr><td style="white-space:nowrap">{{ p.period | escape }}</td><td>{{ p.title | escape }}</td></tr>{% endfor %}
-</tbody></table>
-
-<h2 id="projects">연구 과제</h2><hr />
-<table class="cv-table">
-  <thead><tr><th>기간</th><th>과제명</th><th>지원기관</th><th>역할</th></tr></thead>
-  <tbody>
-  {% for p in site.data.cv.projects %}
-    <tr><td style="white-space:nowrap">{{ p.period | escape }}</td><td>{{ p.title | escape }}</td><td>{{ p.funder | escape }}</td><td>{{ p.role | escape }}</td></tr>
-  {% endfor %}
-  </tbody>
-</table>
-
-<h2 id="programs">프로그램·서비스 기획</h2><hr />
-<ul>{% for g in site.data.cv.programs %}<li>{{ g | escape }}</li>{% endfor %}</ul>
-
-<h2 id="columns">매체 기고</h2><hr />
-<ol class="pub-list" reversed>{% for c in site.data.cv.columns %}{% include gen-item.html rec=c %}{% endfor %}</ol>
-
-<h2 id="media">언론 보도·인터뷰</h2><hr />
-<ul>
-{% for m in site.data.cv.media %}<li>{{ m.who | escape }} ({{ m.date | escape }}). {{ m.title | escape }}. <em>{{ m.press | escape }}</em>.</li>{% endfor %}
-</ul>
+{% include pages/activities.html %}

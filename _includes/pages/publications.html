@@ -1,0 +1,32 @@
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}{% include base_path %}
+{% assign d = site.data.publications %}
+{% assign gs = site.data.scholar_profile %}
+{% assign pfx = '' %}{% if L != 'ko' %}{% assign pfx = '/' | append: L %}{% endif %}
+
+<div class="stat-box">
+  {% if gs.citations %}
+  <span>{{ i.scholar_cites[L] }} <b>{{ gs.citations }}</b> ({{ i.since_2021[L] }} {{ gs.citations_5y }})</span>
+  <span>h-index <b>{{ gs.h_index }}</b> ({{ gs.h_index_5y }})</span>
+  <span>i10-index <b>{{ gs.i10_index }}</b> ({{ gs.i10_index_5y }})</span>
+  {% endif %}
+  <span><a href="{{ site.author.googlescholar }}">{{ i.scholar_profile_link[L] }}</a></span>
+</div>
+<p>{{ i.about_intro[L] }}</p>
+<p>{{ i.about_research[L] }}</p>
+
+<h2 id="featured">{{ i.featured[L] }}</h2><hr />
+<ol class="pub-list">
+{% for a in d.articles %}{% if a.featured %}{% include pub-item.html rec=a %}{% endif %}{% endfor %}
+</ol>
+
+<h2 id="journal">{{ i.journal_papers[L] }}</h2><hr />
+<ol class="pub-list" reversed>
+{% for a in d.articles %}{% unless a.featured %}{% include pub-item.html rec=a %}{% endunless %}{% endfor %}
+</ol>
+
+<p class="updated-note">
+  {{ i.updated_note[L] }}
+  {% if gs.updated %}{{ i.scholar_date[L] }} {{ gs.updated }}.{% endif %}
+  {% if d.sources.kci %}{{ i.kci_date[L] }} {{ d.sources.kci }}.{% endif %}
+  {{ i.title_note[L] }}
+</p>

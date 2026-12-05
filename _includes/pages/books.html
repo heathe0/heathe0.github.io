@@ -1,0 +1,23 @@
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}{% include base_path %}
+{% assign d = site.data.publications %}
+{% assign pfx = '' %}{% if L != 'ko' %}{% assign pfx = '/' | append: L %}{% endif %}
+<p class="updated-note">{{ i.books_intro[L] }} {{ i.orig_note[L] }}</p>
+
+<h2 id="books">{{ i.books_h[L] }}</h2><hr />
+<ol class="pub-list" reversed>
+{% for b in d.books %}
+{% if L == 'ko' %}{% assign au = b.authors | escape | replace: '박대민', '<strong>박대민</strong>' %}{% else %}{% assign au = b.authors | escape | replace: '박대민', '<strong>Daemin Park</strong>' %}{% endif %}
+<li>{{ au }} ({{ b.date | escape }}). <span class="pub-title">{{ b.title_ko | escape }}</span>. {{ b.publisher | escape }}.
+  <div class="pub-meta">
+    {% if b.isbn %}<span>ISBN {{ b.isbn | escape }}</span>{% endif %}
+    {% if b.award %}{% assign aw = i.award_map[b.award][L] | default: b.award %}<span class="award">{{ aw | escape }}</span>{% endif %}
+    {% if b.cites != nil %}<span>{{ i.cited[L] }} {{ b.cites | escape }} ({{ b.cites_source }})</span>{% endif %}
+  </div>
+</li>
+{% endfor %}
+</ol>
+
+<h2 id="reports">{{ i.reports_h[L] }}</h2><hr />
+<ol class="pub-list" reversed>
+{% for r in d.reports %}{% include gen-item.html rec=r %}{% endfor %}
+</ol>

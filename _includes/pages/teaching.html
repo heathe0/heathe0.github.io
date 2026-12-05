@@ -1,0 +1,12 @@
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}
+<table class="cv-table">
+  <thead><tr><th>{{ i.teaching_year[L] }}</th><th>{{ i.teaching_course[L] }}</th><th>{{ i.teaching_dept[L] }}</th><th>{{ i.teaching_note[L] }}</th></tr></thead>
+  <tbody>
+  {% for t in site.data.cv.teaching %}
+    {% include tr.html o=t f='course' %}{% assign v_course = tr_out %}
+    {% include tr.html o=t f='dept' %}{% assign v_dept = tr_out %}
+    {% include tr.html o=t f='note' %}{% assign v_note = tr_out %}
+    <tr><td>{{ t.year | escape }}</td><td>{{ v_course | escape }}</td><td>{{ v_dept | escape }}</td><td>{{ v_note | escape }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>

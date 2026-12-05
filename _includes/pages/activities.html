@@ -1,0 +1,31 @@
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}
+{% assign now = i.present[L] %}
+<h2 id="positions">{{ i.positions_h[L] }}</h2><hr />
+<table class="cv-table"><tbody>
+{% for p in site.data.cv.positions %}{% include tr.html o=p f='title' %}<tr><td style="white-space:nowrap">{{ p.period | replace: '현재', now | escape }}</td><td>{{ tr_out | escape }}</td></tr>{% endfor %}
+</tbody></table>
+
+<h2 id="projects">{{ i.projects_h[L] }}</h2><hr />
+<table class="cv-table">
+  <thead><tr><th>{{ i.period[L] }}</th><th>{{ i.project_title[L] }}</th><th>{{ i.funder[L] }}</th><th>{{ i.role[L] }}</th></tr></thead>
+  <tbody>
+  {% for p in site.data.cv.projects %}
+    {% include tr.html o=p f='title' %}{% assign v_title = tr_out %}
+    {% include tr.html o=p f='funder' %}{% assign v_funder = tr_out %}
+    {% include tr.html o=p f='role' %}{% assign v_role = tr_out %}
+    <tr><td style="white-space:nowrap">{{ p.period | escape }}</td><td>{{ v_title | escape }}</td><td>{{ v_funder | escape }}</td><td>{{ v_role | escape }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+<h2 id="programs">{{ i.programs_h[L] }}</h2><hr />
+<ul>{% if L == 'ko' %}{% for g in site.data.cv.programs %}<li>{{ g | escape }}</li>{% endfor %}{% else %}{% for g in site.data.cv.programs_tr %}<li>{{ g[L] | escape }}</li>{% endfor %}{% endif %}</ul>
+
+{% if L != 'ko' %}<p class="updated-note">{{ i.orig_note[L] }}</p>{% endif %}
+<h2 id="columns">{{ i.columns_h[L] }}</h2><hr />
+<ol class="pub-list" reversed>{% for c in site.data.cv.columns %}{% include gen-item.html rec=c %}{% endfor %}</ol>
+
+<h2 id="media">{{ i.media_h[L] }}</h2><hr />
+<ul>
+{% for m in site.data.cv.media %}<li>{{ m.who | escape }} ({{ m.date | escape }}). {{ m.title | escape }}. <em>{{ m.press | escape }}</em>.</li>{% endfor %}
+</ul>

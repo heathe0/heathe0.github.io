@@ -2,6 +2,14 @@
 
 [Academic Pages](https://github.com/academicpages/academicpages.github.io) 템플릿(commit c433dbd) 기반 GitHub Pages 사이트다. 현재 버전은 `VERSION`, 변경 이력은 `CHANGELOG.md`에 있다.
 
+## 언어 (한국어·English·日本語·中文)
+
+- 한국어는 기존 주소 그대로이고, 나머지는 `/en/`, `/ja/`, `/zh/` 아래에 있다. 머리글 오른쪽의 KO·EN·JA·ZH로 바꾼다.
+- 쪽의 본문은 `_includes/pages/*.html` 한 벌이고, `_pages/` 의 `en-*.html`, `ja-*.html`, `zh-*.html` 은 언어와 주소만 지정하는 얇은 파일이다.
+- 화면 문자열은 `_data/i18n.yml`, 머리글 메뉴는 `_data/navigation.yml` 에서 고친다.
+- 경력·수상·강의·과제·프로그램의 번역은 `_data/cv.yml` 의 `title_en`, `title_ja`, `title_zh` 같은 필드에 있다. 원본은 `scripts/seed/tr_cv.py` 이고, `python scripts/seed/apply_cv_translations.py` 로 다시 넣을 수 있다.
+- 단행본·보고서·북챕터·학술대회 발표·초청 강연·매체 기고·언론 보도의 제목은 원문(주로 한국어) 그대로 둔다.
+
 ## 구성
 
 | 쪽 | 데이터 | 내용 |

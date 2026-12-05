@@ -1,22 +1,29 @@
 {% comment %}
-  학술지 논문 한 건. 사용: {% include pub-item.html rec=a %}
-  저자명은 굵게, 한국어 논문은 영문 제목을 둘째 줄에 병기한다.
+  학술지 논문 한 건. 사용: {% include pub-item.html rec=a %}  (언어 L 은 page.lang)
+  ko: 한국어 제목 + 영문 제목 병기 / 그 밖의 언어: 영문 제목을 앞에, 한국어 원제를 둘째 줄에 둔다.
 {% endcomment %}
 {% assign r = include.rec %}
-{% assign au = r.authors | escape | replace: '박대민', '<strong>박대민</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}
+{% if L == 'ko' %}
+  {% assign au = r.authors | escape | replace: '박대민', '<strong>박대민</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
+  {% if r.title_ko %}{% assign t1 = r.title_ko %}{% assign t2 = r.title_en %}{% else %}{% assign t1 = r.title_en %}{% assign t2 = nil %}{% endif %}
+{% else %}
+  {% assign au = r.authors | escape | replace: '박대민', '<strong>Daemin Park</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
+  {% if r.title_en %}{% assign t1 = r.title_en %}{% assign t2 = r.title_ko %}{% else %}{% assign t1 = r.title_ko %}{% assign t2 = nil %}{% endif %}
+{% endif %}
 <li>
   {{ au }} ({{ r.year | escape }}).
-  <span class="pub-title">{% if r.title_ko %}{{ r.title_ko | escape }}{% else %}{{ r.title_en | escape }}{% endif %}</span>.
+  <span class="pub-title">{{ t1 | escape }}</span>.
   {% if r.journal %}<em>{{ r.journal | escape }}</em>{% if r.vol %}, {{ r.vol | escape }}{% endif %}.{% endif %}
-  {% if r.title_ko and r.title_en %}<div class="pub-en">{{ r.title_en | escape }}</div>{% endif %}
+  {% if t2 %}<div class="pub-en"{% if L != 'ko' %} lang="ko"{% endif %}>{{ t2 | escape }}</div>{% endif %}
   <div class="pub-meta">
-    {% if r.role_label %}<span>{{ r.role_label | escape }}</span>{% endif %}
+    {% if r.role_label %}{% assign rl = i.roles[r.role_label][L] | default: r.role_label %}<span>{{ rl | escape }}</span>{% endif %}
     {% if r.indexing %}<span>{{ r.indexing | escape }}</span>{% endif %}
-    {% if r.impact %}<span>{{ r.impact | escape }}</span>{% endif %}
-    {% if r.award %}<span class="award">{{ r.award | escape }}</span>{% endif %}
-    {% if r.note %}<span>{{ r.note | escape }}</span>{% endif %}
+    {% if r.impact %}{% if L == 'ko' %}{% assign im = r.impact %}{% else %}{% assign im = r.impact | replace: '(2년)', '(2-yr)' %}{% endif %}<span>{{ im | escape }}</span>{% endif %}
+    {% if r.award %}{% assign aw = i.award_map[r.award][L] | default: r.award %}<span class="award">{{ aw | escape }}</span>{% endif %}
+    {% if r.note %}{% assign nt = i.note_map[r.note][L] | default: r.note %}<span>{{ nt | escape }}</span>{% endif %}
     {% if r.doi %}<a href="https://doi.org/{{ r.doi | escape }}">DOI</a>{% endif %}
     {% if r.kci_id %}<a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId={{ r.kci_id | escape }}">KCI</a>{% endif %}
-    {% if r.cites != nil %}<span>피인용 {{ r.cites }} ({{ r.cites_source }})</span>{% endif %}
+    {% if r.cites != nil %}<span>{{ i.cited[L] }} {{ r.cites }} ({{ r.cites_source }})</span>{% endif %}
   </div>
 </li>

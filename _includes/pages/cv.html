@@ -1,0 +1,30 @@
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}{% include base_path %}
+{% assign pfx = '' %}{% if L != 'ko' %}{% assign pfx = '/' | append: L %}{% endif %}
+{% assign now = i.present[L] %}
+
+<h1 id="education">{{ i.education_h[L] }}</h1>
+<ul>{% if L == 'ko' %}{% for e in site.data.cv.education %}<li>{{ e | escape }}</li>{% endfor %}{% else %}{% for e in site.data.cv.education_tr %}<li>{{ e[L] | escape }}</li>{% endfor %}{% endif %}</ul>
+
+<h1 id="career">{{ i.career_h[L] }}</h1>
+<table class="cv-table"><tbody>
+{% for p in site.data.cv.positions %}{% include tr.html o=p f='title' %}<tr><td style="white-space:nowrap">{{ p.period | replace: '현재', now | escape }}</td><td>{{ tr_out | escape }}</td></tr>{% endfor %}
+</tbody></table>
+
+<h1 id="awards">{{ i.awards_h[L] }}</h1>
+<table class="cv-table"><tbody>
+{% for a in site.data.cv.awards %}
+  {% include tr.html o=a f='field' %}{% assign v_f = tr_out %}
+  {% include tr.html o=a f='year' %}{% assign v_y = tr_out %}
+  {% include tr.html o=a f='text' %}{% assign v_t = tr_out %}
+  <tr><td>{{ v_f | escape }}</td><td>{{ v_y | escape }}</td><td>{{ v_t | escape }}</td></tr>
+{% endfor %}
+</tbody></table>
+
+<h1 id="research">{{ i.research_h[L] }}</h1>
+<p>{{ i.research_text[L] }}</p>
+<ul>
+  <li><a href="{{ base_path }}{{ pfx }}/publications/">{{ i.nav_publications[L] }}</a></li>
+  <li><a href="{{ base_path }}{{ pfx }}/books/">{{ i.nav_books[L] }}</a></li>
+  <li><a href="{{ base_path }}{{ pfx }}/talks/">{{ i.nav_talks[L] }}</a></li>
+  <li><a href="{{ base_path }}{{ pfx }}/activities/">{{ i.nav_activities[L] }}</a></li>
+</ul>

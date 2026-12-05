@@ -1,0 +1,11 @@
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}{% include base_path %}
+{% if L != 'ko' %}<p class="updated-note">{{ i.orig_note[L] }}</p>{% endif %}
+<h2 id="conferences">{{ i.conferences_h[L] }} ({{ site.data.publications.conferences.size }}{% if L == 'ko' %}편{% elsif L == 'ja' %}件{% elsif L == 'zh' %}篇{% endif %})</h2><hr />
+<ol class="pub-list" reversed>
+{% for c in site.data.publications.conferences %}{% include gen-item.html rec=c %}{% endfor %}
+</ol>
+
+<h2 id="invited">{{ i.invited_h[L] }} ({{ site.data.talks.invited.size }}{{ i.count_unit[L] }})</h2><hr />
+<ol class="pub-list" reversed>
+{% for t in site.data.talks.invited %}{% include gen-item.html rec=t %}{% endfor %}
+</ol>

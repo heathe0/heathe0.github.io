@@ -1,7 +1,12 @@
 {% comment %} 저자(날짜). 본문 형식의 항목. 사용: {% include gen-item.html rec=x %} {% endcomment %}
 {% assign r = include.rec %}
-{% assign au = r.authors | escape | replace: '박대민', '<strong>박대민</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
+{% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}
+{% if L == 'ko' %}
+  {% assign au = r.authors | escape | replace: '박대민', '<strong>박대민</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
+{% else %}
+  {% assign au = r.authors | escape | replace: '박대민', '<strong>Daemin Park</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
+{% endif %}
 <li>{% if r.authors %}{{ au }} ({{ r.date | escape }}). {{ r.text | escape }}{% else %}{{ r.raw | escape }}{% endif %}
-  {% if r.award %}<div class="pub-meta"><span class="award">{{ r.award | escape }}</span></div>{% endif %}
-  {% if r.cites != nil and r.cites > 0 %}<div class="pub-meta"><span>피인용 {{ r.cites | escape }} ({{ r.cites_source }})</span></div>{% endif %}
+  {% if r.award %}{% assign aw = i.award_map[r.award][L] | default: r.award %}<div class="pub-meta"><span class="award">{{ aw | escape }}</span></div>{% endif %}
+  {% if r.cites != nil and r.cites > 0 %}<div class="pub-meta"><span>{{ i.cited[L] }} {{ r.cites | escape }} ({{ r.cites_source }})</span></div>{% endif %}
 </li>

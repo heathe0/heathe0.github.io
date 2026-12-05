@@ -1,0 +1,129 @@
+# 화면 문자열 (언어별). 사용: {{ site.data.i18n.KEY[L] }}  (L = ko | en | ja | zh)
+langs:
+  ko: {name: 한국어, short: KO}
+  en: {name: English, short: EN}
+  ja: {name: 日本語, short: JA}
+  zh: {name: 中文, short: ZH}
+
+nav_home: {ko: 홈, en: Home, ja: ホーム, zh: 首页}
+menu_label: {ko: 언어, en: Language, ja: 言語, zh: 语言}
+
+author_bio:
+  ko: 광운대학교 미디어커뮤니케이션학부 부교수. 미디어 인공지능과 뉴스 빅데이터 연구.
+  en: Associate Professor, Division of Media and Communication, Kwangwoon University. Research on media AI and news big data.
+  ja: 光云大学校 メディアコミュニケーション学部 准教授。メディア人工知能とニュースビッグデータを研究。
+  zh: 光云大学 媒体传播学部 副教授。研究媒体人工智能与新闻大数据。
+author_location: {ko: "Seoul, Korea", en: "Seoul, Korea", ja: "Seoul, Korea", zh: "Seoul, Korea"}
+author_employer:
+  ko: 광운대학교 미디어커뮤니케이션학부
+  en: Kwangwoon University
+  ja: 光云大学校
+  zh: 光云大学
+
+about_intro:
+  ko: 광운대학교 미디어커뮤니케이션학부 부교수. 서울대학교 언론정보학과에서 박사학위(2014)를 받았다. 매일경제신문 기자(2006-2012), 한국언론진흥재단 선임연구위원(2014-2019), 선문대학교 미디어커뮤니케이션학부 조교수(2021-2026)를 거쳤다.
+  en: Associate Professor in the Division of Media and Communication at Kwangwoon University. He received his Ph.D. in Communication from Seoul National University (2014). Before joining Kwangwoon, he worked as a reporter at the Maeil Business Newspaper (2006–2012), a senior research fellow at the Korea Press Foundation (2014–2019), and an assistant professor in the Division of Media and Communication at Sun Moon University (2021–2026).
+  ja: 光云大学校 メディアコミュニケーション学部 准教授。ソウル大学校 言論情報学科で博士学位を取得した(2014年)。毎日経済新聞の記者(2006〜2012年)、韓国言論振興財団の先任研究委員(2014〜2019年)、鮮文大学校 メディアコミュニケーション学部の助教授(2021〜2026年)を経た。
+  zh: 光云大学 媒体传播学部副教授。2014年获首尔大学新闻与传播系博士学位。曾任《每日经济新闻》记者(2006—2012)、韩国言论振兴财团高级研究员(2014—2019)、鲜文大学媒体传播学部助理教授(2021—2026)。
+about_research:
+  ko: 뉴스 빅데이터 분석, 미디어 인공지능, 저널리즘 인공지능, 미디어 블록체인, 시장 자유주의 통치성을 연구한다.
+  en: His research covers news big data analysis, media artificial intelligence, journalism AI, media blockchain, and market-liberal governmentality.
+  ja: ニュースビッグデータ分析、メディア人工知能、ジャーナリズム人工知能、メディア・ブロックチェーン、市場自由主義統治性を研究している。
+  zh: 研究方向包括新闻大数据分析、媒体人工智能、新闻业人工智能、媒体区块链和市场自由主义治理性。
+recent_papers: {ko: 최근 논문, en: Recent Papers, ja: 最近の論文, zh: 近期论文}
+contact: {ko: 연락처, en: Contact, ja: 連絡先, zh: 联系方式}
+view_papers: {ko: 전체 논문 보기, en: All papers, ja: 論文一覧, zh: 全部论文}
+view_books: {ko: 저서·보고서 보기, en: Books and reports, ja: 著書・報告書, zh: 著作与报告}
+
+# 메뉴
+nav_publications: {ko: 논문, en: Papers, ja: 論文, zh: 论文}
+nav_books: {ko: 저서·보고서, en: Books & Reports, ja: 著書・報告書, zh: 著作与报告}
+nav_talks: {ko: 학술발표·강연, en: Talks, ja: 学会発表・講演, zh: 学术报告与讲座}
+nav_teaching: {ko: 강의, en: Teaching, ja: 講義, zh: 教学}
+nav_activities: {ko: 활동, en: Activities, ja: 活動, zh: 学术活动}
+nav_cv: {ko: CV, en: CV, ja: CV, zh: CV}
+
+# 논문 쪽
+scholar_cites: {ko: Google Scholar 피인용, en: Google Scholar citations, ja: Google Scholar 被引用数, zh: Google Scholar 被引次数}
+since_2021: {ko: 2021년 이후, en: since 2021, ja: 2021年以降, zh: 2021年以来}
+scholar_profile_link: {ko: Google Scholar 프로필, en: Google Scholar profile, ja: Google Scholar プロフィール, zh: Google Scholar 主页}
+featured: {ko: 주요 논문 (피인용 상위), en: Key Papers (Most Cited), ja: 主要論文(被引用数上位), zh: 重点论文(被引次数最高)}
+journal_papers: {ko: 학술지 논문 (최신순), en: Journal Articles (Newest First), ja: 学術誌論文(新しい順), zh: 期刊论文(按时间倒序)}
+cited: {ko: 피인용, en: Cited, ja: 被引用, zh: 被引}
+doi: {ko: DOI, en: DOI, ja: DOI, zh: DOI}
+
+# 저서·보고서
+books_intro:
+  ko: 단행본·연구서와 보고서·편서·북챕터·번역을 정리한다.
+  en: Books and research monographs, together with reports, edited volumes, book chapters, and translations.
+  ja: 単行本・研究書と、報告書・編書・ブックチャプター・翻訳をまとめる。
+  zh: 收录专著与研究著作,以及报告、编著、书籍章节和译著。
+books_h: {ko: 단행본·연구서, en: Books and Monographs, ja: 単行本・研究書, zh: 专著与研究著作}
+reports_h: {ko: 보고서·편서·북챕터·번역, en: "Reports, Edited Volumes, Chapters, Translations", ja: 報告書・編書・ブックチャプター・翻訳, zh: 报告、编著、书籍章节与译著}
+orig_note:
+  ko: ""
+  en: Titles in this list are given in their original language (mostly Korean).
+  ja: この一覧の題目は原語(主に韓国語)の表記のままとする。
+  zh: 本列表中的题目保持原文(主要为韩文)。
+
+# 발표·강연
+conferences_h: {ko: 학술대회 발표, en: Conference Presentations, ja: 学会発表, zh: 学术会议报告}
+invited_h: {ko: 초청 세미나·강연, en: Invited Seminars and Lectures, ja: 招待セミナー・講演, zh: 受邀研讨会与讲座}
+count_unit: {ko: "건", en: "", ja: "件", zh: "项"}
+
+# 강의
+teaching_year: {ko: 학년도, en: Year, ja: 年度, zh: 学年}
+teaching_course: {ko: 강의명, en: Course, ja: 講義名, zh: 课程}
+teaching_dept: {ko: 소속, en: Institution, ja: 所属, zh: 所属单位}
+teaching_note: {ko: 비고, en: Notes, ja: 備考, zh: 备注}
+
+# 활동
+positions_h: {ko: 경력·학회 및 편집 활동, en: Positions, Academic Service, and Editorial Work, ja: 経歴・学会および編集活動, zh: 任职、学会与编辑工作}
+projects_h: {ko: 연구 과제, en: Research Projects, ja: 研究課題, zh: 研究项目}
+programs_h: {ko: 프로그램·서비스 기획, en: Programs and Services Planned, ja: プログラム・サービス企画, zh: 程序与服务策划}
+columns_h: {ko: 매체 기고, en: Media Columns, ja: メディア寄稿, zh: 媒体专栏文章}
+media_h: {ko: 언론 보도·인터뷰, en: Press Coverage and Interviews, ja: 報道・インタビュー, zh: 媒体报道与访谈}
+period: {ko: 기간, en: Period, ja: 期間, zh: 期间}
+project_title: {ko: 과제명, en: Project, ja: 課題名, zh: 项目名称}
+funder: {ko: 지원기관, en: Funder, ja: 支援機関, zh: 资助机构}
+role: {ko: 역할, en: Role, ja: 役割, zh: 角色}
+present: {ko: 현재, en: present, ja: 現在, zh: 至今}
+
+# CV
+education_h: {ko: 학력, en: Education, ja: 学歴, zh: 学历}
+career_h: {ko: 경력, en: Career, ja: 経歴, zh: 经历}
+awards_h: {ko: 수상 및 장학, en: Awards and Scholarships, ja: 受賞・奨学金, zh: 获奖与奖学金}
+research_h: {ko: 연구 업적, en: Research Output, ja: 研究業績, zh: 研究成果}
+research_text:
+  ko: 논문, 저서, 보고서, 학술대회 발표 전체 목록은 각 쪽에, 연구 과제와 대외 활동은 활동 쪽에 있다.
+  en: Full lists of papers, books, reports, and conference presentations are on their own pages. Research projects and external activities are on the Activities page.
+  ja: 論文、著書、報告書、学会発表の全一覧は各ページに、研究課題と対外活動は「活動」ページにある。
+  zh: 论文、著作、报告和学术会议报告的完整列表见各自页面,研究项目与对外活动见“学术活动”页面。
+
+# 논문 역할 표기
+roles:
+  단독저자: {ko: 단독저자, en: Sole author, ja: 単独著者, zh: 独著}
+  제1저자: {ko: 제1저자, en: First author, ja: 第一著者, zh: 第一作者}
+  교신저자: {ko: 교신저자, en: Corresponding author, ja: 責任著者, zh: 通讯作者}
+  공동교신저자: {ko: 공동교신저자, en: Co-corresponding author, ja: 共同責任著者, zh: 共同通讯作者}
+  제1저자 겸 교신저자: {ko: 제1저자 겸 교신저자, en: First and corresponding author, ja: 第一著者兼責任著者, zh: 第一作者兼通讯作者}
+  제2저자: {ko: 제2저자, en: Second author, ja: 第二著者, zh: 第二作者}
+award_map:
+  "2023년 한국광고PR실학회 ‘올해의 논문상’": {ko: "2023년 한국광고PR실학회 ‘올해의 논문상’", en: "Paper of the Year, Korean Society for Advertising and PR Practices (2023)", ja: "2023年 韓国広告PR実学会「今年の論文賞」", zh: "2023年 韩国广告PR实学会“年度论文奖”"}
+  "2024년 세종도서 학술부문 추천도서": {ko: "2024년 세종도서 학술부문 추천도서", en: "Sejong Book Award, Academic Division, Recommended Book (2024)", ja: "2024年 世宗図書 学術部門 推薦図書", zh: "2024年 世宗图书 学术类推荐图书"}
+note_map:
+  "정오표: 언론정보연구 63권 3호, 199-200 (KCI ART003367851)": {ko: "정오표: 언론정보연구 63권 3호, 199-200 (KCI ART003367851)", en: "Erratum: Journal of Communication Research 63(3), 199–200 (KCI ART003367851)", ja: "正誤表:『言論情報研究』63巻3号、199-200(KCI ART003367851)", zh: "勘误:《言论信息研究》63卷3期,199-200(KCI ART003367851)"}
+
+# 논문 쪽 하단 안내
+updated_note:
+  ko: 출판 목록과 피인용 수는 KCI와 Google Scholar에서 주기적으로 가져와 갱신한다. 논문별 피인용 수는 두 곳 중 큰 값을 쓴다. 피인용 상위 5편을 먼저 두고, 나머지는 최신순으로 배열한다.
+  en: The publication list and citation counts are refreshed periodically from KCI and Google Scholar. Per-paper citations use the larger of the two counts. The five most-cited papers come first, followed by the rest in reverse chronological order.
+  ja: 論文目録と被引用数は、KCIとGoogle Scholarから定期的に取得して更新する。論文ごとの被引用数は両者のうち大きい値を用いる。被引用数の上位5編を先に置き、残りは新しい順に並べる。
+  zh: 论文目录和被引次数定期从KCI和Google Scholar获取并更新。每篇论文的被引次数取两者中较大的值。被引次数最高的5篇排在前面,其余按时间由近及远排列。
+scholar_date: {ko: Scholar 기준일, en: "Google Scholar as of", ja: Scholar 基準日, zh: Scholar 截至日期}
+kci_date: {ko: KCI 기준일, en: "KCI as of", ja: KCI 基準日, zh: KCI 截至日期}
+title_note:
+  ko: 한국어 논문의 영문 제목은 KCI 표기를 따른다.
+  en: English titles of Korean-language papers follow KCI. Author names and journal names are given as in the original publication.
+  ja: 韓国語論文の英語題目はKCIの表記に従う。著者名と学術誌名は原表記のままとする。
+  zh: 韩文论文的英文题目依据KCI。作者姓名与期刊名保持原文写法。

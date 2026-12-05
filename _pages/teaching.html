@@ -2,13 +2,8 @@
 layout: archive
 title: "강의"
 permalink: /teaching/
+lang: ko
+ref: teaching
 author_profile: true
 ---
-<table class="cv-table">
-  <thead><tr><th>학년도</th><th>강의명</th><th>소속</th><th>비고</th></tr></thead>
-  <tbody>
-  {% for t in site.data.cv.teaching %}
-    <tr><td>{{ t.year | escape }}</td><td>{{ t.course | escape }}</td><td>{{ t.dept | escape }}</td><td>{{ t.note | escape }}</td></tr>
-  {% endfor %}
-  </tbody>
-</table>
+{% include pages/teaching.html %}
