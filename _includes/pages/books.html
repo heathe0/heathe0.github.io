@@ -8,7 +8,7 @@
 {% for b in d.books %}
 {% include au.html a=b.authors %}{% assign bt = b.title_ko %}{% assign bp = b.publisher %}{% if L != 'ko' %}{% assign bx = site.data.tr_items[b.id] %}{% if bx %}{% assign bt = bx[L] %}{% assign bpk = 'pub_' | append: L %}{% assign bp = bx[bpk] %}{% endif %}{% endif %}
 {% assign cv = site.data.book_covers[b.id] %}
-<li class="book-item">{% if cv %}<img class="book-cover" src="{{ cv | relative_url }}" alt="{{ bt | escape }}" loading="lazy" />{% endif %}<div class="book-body">{{ au_out }} ({{ b.date | escape }}). <span class="pub-title">{{ bt | escape }}</span>. {{ bp | escape }}.
+<li class="book-item">{% if cv %}{% if cv.url %}<a class="book-cover-link" href="{{ cv.url }}" target="_blank" rel="noopener" title="{{ bt | escape }}"><img class="book-cover" src="{{ cv.img | relative_url }}" alt="{{ bt | escape }}" loading="lazy" /></a>{% else %}<img class="book-cover" src="{{ cv.img | relative_url }}" alt="{{ bt | escape }}" loading="lazy" />{% endif %}{% endif %}<div class="book-body">{{ au_out }} ({{ b.date | escape }}). <span class="pub-title">{{ bt | escape }}</span>. {{ bp | escape }}.
   <div class="pub-meta">
     {% if b.isbn %}<span>ISBN {{ b.isbn | escape }}</span>{% endif %}
     {% if b.award %}{% assign aw = i.award_map[b.award][L] | default: b.award %}<span class="award">{{ aw | escape }}</span>{% endif %}

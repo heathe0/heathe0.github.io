@@ -1,1 +1,3 @@
-b001: /images/books/b001.jpg
+b001:
+  img: /images/books/b001.jpg
+  url: http://t.ly/Kh1mG
