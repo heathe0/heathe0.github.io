@@ -2,7 +2,7 @@
 {% assign now = i.present[L] %}
 <h2 id="positions">{{ i.positions_h[L] }}</h2><hr />
 <table class="cv-table"><tbody>
-{% for p in site.data.cv.positions %}{% include tr.html o=p f='title' %}<tr><td style="white-space:nowrap">{{ p.period | replace: '현재', now | escape }}</td><td>{{ tr_out | escape }}</td></tr>{% endfor %}
+{% for p in site.data.cv.positions %}{% include tr.html o=p f='title' %}<tr><td style="white-space:nowrap">{{ p.period | replace: '현재', now | escape }}</td>{% include org.html t=tr_out %}<td>{{ org_out }}</td></tr>{% endfor %}
 </tbody></table>
 
 <h2 id="projects">{{ i.projects_h[L] }}</h2><hr />
@@ -13,7 +13,7 @@
     {% include tr.html o=p f='title' %}{% assign v_title = tr_out %}
     {% include tr.html o=p f='funder' %}{% assign v_funder = tr_out %}
     {% include tr.html o=p f='role' %}{% assign v_role = tr_out %}
-    <tr><td style="white-space:nowrap">{{ p.period | escape }}</td><td>{{ v_title | escape }}</td><td>{{ v_funder | escape }}</td><td>{{ v_role | escape }}</td></tr>
+    <tr><td style="white-space:nowrap">{{ p.period | escape }}</td><td>{{ v_title | escape }}</td><td>{% include org.html t=v_funder %}{{ org_out }}</td><td>{{ v_role | escape }}</td></tr>
   {% endfor %}
   </tbody>
 </table>

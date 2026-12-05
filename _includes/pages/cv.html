@@ -7,7 +7,7 @@
 
 <h1 id="career">{{ i.career_h[L] }}</h1>
 <table class="cv-table"><tbody>
-{% for p in site.data.cv.positions %}{% include tr.html o=p f='title' %}<tr><td style="white-space:nowrap">{{ p.period | replace: '현재', now | escape }}</td><td>{{ tr_out | escape }}</td></tr>{% endfor %}
+{% for p in site.data.cv.positions %}{% include tr.html o=p f='title' %}<tr><td style="white-space:nowrap">{{ p.period | replace: '현재', now | escape }}</td>{% include org.html t=tr_out %}<td>{{ org_out }}</td></tr>{% endfor %}
 </tbody></table>
 
 <h1 id="awards">{{ i.awards_h[L] }}</h1>
@@ -16,7 +16,7 @@
   {% include tr.html o=a f='field' %}{% assign v_f = tr_out %}
   {% include tr.html o=a f='year' %}{% assign v_y = tr_out %}
   {% include tr.html o=a f='text' %}{% assign v_t = tr_out %}
-  <tr><td>{{ v_f | escape }}</td><td>{{ v_y | escape }}</td><td>{{ v_t | escape }}</td></tr>
+  <tr><td>{{ v_f | escape }}</td><td>{{ v_y | escape }}</td><td>{% include org.html t=v_t %}{{ org_out }}</td></tr>
 {% endfor %}
 </tbody></table>
 

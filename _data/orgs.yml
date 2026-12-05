@@ -1,0 +1,277 @@
+# 기관·학회 링크 레지스트리 (scripts/seed/apply_orgs.py 가 생성)
+- key: kwangwoon
+  url: https://www.kw.ac.kr
+  ko_m:
+  - 광운대학교
+  en_m:
+  - Kwangwoon University
+  ja_m:
+  - 光雲大學校
+  zh_m:
+  - 光雲大學校
+- key: sunmoon
+  url: https://www.sunmoon.ac.kr
+  ko_m:
+  - 선문대학교
+  en_m:
+  - Sun Moon University
+  ja_m:
+  - 鮮文大學校
+  zh_m:
+  - 鮮文大學校
+- key: snu
+  url: https://www.snu.ac.kr
+  ko_m:
+  - 서울대학교
+  en_m:
+  - Seoul National University
+  ja_m:
+  - 서울大學校
+  zh_m:
+  - 서울大學校
+- key: hanyang
+  url: https://www.hanyang.ac.kr
+  ko_m:
+  - 한양대학교
+  en_m:
+  - Hanyang University
+  ja_m:
+  - 漢陽大學校
+  zh_m:
+  - 漢陽大學校
+- key: kookmin
+  url: https://www.kookmin.ac.kr
+  ko_m:
+  - 국민대학교
+  en_m:
+  - Kookmin University
+  ja_m:
+  - 國民大學校
+  zh_m:
+  - 國民大學校
+- key: knou
+  url: https://www.knou.ac.kr
+  ko_m:
+  - 방송통신대학교
+  en_m:
+  - Korea National Open University
+  ja_m:
+  - 韓國放送通信大學校
+  zh_m:
+  - 韓國放送通信大學校
+- key: hkbu
+  url: https://www.hkbu.edu.hk
+  ko_m:
+  - 홍콩침례대학교
+  en_m:
+  - Hong Kong Baptist University
+  ja_m:
+  - 香港浸會大學
+  zh_m:
+  - 香港浸會大學
+- key: yale
+  url: https://www.yale.edu
+  ko_m:
+  - Yale University
+  en_m:
+  - Yale University
+  ja_m:
+  - 예일대학교 (Yale University)
+  zh_m:
+  - 예일대학교 (Yale University)
+- key: kpf
+  url: https://www.kpf.or.kr
+  ko_m:
+  - 한국언론진흥재단
+  - 한국언론 진흥재단
+  en_m:
+  - Korea Press Foundation
+  ja_m:
+  - 한국언론진흥재단 (Korea Press Foundation)
+  zh_m:
+  - 한국언론진흥재단 (Korea Press Foundation)
+- key: nrf
+  url: https://www.nrf.re.kr
+  ko_m:
+  - 한국연구재단
+  en_m:
+  - National Research Foundation of Korea
+  ja_m:
+  - 한국연구재단 (National Research Foundation of Korea)
+  zh_m:
+  - 한국연구재단 (National Research Foundation of Korea)
+- key: mcst
+  url: https://www.mcst.go.kr
+  ko_m:
+  - 문화체육관광부
+  en_m:
+  - Ministry of Culture, Sports and Tourism
+  ja_m:
+  - 文化體育觀光部
+  zh_m:
+  - 文化體育觀光部
+- key: kcc
+  url: https://www.kcc.go.kr
+  ko_m:
+  - 방송통신위원회
+  en_m:
+  - Korea Communications Commission
+  ja_m:
+  - 방송통신위원회 (Korea Communications Commission)
+  zh_m:
+  - 방송통신위원회 (Korea Communications Commission)
+- key: nia_old
+  url: https://www.nia.or.kr
+  ko_m:
+  - 한국정보화진흥원
+  - 한국정보화 진흥원
+  en_m:
+  - National Information Society Agency
+  ja_m:
+  - 한국정보화진흥원 (National Information Society Agency)
+  zh_m:
+  - 한국정보화진흥원 (National Information Society Agency)
+- key: nia_new
+  url: https://www.nia.or.kr
+  ko_m:
+  - 한국지능정보사회진흥원
+  - 한국지능정보 사회진흥원
+  en_m: []
+  ja_m:
+  - 한국지능정보사회진흥원 (National Information Society Agency)
+  zh_m:
+  - 한국지능정보사회진흥원 (National Information Society Agency)
+- key: kofac
+  url: https://www.kofac.re.kr
+  ko_m:
+  - 한국과학창의재단
+  - 한국 과학창의재단
+  en_m:
+  - Korea Foundation for the Advancement of Science and Creativity
+  ja_m:
+  - 한국과학창의재단 (Korea Foundation for the Advancement of Science and Creativity)
+  zh_m:
+  - 한국과학창의재단 (Korea Foundation for the Advancement of Science and Creativity)
+- key: konac
+  url: https://konac.or.kr
+  ko_m:
+  - 뉴스통신진흥회
+  en_m:
+  - Korea News Agency Commission
+  ja_m:
+  - 뉴스통신진흥회 (Korea News Agency Commission)
+  zh_m:
+  - 뉴스통신진흥회 (Korea News Agency Commission)
+- key: fbc
+  url: https://www.fbc.or.kr
+  ko_m:
+  - 방송문화진흥회
+  en_m:
+  - Foundation for Broadcast Culture
+  ja_m:
+  - 방송문화진흥회 (Foundation for Broadcast Culture)
+  zh_m:
+  - 방송문화진흥회 (Foundation for Broadcast Culture)
+- key: kca
+  url: https://www.kca.kr
+  ko_m:
+  - 한국방송통신전파진흥원
+  - 한국방송통신 전파진흥원
+  en_m:
+  - Korea Radio Promotion Association
+  ja_m:
+  - 한국방송통신전파진흥원 (Korea Radio Promotion Association)
+  zh_m:
+  - 한국방송통신전파진흥원 (Korea Radio Promotion Association)
+- key: kocca
+  url: https://www.kocca.kr
+  ko_m:
+  - 한국콘텐츠진흥원
+  - 한국콘텐츠 진흥원
+  en_m:
+  - Korea Creative Content Agency
+  ja_m:
+  - 한국콘텐츠진흥원 (Korea Creative Content Agency)
+  zh_m:
+  - 한국콘텐츠진흥원 (Korea Creative Content Agency)
+- key: kbs
+  url: https://www.kbs.co.kr
+  ko_m:
+  - 한국방송공사
+  - 한국 방송공사
+  en_m:
+  - Korean Broadcasting System
+  ja_m:
+  - 한국방송공사 (Korean Broadcasting System)
+  zh_m:
+  - 한국방송공사 (Korean Broadcasting System)
+- key: seoul
+  url: https://www.seoul.go.kr
+  ko_m:
+  - 서울특별시
+  en_m:
+  - Seoul Metropolitan Government
+  ja_m:
+  - 서울특별시 (Seoul Metropolitan Government)
+  zh_m:
+  - 서울특별시 (Seoul Metropolitan Government)
+- key: mss
+  url: https://www.mss.go.kr
+  ko_m:
+  - 중소기업벤처기업부
+  en_m:
+  - Ministry of SMEs and Startups
+  ja_m:
+  - 중소기업벤처기업부 (Ministry of SMEs and Startups)
+  zh_m:
+  - 중소기업벤처기업부 (Ministry of SMEs and Startups)
+- key: kjcs
+  url: https://www.comm.or.kr
+  ko_m:
+  - 한국언론학회
+  en_m:
+  - Korean Society for Journalism and Communication Studies
+  ja_m:
+  - 한국언론학회 (Korean Society for Journalism and Communication Studies)
+  zh_m:
+  - 한국언론학회 (Korean Society for Journalism and Communication Studies)
+- key: kacis
+  url: http://www.kacis.or.kr
+  ko_m:
+  - 한국언론정보학회
+  en_m:
+  - Korean Association for Communication and Information Studies
+  ja_m:
+  - 한국언론정보학회 (Korean Association for Communication and Information Studies)
+  zh_m:
+  - 한국언론정보학회 (Korean Association for Communication and Information Studies)
+- key: ksmca
+  url: https://ksmca.or.kr
+  ko_m:
+  - 한국소통학회
+  en_m:
+  - Korea Speech, Media & Communication Association
+  ja_m:
+  - 한국소통학회 (Korea Speech, Media & Communication Association)
+  zh_m:
+  - 한국소통학회 (Korea Speech, Media & Communication Association)
+- key: krcra
+  url: http://krcra.org
+  ko_m:
+  - 한국지역언론학회
+  en_m:
+  - Korean Regional Communication Research Association
+  ja_m:
+  - 한국지역언론학회 (Korean Regional Communication Research Association)
+  zh_m:
+  - 한국지역언론학회 (Korean Regional Communication Research Association)
+- key: cas
+  url: https://www.cybercom.or.kr/cas
+  ko_m:
+  - 사이버커뮤니케이션학회
+  en_m:
+  - Cybercommunication Academic Society
+  ja_m:
+  - 사이버커뮤니케이션학회 (Cybercommunication Academic Society)
+  zh_m:
+  - 사이버커뮤니케이션학회 (Cybercommunication Academic Society)

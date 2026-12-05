@@ -6,7 +6,7 @@
     {% include tr.html o=t f='course' %}{% assign v_course = tr_out %}
     {% include tr.html o=t f='dept' %}{% assign v_dept = tr_out %}
     {% include tr.html o=t f='note' %}{% assign v_note = tr_out %}
-    <tr><td>{{ t.year | escape }}</td><td>{{ v_course | escape }}</td><td>{{ v_dept | escape }}</td><td>{{ v_note | escape }}</td></tr>
+    <tr><td>{{ t.year | escape }}</td><td>{{ v_course | escape }}</td><td>{% include org.html t=v_dept %}{{ org_out }}</td><td>{{ v_note | escape }}</td></tr>
   {% endfor %}
   </tbody>
 </table>
