@@ -1,5 +1,8 @@
 # 변경 이력
 
+## 0.84 (2026-12-05)
+- 배포 오류 수정: .gitignore의 vendor/ 규칙 때문에 누락된 _sass/vendor(font-awesome 등)를 추가
+
 ## 0.83 (2026-12-05)
 - 논문별 피인용 수를 Google Scholar와 KCI 중 큰 값으로 표시(KCI는 연 단위 갱신). 갱신 스크립트에 cites 계산 추가
 
