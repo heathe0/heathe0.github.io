@@ -109,9 +109,21 @@ positions:
   title: KATUSA, 188 Military Police company, United States Forces Korea
 teaching:
 - year: '2026'
-  course: 빅데이터와 커뮤니케이션
+  course: 인공지능과 미디어 혁신
   dept: 광운대학교 미디어커뮤니케이션학부
   note: ''
+- year: '2026'
+  course: AI와 미디어 콘텐츠기획
+  dept: 광운대학교 미디어커뮤니케이션학부
+  note: ''
+- year: '2026'
+  course: 인공지능과 알고리듬 사회
+  dept: 광운대학교 미디어커뮤니케이션학부
+  note: 영어 100%
+- year: '2026'
+  course: 빅데이터와 커뮤니케이션
+  dept: 광운대학교 미디어커뮤니케이션학부
+  note: 2분반
 - year: '2026'
   course: 미디어엔터테인먼트 특강
   dept: 광운대학교 미디어커뮤니케이션학부
@@ -120,12 +132,20 @@ teaching:
   course: 인공지능과 미디어
   dept: 방송통신대학교 프라임칼리지
   note: 온라인강의
-- year: 2021-2025
-  course: 데이터 저널리즘, 인공지능과 데이터 저널리즘
+- year: '2025'
+  course: 인공지능과 데이터 저널리즘
   dept: 선문대학교 미디어커뮤니케이션학부
   note: PBL
-- year: 2021-2025
-  course: 빅데이터 조사방법론 빅데이터 분석 방법론
+- year: '2025'
+  course: 빅데이터 분석방법론
+  dept: 선문대학교 미디어커뮤니케이션학부
+  note: ''
+- year: 2021-2024
+  course: 데이터 저널리즘
+  dept: 선문대학교 미디어커뮤니케이션학부
+  note: ''
+- year: 2021-2024
+  course: 빅데이터 조사방법론
   dept: 선문대학교 미디어커뮤니케이션학부
   note: ''
 - year: 2021-2025
@@ -148,11 +168,11 @@ teaching:
   course: 블록체인과 미디어
   dept: 국민대학교 소프트웨어융합대학원
   note: ''
-- year: 2018, 2019
+- year: 2018-2019
   course: 뉴스 미디어 스타트업의 이해
   dept: 한양대학교 언론정보대학원
   note: ''
-- year: 2018, 2019
+- year: 2018-2019
   course: 뉴스 빅데이터 기반 저널리즘 연구
   dept: 한양대학교 언론정보대학원
   note: ''
@@ -163,7 +183,7 @@ teaching:
 awards:
 - field: 교육·연구
   year: '2026'
-  text: '2026년 홍콩 TOP FACULTY AWARD (Top Faculty Paper Award, International Conference on AI, Technology & Emerging Media, AI-TEM 2026, 홍콩침례대학교)'
+  text: 2026년 홍콩 TOP FACULTY AWARD (Top Faculty Paper Award, International Conference on AI, Technology & Emerging Media, AI-TEM 2026, 홍콩침례대학교)
 - field: 단행본
   year: '2024'
   text: '2024년 세종도서 학술부문 추천도서 (미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로)'
