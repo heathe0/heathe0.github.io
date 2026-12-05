@@ -2,7 +2,7 @@
 """KCI와 Google Scholar에서 출판 정보를 가져와 _data/publications.yml 등을 갱신한다.
 
 갱신하는 것
-  - KCI: kci_id, 피인용(kci_cites), 영문 제목(title_en), DOI(비어 있을 때만)
+  - KCI: kci_id, 피인용(kci_cites), 영문 제목(title_en), DOI(비어 있을 때만), 쪽수(CV와 다르면 KCI 값으로 교체)
   - Scholar: 논문별 피인용(gs_cites), 프로필 요약(_data/scholar_profile.yml)
   - 보고서: _data/update_report.yml (CV에만 있는 논문, 쪽수 불일치), _data/pending_kci.yml (본인 확인이 필요한 KCI 후보)
 
@@ -127,6 +127,7 @@ def update_from_kci(pub, pending, report):
             cvp = re.findall(r"(\d+)\s*[-–]\s*(\d+)", rec.get("vol", ""))
             if st and en and cvp and (cvp[-1][0], cvp[-1][1]) != (st, en):
                 report["page_mismatch"].append({"cv_no": rec["cv_no"], "title": rec.get("title_ko") or rec.get("title_en"), "cv": f"{cvp[-1][0]}-{cvp[-1][1]}", "kci": f"{st}-{en}"})
+                rec["vol"] = re.sub(r"\d+\s*[-–]\s*\d+(?!.*\d+\s*[-–]\s*\d+)", f"{st}-{en}", rec["vol"]); rec["pages_source"] = "KCI"   # 쪽수는 KCI 값을 따른다
         else:
             if kid in pend_old: p = pend_old[kid]
             else:

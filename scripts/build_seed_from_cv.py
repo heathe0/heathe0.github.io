@@ -119,6 +119,10 @@ ROLE_LABEL = {"단독": "단독저자", "단독저자": "단독저자", "1저자
               "교신": "교신저자", "교신저자": "교신저자", "공동교신": "공동교신저자", "공동교신저자": "공동교신저자"}
 for a in arts:
     if a.get("role") in ROLE_LABEL: a["role_label"] = ROLE_LABEL[a["role"]]
+KCI_PAGES = {12: "137-179", 13: "31-100", 14: "41-84", 20: "55-94", 22: "179-209", 23: "145-201", 38: "234-262"}  # CV와 KCI 쪽수가 달라 KCI 값을 쓴다
+for a in arts:
+    if a["cv_no"] in KCI_PAGES:
+        a["vol"] = re.sub(r"\d+\s*-\s*\d+$", KCI_PAGES[a["cv_no"]], a["vol"]); a["pages_source"] = "KCI"
 arts[1]["note"] = "정오표: 언론정보연구 63권 3호, 199-200 (KCI ART003367851)"
 for a in arts:
     if "arXiv:" in a["raw"] and not a.get("journal"):
