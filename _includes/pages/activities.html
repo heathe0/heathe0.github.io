@@ -11,5 +11,5 @@
 
 <h2 id="media">{{ i.media_h[L] }}</h2><hr />
 <ul>
-{% for m in site.data.cv.media %}{% include au.html a=m.who %}{% assign mt = m.title %}{% assign mp = m.press %}{% if L != 'ko' %}{% assign mk = m.date | append: '|' | append: m.press %}{% assign mx = site.data.tr_items[mk] %}{% if mx %}{% assign mt = mx[L] %}{% assign mpk = 'press_' | append: L %}{% assign mp = mx[mpk] %}{% endif %}{% endif %}<li>{{ au_out }} ({{ m.date | escape }}). {{ mt | escape }}. <em>{{ mp | escape }}</em>.</li>{% endfor %}
+{% for m in site.data.cv.media %}{% include au.html a=m.who %}{% assign mt = m.title %}{% assign mp = m.press %}{% if L != 'ko' %}{% assign mk = m.date | append: '|' | append: m.press %}{% assign mx = site.data.tr_items[mk] %}{% if mx %}{% assign mt = mx[L] %}{% assign mpk = 'press_' | append: L %}{% assign mp = mx[mpk] %}{% endif %}{% endif %}<li>{{ au_out }} ({{ m.date | escape }}). {% include org.html t=mt %}{{ org_out }}. <em>{{ mp | escape }}</em>.</li>{% endfor %}
 </ul>

@@ -346,6 +346,16 @@
   - 韓国PD連合会
   zh_m:
   - 韩国PD联合会
+- key: khca
+  url: https://healthcom.or.kr/
+  ko_m:
+  - 한국헬스커뮤니케이션학회
+  en_m:
+  - Korea Health Communication Association
+  ja_m:
+  - 韓国ヘルスコミュニケーション学会
+  zh_m:
+  - 韩国健康传播学会
 - key: smck
   url: https://www.smck.or.kr
   ko_m:

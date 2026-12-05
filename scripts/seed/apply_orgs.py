@@ -48,6 +48,7 @@ O = [
  ("kca21","http://www.kca21.or.kr",["한국커뮤니케이션학회"],"Korean Communication Association","Korean Society for Communication Studies","韓国コミュニケーション学会","韩国传播学会","韓國커뮤니케이션學會","한국커뮤니케이션학회"),
  ("hcik","https://www.hcikorea.org",["한국HCI학회"],"The HCI Society of Korea","Human-Computer Interaction Korea (HCI Korea)","韓国HCI学会","韩国HCI学会","韓國HCI學會","한국HCI학회"),
  ("kpda","http://www.kpda.co",["한국PD연합회"],"Korean Producers & Directors Association","Korea Producers' Association (한국PD연합회)","韓国PD連合会","韩国PD联合会","韓國PD聯合會","한국PD연합회"),
+ ("khca","https://healthcom.or.kr/",["한국헬스커뮤니케이션학회"],"Korea Health Communication Association","Korea Health Communication Association","韓国ヘルスコミュニケーション学会","韩国健康传播学会",None,"한국헬스커뮤니케이션학회"),
  ("smck","https://www.smck.or.kr",["한국과학기술미디어센터","사이언스미디어센터"],"Science Media Center Korea","Science Media Centre (Korea)","サイエンスメディアセンター","科学媒体中心","韓國科學技術미디어센터","한국과학기술미디어센터"),
 ]
 
