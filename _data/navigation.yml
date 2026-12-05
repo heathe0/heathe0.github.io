@@ -1,7 +1,9 @@
 # 머리글 메뉴 순서
 main:
-  - title: "논문·저서"
+  - title: "논문"
     url: /publications/
+  - title: "저서·보고서"
+    url: /books/
   - title: "학술발표·강연"
     url: /talks/
   - title: "강의"

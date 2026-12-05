@@ -27,4 +27,4 @@ redirect_from:
 
 연구 업적
 ======
-논문, 저서, 보고서, 학술대회 발표 전체 목록은 [논문·저서]({{ base_path }}/publications/)와 [학술발표·강연]({{ base_path }}/talks/) 쪽에, 연구 과제와 대외 활동은 [활동]({{ base_path }}/activities/) 쪽에 있다.
+논문, 저서, 보고서, 학술대회 발표 전체 목록은 [논문]({{ base_path }}/publications/), [저서·보고서]({{ base_path }}/books/), [학술발표·강연]({{ base_path }}/talks/) 쪽에, 연구 과제와 대외 활동은 [활동]({{ base_path }}/activities/) 쪽에 있다.

@@ -27,7 +27,7 @@ redirect_from:
 <ol class="pub-list" start="1">
 {% for a in d.articles limit: 6 %}{% include pub-item.html rec=a %}{% endfor %}
 </ol>
-[전체 논문·저서 보기]({{ base_path }}/publications/)
+[전체 논문 보기]({{ base_path }}/publications/) · [저서·보고서 보기]({{ base_path }}/books/)
 
 연락처
 ======

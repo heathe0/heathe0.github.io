@@ -6,7 +6,7 @@
 
 | 쪽 | 데이터 | 내용 |
 |---|---|---|
-| 논문·저서 | `_data/publications.yml`, `_data/scholar_profile.yml` | 학술지 논문 43편, 단행본, 보고서. 영문 제목·DOI·KCI 링크·피인용 병기 |
+| 논문 / 저서·보고서 | `_data/publications.yml`, `_data/scholar_profile.yml` | 학술지 논문 43편, 단행본, 보고서. 영문 제목·DOI·KCI 링크·피인용 병기 |
 | 학술발표·강연 | `_data/publications.yml`(conferences), `_data/talks.yml` | 학술대회 발표, 초청 강연 |
 | 강의 | `_data/cv.yml` | 강의 목록 |
 | 활동 | `_data/cv.yml` | 경력, 학회·편집 활동, 연구 과제, 프로그램 기획, 매체 기고, 언론 보도 |
