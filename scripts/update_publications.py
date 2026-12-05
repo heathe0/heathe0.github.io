@@ -128,6 +128,8 @@ def update_from_kci(pub, pending, report):
             if st and en and cvp and (cvp[-1][0], cvp[-1][1]) != (st, en):
                 report["page_mismatch"].append({"cv_no": rec["cv_no"], "title": rec.get("title_ko") or rec.get("title_en"), "cv": f"{cvp[-1][0]}-{cvp[-1][1]}", "kci": f"{st}-{en}"})
                 rec["vol"] = re.sub(r"\d+\s*[-–]\s*\d+(?!.*\d+\s*[-–]\s*\d+)", f"{st}-{en}", rec["vol"]); rec["pages_source"] = "KCI"   # 쪽수는 KCI 값을 따른다
+        elif kid in CFG.get("kci_exclude", []):
+            continue   # 본인 논문이 아니라고 확인된 ID
         else:
             if kid in pend_old: p = pend_old[kid]
             else:
