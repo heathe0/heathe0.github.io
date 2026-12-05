@@ -26,10 +26,10 @@ about_intro:
   ja: 光云大学校 メディアコミュニケーション学部 准教授。ソウル大学校 言論情報学科で博士学位を取得した(2014年)。毎日経済新聞の記者(2006〜2012年)、韓国言論振興財団の先任研究委員(2014〜2019年)、鮮文大学校 メディアコミュニケーション学部の助教授(2021〜2026年)を経た。
   zh: 光云大学 媒体传播学部副教授。2014年获首尔大学新闻与传播系博士学位。曾任《每日经济新闻》记者(2006—2012)、韩国言论振兴财团高级研究员(2014—2019)、鲜文大学媒体传播学部助理教授(2021—2026)。
 about_research:
-  ko: 뉴스 빅데이터 분석, 미디어 인공지능, 저널리즘 인공지능, 미디어 블록체인, 시장 자유주의 통치성을 연구한다.
-  en: His research covers news big data analysis, media artificial intelligence, journalism AI, media blockchain, and market-liberal governmentality.
-  ja: ニュースビッグデータ分析、メディア人工知能、ジャーナリズム人工知能、メディア・ブロックチェーン、市場自由主義統治性を研究している。
-  zh: 研究方向包括新闻大数据分析、媒体人工智能、新闻业人工智能、媒体区块链和市场自由主义治理性。
+  ko: 미디어 인공지능, 저널리즘 인공지능, 뉴스 빅데이터 분석, 미디어 블록체인 & 스타트업, 시장 자유주의 통치성을 연구한다.
+  en: His research covers media artificial intelligence, journalism AI, news big data analysis, media blockchain and startups, and market-liberal governmentality.
+  ja: メディア人工知能、ジャーナリズム人工知能、ニュースビッグデータ分析、メディア・ブロックチェーン&スタートアップ、市場自由主義統治性を研究している。
+  zh: 研究方向包括媒体人工智能、新闻业人工智能、新闻大数据分析、媒体区块链与创业,以及市场自由主义治理性。
 recent_papers: {ko: 최근 논문, en: Recent Papers, ja: 最近の論文, zh: 近期论文}
 contact: {ko: 연락처, en: Contact, ja: 連絡先, zh: 联系方式}
 view_papers: {ko: 전체 논문 보기, en: All papers, ja: 論文一覧, zh: 全部论文}
