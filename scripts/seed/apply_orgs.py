@@ -55,6 +55,12 @@ def final(o, lang):
     key,url,ko,en_f,en_d,ja_d,zh_d,hanja = o[:8]
     kr = o[8] if len(o)>8 else None
     if lang=="en": return en_f
+    import sys, pathlib
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import localize
+    for name in [h for h in (hanja, kr) if h] + list(ko):
+        t = localize.loc(name, lang)
+        if t != name: return t
     if hanja: return hanja
     return f"{kr} ({en_f})"
 
@@ -90,3 +96,6 @@ for o in O:
     reg.append(e)
 (R/"_data"/"orgs.yml").write_text("# 기관·학회 링크 레지스트리 (scripts/seed/apply_orgs.py 가 생성)\n"+yaml.safe_dump(reg,allow_unicode=True,sort_keys=False,width=1000),encoding="utf-8")
 print(len(reg),"orgs linked")
+
+import localize as _l2
+_l2.run("_data/cv.yml")

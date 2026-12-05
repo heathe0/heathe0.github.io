@@ -6,9 +6,9 @@
   en_m:
   - Kwangwoon University
   ja_m:
-  - 光雲大學校
+  - 光雲大学校
   zh_m:
-  - 光雲大學校
+  - 光云大学
 - key: sunmoon
   url: https://www.sunmoon.ac.kr
   ko_m:
@@ -16,9 +16,9 @@
   en_m:
   - Sun Moon University
   ja_m:
-  - 鮮文大學校
+  - 鮮文大学校
   zh_m:
-  - 鮮文大學校
+  - 鲜文大学
 - key: snu
   url: https://www.snu.ac.kr
   ko_m:
@@ -26,9 +26,9 @@
   en_m:
   - Seoul National University
   ja_m:
-  - 서울大學校
+  - ソウル大学校
   zh_m:
-  - 서울大學校
+  - 首尔大学
 - key: hanyang
   url: https://www.hanyang.ac.kr
   ko_m:
@@ -36,9 +36,9 @@
   en_m:
   - Hanyang University
   ja_m:
-  - 漢陽大學校
+  - 漢陽大学校
   zh_m:
-  - 漢陽大學校
+  - 汉阳大学
 - key: kookmin
   url: https://www.kookmin.ac.kr
   ko_m:
@@ -46,9 +46,9 @@
   en_m:
   - Kookmin University
   ja_m:
-  - 國民大學校
+  - 国民大学校
   zh_m:
-  - 國民大學校
+  - 国民大学
 - key: knou
   url: https://www.knou.ac.kr
   ko_m:
@@ -56,9 +56,9 @@
   en_m:
   - Korea National Open University
   ja_m:
-  - 韓國放送通信大學校
+  - 韓国放送通信大学校
   zh_m:
-  - 韓國放送通信大學校
+  - 韩国广播通信大学
 - key: hkbu
   url: https://www.hkbu.edu.hk
   ko_m:
@@ -66,9 +66,9 @@
   en_m:
   - Hong Kong Baptist University
   ja_m:
-  - 香港浸會大學
+  - 香港浸会大学
   zh_m:
-  - 香港浸會大學
+  - 香港浸会大学
 - key: yale
   url: https://www.yale.edu
   ko_m:
@@ -76,9 +76,9 @@
   en_m:
   - Yale University
   ja_m:
-  - 耶魯大學
+  - イェール大学
   zh_m:
-  - 耶魯大學
+  - 耶鲁大学
 - key: kpf
   url: https://www.kpf.or.kr
   ko_m:
@@ -87,9 +87,9 @@
   en_m:
   - Korea Press Foundation
   ja_m:
-  - 韓國言論振興財團
+  - 韓国言論振興財団
   zh_m:
-  - 韓國言論振興財團
+  - 韩国言论振兴财团
 - key: nrf
   url: https://www.nrf.re.kr
   ko_m:
@@ -97,9 +97,9 @@
   en_m:
   - National Research Foundation of Korea
   ja_m:
-  - 韓國研究財團
+  - 韓国研究財団
   zh_m:
-  - 韓國研究財團
+  - 韩国研究财团
 - key: mcst
   url: https://www.mcst.go.kr
   ko_m:
@@ -107,9 +107,9 @@
   en_m:
   - Ministry of Culture, Sports and Tourism
   ja_m:
-  - 文化體育觀光部
+  - 文化体育観光部
   zh_m:
-  - 文化體育觀光部
+  - 文化体育观光部
 - key: kcc
   url: https://www.kcc.go.kr
   ko_m:
@@ -117,9 +117,9 @@
   en_m:
   - Korea Communications Commission
   ja_m:
-  - 放送通信委員會
+  - 放送通信委員会
   zh_m:
-  - 放送通信委員會
+  - 广播通信委员会
 - key: nia_old
   url: https://www.nia.or.kr
   ko_m:
@@ -128,9 +128,9 @@
   en_m:
   - National Information Society Agency
   ja_m:
-  - 韓國情報化振興院
+  - 韓国情報化振興院
   zh_m:
-  - 韓國情報化振興院
+  - 韩国信息化振兴院
 - key: nia_new
   url: https://www.nia.or.kr
   ko_m:
@@ -138,9 +138,9 @@
   - 한국지능정보 사회진흥원
   en_m: []
   ja_m:
-  - 韓國知能情報社會振興院
+  - 韓国知能情報社会振興院
   zh_m:
-  - 韓國知能情報社會振興院
+  - 韩国智能信息社会振兴院
 - key: kofac
   url: https://www.kofac.re.kr
   ko_m:
@@ -149,9 +149,9 @@
   en_m:
   - Korea Foundation for the Advancement of Science and Creativity
   ja_m:
-  - 韓國科學創意財團
+  - 韓国科学創意財団
   zh_m:
-  - 韓國科學創意財團
+  - 韩国科学创意财团
 - key: konac
   url: https://konac.or.kr
   ko_m:
@@ -159,9 +159,9 @@
   en_m:
   - Korea News Agency Commission
   ja_m:
-  - 뉴스通信振興會
+  - ニュース通信振興会
   zh_m:
-  - 뉴스通信振興會
+  - 新闻通信振兴会
 - key: fbc
   url: https://www.fbc.or.kr
   ko_m:
@@ -169,9 +169,9 @@
   en_m:
   - Foundation for Broadcast Culture
   ja_m:
-  - 放送文化振興會
+  - 放送文化振興会
   zh_m:
-  - 放送文化振興會
+  - 广播文化振兴会
 - key: kca
   url: https://www.kca.kr
   ko_m:
@@ -180,9 +180,9 @@
   en_m:
   - Korea Radio Promotion Association
   ja_m:
-  - 韓國放送通信電波振興院
+  - 韓国放送通信電波振興院
   zh_m:
-  - 韓國放送通信電波振興院
+  - 韩国广播通信电波振兴院
 - key: kocca
   url: https://www.kocca.kr
   ko_m:
@@ -191,9 +191,9 @@
   en_m:
   - Korea Creative Content Agency
   ja_m:
-  - 韓國콘텐츠振興院
+  - 韓国コンテンツ振興院
   zh_m:
-  - 韓國콘텐츠振興院
+  - 韩国创意内容振兴院
 - key: kbs
   url: https://www.kbs.co.kr
   ko_m:
@@ -202,9 +202,9 @@
   en_m:
   - Korean Broadcasting System
   ja_m:
-  - 韓國放送公社
+  - 韓国放送公社
   zh_m:
-  - 韓國放送公社
+  - 韩国广播公社
 - key: seoul
   url: https://www.seoul.go.kr
   ko_m:
@@ -212,9 +212,9 @@
   en_m:
   - Seoul Metropolitan Government
   ja_m:
-  - 서울特別市
+  - ソウル特別市
   zh_m:
-  - 서울特別市
+  - 首尔特别市
 - key: mss
   url: https://www.mss.go.kr
   ko_m:
@@ -223,9 +223,9 @@
   en_m:
   - Ministry of SMEs and Startups
   ja_m:
-  - 中小벤처企業部
+  - 中小ベンチャー企業部
   zh_m:
-  - 中小벤처企業部
+  - 中小风险企业部
 - key: kjcs
   url: https://www.comm.or.kr
   ko_m:
@@ -233,9 +233,9 @@
   en_m:
   - Korean Society for Journalism and Communication Studies
   ja_m:
-  - 韓國言論學會
+  - 韓国言論学会
   zh_m:
-  - 韓國言論學會
+  - 韩国言论学会
 - key: kacis
   url: http://www.kacis.or.kr
   ko_m:
@@ -243,9 +243,9 @@
   en_m:
   - Korean Association for Communication and Information Studies
   ja_m:
-  - 韓國言論情報學會
+  - 韓国言論情報学会
   zh_m:
-  - 韓國言論情報學會
+  - 韩国言论信息学会
 - key: kabs
   url: https://www.kabs.or.kr
   ko_m:
@@ -253,9 +253,9 @@
   en_m:
   - Korean Association for Broadcasting & Telecommunication Studies
   ja_m:
-  - 韓國放送學會
+  - 韓国放送学会
   zh_m:
-  - 韓國放送學會
+  - 韩国广播学会
 - key: ksmca
   url: https://ksmca.or.kr
   ko_m:
@@ -263,9 +263,9 @@
   en_m:
   - Korea Speech, Media & Communication Association
   ja_m:
-  - 韓國疏通學會
+  - 韓国疎通学会
   zh_m:
-  - 韓國疏通學會
+  - 韩国沟通学会
 - key: krcra
   url: http://krcra.org
   ko_m:
@@ -273,9 +273,9 @@
   en_m:
   - Korean Regional Communication Research Association
   ja_m:
-  - 韓國地域言論學會
+  - 韓国地域言論学会
   zh_m:
-  - 韓國地域言論學會
+  - 韩国地区言论学会
 - key: cas
   url: https://www.cybercom.or.kr/cas
   ko_m:
@@ -283,9 +283,9 @@
   en_m:
   - Cybercommunication Academic Society
   ja_m:
-  - 사이버커뮤니케이션學會
+  - サイバーコミュニケーション学会
   zh_m:
-  - 사이버커뮤니케이션學會
+  - 网络传播学会
 - key: kiit
   url: http://ki-it.com
   ko_m:
@@ -293,9 +293,9 @@
   en_m:
   - Korean Institute of Information Technology
   ja_m:
-  - 韓國情報技術學會
+  - 韓国情報技術学会
   zh_m:
-  - 韓國情報技術學會
+  - 韩国信息技术学会
 - key: inec
   url: https://inec.or.kr
   ko_m:
@@ -303,9 +303,9 @@
   en_m:
   - Internet Newspaper Ethics Committee
   ja_m:
-  - 인터넷新聞倫理委員會
+  - インターネット新聞倫理委員会
   zh_m:
-  - 인터넷新聞倫理委員會
+  - 互联网新闻伦理委员会
 - key: kapapr
   url: http://www.kapapr.or.kr
   ko_m:
@@ -313,9 +313,9 @@
   en_m:
   - Korea Academy of Practical Advertising and Public Relations
   ja_m:
-  - 廣告PR實學會
+  - 広告PR実学会
   zh_m:
-  - 廣告PR實學會
+  - 广告PR实学会
 - key: kca21
   url: http://www.kca21.or.kr
   ko_m:
@@ -323,9 +323,9 @@
   en_m:
   - Korean Communication Association
   ja_m:
-  - 韓國커뮤니케이션學會
+  - 韓国コミュニケーション学会
   zh_m:
-  - 韓國커뮤니케이션學會
+  - 韩国传播学会
 - key: hcik
   url: https://www.hcikorea.org
   ko_m:
@@ -333,9 +333,9 @@
   en_m:
   - The HCI Society of Korea
   ja_m:
-  - 韓國HCI學會
+  - 韓国HCI学会
   zh_m:
-  - 韓國HCI學會
+  - 韩国HCI学会
 - key: kpda
   url: http://www.kpda.co
   ko_m:
@@ -343,9 +343,9 @@
   en_m:
   - Korean Producers & Directors Association
   ja_m:
-  - 韓國PD聯合會
+  - 韓国PD連合会
   zh_m:
-  - 韓國PD聯合會
+  - 韩国PD联合会
 - key: smck
   url: https://www.smck.or.kr
   ko_m:
@@ -354,6 +354,6 @@
   en_m:
   - Science Media Center Korea
   ja_m:
-  - 韓國科學技術미디어센터
+  - 韓国科学技術メディアセンター
   zh_m:
-  - 韓國科學技術미디어센터
+  - 韩国科学技术媒体中心

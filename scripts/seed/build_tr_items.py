@@ -48,3 +48,9 @@ for (d,pr),t,pp in M.MEDIA:
 (D / "names.yml").write_text("# 공저자 로마자 표기와 학술지 영문명 (scripts/seed/tr_misc.py 가 생성)\n"+yaml.safe_dump({"people":[{"ko":k,"en":v} for k,v in M.NAMES.items()],"journals":M.JOURNALS},allow_unicode=True,sort_keys=False,width=1000),encoding="utf-8")
 (D / "tr_items.yml").write_text("# 발표·강연·보고서·기고 번역 (scripts/seed/build_tr_items.py 가 생성)\n" + yaml.safe_dump(out, allow_unicode=True, sort_keys=False, width=1000), encoding="utf-8")
 print(len(out), "items")
+
+# 일·중 표기 현지화(기관·학회·장소 이름)
+import sys as _s, pathlib as _p
+_s.path.insert(0, str(_p.Path(__file__).resolve().parent))
+import localize as _l
+_l.run("_data/tr_items.yml")
