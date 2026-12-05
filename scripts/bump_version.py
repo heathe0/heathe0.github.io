@@ -14,10 +14,12 @@ ap = argparse.ArgumentParser(); ap.add_argument("message"); ap.add_argument("--s
 a = ap.parse_args()
 vf, cf = ROOT / "VERSION", ROOT / "CHANGELOG.md"
 cur = Decimal(vf.read_text().strip())
-new = Decimal(a.set) if a.set else cur + Decimal("0.01")
-label = a.set if a.set else None   # --set 값은 입력한 그대로(예: 1.0) 기록
-fmt = lambda d: f"{d:.2f}"   # 0.01 단위이므로 항상 두 자리 (0.81, 0.90)
-ver = label or fmt(new)
+if a.set:
+    ver = a.set   # --set 값은 입력한 그대로(예: 1.0) 기록
+else:
+    # 0.99 다음은 1.00이 아니라 0.100 (1.0은 "정식 배포" 때만 --set으로 지정)
+    major, _, frac = vf.read_text().strip().partition(".")
+    ver = f"{major}.{int(frac.ljust(2, '0')) + 1:02d}"
 vf.write_text(ver + "\n")
 entry = f"## {ver} ({datetime.date.today().isoformat()})\n- {a.message}\n\n"
 head = "# 변경 이력\n\n"

@@ -45,7 +45,7 @@ nav_activities: {ko: 활동, en: Activities, ja: 活動, zh: 学术活动}
 nav_cv: {ko: CV, en: CV, ja: CV, zh: CV}
 
 # 논문 쪽
-scholar_cites: {ko: Google Scholar 피인용, en: Google Scholar citations, ja: Google Scholar 被引用数, zh: Google Scholar 被引次数}
+scholar_cites: {ko: 피인용, en: Citations, ja: 被引用数, zh: 被引次数}
 since_2021: {ko: 2021년 이후, en: since 2021, ja: 2021年以降, zh: 2021年以来}
 scholar_profile_link: {ko: Google Scholar 프로필, en: Google Scholar profile, ja: Google Scholar プロフィール, zh: Google Scholar 主页}
 featured: {ko: 주요 논문 (피인용 상위), en: Key Papers (Most Cited), ja: 主要論文(被引用数上位), zh: 重点论文(被引次数最高)}
