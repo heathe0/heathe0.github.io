@@ -1,5 +1,8 @@
 # 변경 이력
 
+## 0.100 (2026-12-05)
+- 인용 기준을 Google Scholar로 변경(논문별·총계 모두 Scholar 인용, 라벨 'Google Scholar 인용'). 인용 상위 5편 재산정. CV 2번 K-TONE 국문 제목을 KCI 표기로 정정. 서지 기준 안내문 갱신(국문 논문 KCI, 영문 논문 Google Scholar)
+
 ## 0.99.2 (2026-12-05)
 - 버전 번호를 일반적인 방식(major.minor.patch)으로 변경: 기능·구조 변경은 minor(0.100), 오탈자·URL·라벨 등 마이너한 수정은 patch(0.99.2). bump_version.py에 --minor 옵션 추가
 

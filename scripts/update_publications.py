@@ -3,7 +3,7 @@
 
 갱신하는 것
   - KCI: kci_id, 피인용(kci_cites), 영문 제목(title_en), DOI(비어 있을 때만), 쪽수(CV와 다르면 KCI 값으로 교체)
-  - 표시용 피인용(cites): Scholar(gs_cites)와 KCI(kci_cites) 중 큰 값
+  - 표시용 인용(cites): Scholar(gs_cites)
   - Scholar: 논문별 피인용(gs_cites), 프로필 요약(_data/scholar_profile.yml)
   - 보고서: _data/update_report.yml (CV에만 있는 논문, 쪽수 불일치), _data/pending_kci.yml (본인 확인이 필요한 KCI 후보)
 
@@ -220,21 +220,19 @@ def apply_scholar(pub, gs, report):
     report["scholar_unmatched"] = [{"title": r["title"], "year": r["year"], "cites": r["cites"]} for i, r in enumerate(rows) if i not in used]
 
 def finalize_cites(pub):
-    """표시용 피인용 수 = Google Scholar와 KCI 중 큰 값 (KCI는 연 단위로 갱신되어 Scholar가 더 클 때가 많다)."""
+    """표시용 인용 수 = Google Scholar 인용 수(gs_cites). KCI 피인용(kci_cites)은 기록만 하고 표시에는 쓰지 않는다."""
     for g in ("articles", "books", "reports", "conferences"):
         for rec in pub.get(g, []):
-            c = {"Scholar": rec.get("gs_cites"), "KCI": rec.get("kci_cites")}
-            c = {k: v for k, v in c.items() if v is not None}
-            if c:
-                src = max(c, key=lambda k: (c[k], k == "Scholar"))
-                rec["cites"], rec["cites_source"] = c[src], src
+            v = rec.get("gs_cites")
+            if v is not None:
+                rec["cites"], rec["cites_source"] = v, "Google Scholar"
             else:
                 rec.pop("cites", None); rec.pop("cites_source", None)
 
 FEATURED_N = 5
 
 def order_articles(pub):
-    """논문 배열: 피인용 상위 FEATURED_N편(featured)을 피인용 내림차순으로 먼저, 나머지는 최신순(연도 내림차순, 동률은 CV 번호순)."""
+    """논문 배열: 인용 상위 FEATURED_N편(featured)을 인용 내림차순으로 먼저, 나머지는 최신순(연도 내림차순, 동률은 CV 번호순)."""
     arts = pub.get("articles", [])
     for r in arts:
         r.pop("featured", None)
