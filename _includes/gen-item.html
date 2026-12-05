@@ -3,5 +3,5 @@
 {% assign au = r.authors | escape | replace: '박대민', '<strong>박대민</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
 <li>{% if r.authors %}{{ au }} ({{ r.date | escape }}). {{ r.text | escape }}{% else %}{{ r.raw | escape }}{% endif %}
   {% if r.award %}<div class="pub-meta"><span class="award">{{ r.award | escape }}</span></div>{% endif %}
-  {% if r.gs_cites != nil and r.gs_cites > 0 %}<div class="pub-meta"><span>Scholar 피인용 {{ r.gs_cites | escape }}</span></div>{% endif %}
+  {% if r.cites != nil and r.cites > 0 %}<div class="pub-meta"><span>피인용 {{ r.cites | escape }} ({{ r.cites_source }})</span></div>{% endif %}
 </li>

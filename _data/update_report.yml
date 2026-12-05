@@ -1,43 +1,7 @@
 page_mismatch: []
-scholar_unmatched:
-- title: 'Erratum: K-TONE: 한국어 경제 뉴스 논조 분석을 위한 데이터세트 구축'
-  year: '2026'
-  cites: 0
-- title: 'K-TONE: 한국어 경제 뉴스 논조 분석을 위한 데이터세트 구축'
-  year: '2026'
-  cites: 0
-- title: 인용문 활용 지면별 QA 벤치마크 데이터세트 구축 방안-한국언론진흥재단< 빅카인즈> 를 중심으로
-  year: '2025'
-  cites: 0
-- title: Hallyuyeongu-ui jisigyeongyeolmang bunseok
-  year: '2017'
-  cites: 2
-- title: '경제위기 시기 보도의 뉴스 빅데이터 분석: 외환위기 (1997-1999) 와 금융위기 (2007-2009)'
-  year: '2016'
-  cites: 0
-- title: 2016 인터넷 언론 백서
-  year: '2016'
-  cites: 0
-- title: 'AI 21 년: 뉴스 빅데이터로 본 인공지능의 역사'
-  year: '2016'
-  cites: 0
-- title: 방송 뉴스 빅데이터의 가능성
-  year: '2016'
-  cites: 0
-- title: 쉽게 풀어쓴 IT 용어사전 365
-  year: '2015'
-  cites: 0
-- title: 스트럭처 저널리즘, 데이터 저널리즘을 넘어서
-  year: '2015'
-  cites: 6
-- title: How legacy media and digital natives approach standards in the digital age
-  year: '2014'
-  cites: 4
-- title: 가상세계를 통한 사회체계의 시뮬레이션 가능성에 관한 연구
-  year: '2006'
-  cites: 4
+scholar_unmatched: []
 cv_only: []
 status:
   kci: skipped/failed
-  scholar: ok
+  scholar: skipped/failed
   run: '2026-12-05'

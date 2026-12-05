@@ -3,6 +3,7 @@
 
 갱신하는 것
   - KCI: kci_id, 피인용(kci_cites), 영문 제목(title_en), DOI(비어 있을 때만), 쪽수(CV와 다르면 KCI 값으로 교체)
+  - 표시용 피인용(cites): Scholar(gs_cites)와 KCI(kci_cites) 중 큰 값
   - Scholar: 논문별 피인용(gs_cites), 프로필 요약(_data/scholar_profile.yml)
   - 보고서: _data/update_report.yml (CV에만 있는 논문, 쪽수 불일치), _data/pending_kci.yml (본인 확인이 필요한 KCI 후보)
 
@@ -218,6 +219,18 @@ def apply_scholar(pub, gs, report):
             rec["in_scholar"] = hit
     report["scholar_unmatched"] = [{"title": r["title"], "year": r["year"], "cites": r["cites"]} for i, r in enumerate(rows) if i not in used]
 
+def finalize_cites(pub):
+    """표시용 피인용 수 = Google Scholar와 KCI 중 큰 값 (KCI는 연 단위로 갱신되어 Scholar가 더 클 때가 많다)."""
+    for g in ("articles", "books", "reports", "conferences"):
+        for rec in pub.get(g, []):
+            c = {"Scholar": rec.get("gs_cites"), "KCI": rec.get("kci_cites")}
+            c = {k: v for k, v in c.items() if v is not None}
+            if c:
+                src = max(c, key=lambda k: (c[k], k == "Scholar"))
+                rec["cites"], rec["cites_source"] = c[src], src
+            else:
+                rec.pop("cites", None); rec.pop("cites_source", None)
+
 # ------------------------------------------------------------------ main
 def main():
     ap = argparse.ArgumentParser()
@@ -247,6 +260,7 @@ def main():
     if ok_kci or ok_gs:
         pub["updated"] = TODAY
         pub["sources"] = {"kci": TODAY if ok_kci else pub.get("sources", {}).get("kci"), "scholar": TODAY if ok_gs else pub.get("sources", {}).get("scholar")}
+    finalize_cites(pub)
     dump("publications.yml", pub); dump("pending_kci.yml", pending); dump("update_report.yml", report)
     log("완료:", report["status"], "| 확인 필요 KCI 후보", len(pending), "| 쪽수 불일치", len(report["page_mismatch"]))
 

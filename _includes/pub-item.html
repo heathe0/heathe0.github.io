@@ -17,7 +17,6 @@
     {% if r.note %}<span>{{ r.note | escape }}</span>{% endif %}
     {% if r.doi %}<a href="https://doi.org/{{ r.doi | escape }}">DOI</a>{% endif %}
     {% if r.kci_id %}<a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId={{ r.kci_id | escape }}">KCI</a>{% endif %}
-    {% if r.kci_cites != nil %}<span>KCI 피인용 {{ r.kci_cites | escape }}</span>{% endif %}
-    {% if r.gs_cites != nil %}<span>Scholar 피인용 {{ r.gs_cites | escape }}</span>{% endif %}
+    {% if r.cites != nil %}<span>피인용 {{ r.cites }} ({{ r.cites_source }})</span>{% endif %}
   </div>
 </li>
