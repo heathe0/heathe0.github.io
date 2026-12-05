@@ -1,5 +1,8 @@
 # 변경 이력
 
+## 0.101 (2026-12-05)
+- 언어 선택이 보이지 않던 문제 수정(masthead의 for 반복에서 필터 사용 불가). 인용 표기 조정: 상단 총 인용만 Google Scholar 프로필 기준, 논문별 피인용·주요 논문 정렬은 Scholar와 KCI 중 큰 값 기준으로 하고 하단 설명 갱신
+
 ## 0.100.1 (2026-12-05)
 - Jekyll 빌드 오류 수정: 주석({% comment %}) 안에 적은 include 사용 예시를 Jekyll이 구문 검사해 실패하던 문제(au·org·tr·gen-item·pub-item)
 

@@ -22,7 +22,8 @@
             </li>
           {% endfor %}
           <li class="masthead__menu-item persist lang-switch" aria-label="{{ i.menu_label[L] }}">
-            {% for code in 'ko,en,ja,zh' | split: ',' %}
+            {% assign lang_codes = 'ko,en,ja,zh' | split: ',' %}
+            {% for code in lang_codes %}
               {% assign tgt = site.pages | where: 'ref', page.ref | where: 'lang', code | first %}
               {% if tgt %}{% assign href = tgt.url %}{% elsif code == 'ko' %}{% assign href = '/' %}{% else %}{% assign href = '/' | append: code | append: '/' %}{% endif %}
               <a href="{{ base_path }}{{ href }}" hreflang="{{ code }}" lang="{{ code }}"{% if code == L %} class="current" aria-current="true"{% endif %}>{{ i.langs[code].short }}</a>

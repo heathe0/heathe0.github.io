@@ -48,9 +48,9 @@ nav_cv: {ko: CV, en: CV, ja: CV, zh: CV}
 scholar_cites: {ko: Google Scholar 인용, en: Google Scholar citations, ja: Google Scholar 被引用数, zh: Google Scholar 被引次数}
 since_2021: {ko: 2021년 이후, en: since 2021, ja: 2021年以降, zh: 2021年以来}
 scholar_profile_link: {ko: Google Scholar 프로필, en: Google Scholar profile, ja: Google Scholar プロフィール, zh: Google Scholar 主页}
-featured: {ko: 주요 논문 (인용 상위), en: Key Papers (Most Cited), ja: 主要論文(被引用数上位), zh: 重点论文(被引次数最高)}
+featured: {ko: 주요 논문 (피인용 상위), en: Key Papers (Most Cited), ja: 主要論文(被引用数上位), zh: 重点论文(被引次数最高)}
 journal_papers: {ko: 학술지 논문 (최신순), en: Journal Articles (Newest First), ja: 学術誌論文(新しい順), zh: 期刊论文(按时间倒序)}
-cited: {ko: 인용, en: Cited, ja: 被引用, zh: 被引}
+cited: {ko: 피인용, en: Cited, ja: 被引用, zh: 被引}
 doi: {ko: DOI, en: DOI, ja: DOI, zh: DOI}
 
 # 저서·보고서
@@ -117,10 +117,10 @@ note_map:
 
 # 논문 쪽 하단 안내
 updated_note:
-  ko: 출판 목록은 KCI와 Google Scholar에서, 인용 수는 Google Scholar에서 주기적으로 가져와 갱신한다. 한국어 논문의 서지는 KCI, 영어 논문의 서지는 Google Scholar를 따른다. 인용 상위 5편을 먼저 두고, 나머지는 최신순으로 배열한다.
-  en: The publication list is refreshed periodically from KCI and Google Scholar, and citation counts from Google Scholar. Bibliographic details follow KCI for Korean-language papers and Google Scholar for English-language papers. The five most-cited papers come first, followed by the rest in reverse chronological order.
-  ja: 論文目録はKCIとGoogle Scholarから、被引用数はGoogle Scholarから定期的に取得して更新する。書誌情報は韓国語論文ではKCI、英語論文ではGoogle Scholarに従う。被引用数の上位5編を先に置き、残りは新しい順に並べる。
-  zh: 论文目录定期从KCI和Google Scholar获取并更新,被引次数取自Google Scholar。书目信息韩文论文依据KCI,英文论文依据Google Scholar。被引次数最高的5篇排在前面,其余按时间由近及远排列。
+  ko: 출판 목록과 피인용 수는 KCI와 Google Scholar에서 주기적으로 가져와 갱신한다. 상단의 총 인용 수는 Google Scholar 프로필 기준이고, 논문별 피인용 수는 Google Scholar와 KCI 중 큰 값이다. 한국어 논문의 서지는 KCI, 영어 논문의 서지는 Google Scholar를 따른다. 피인용 상위 5편을 먼저 두고, 나머지는 최신순으로 배열한다.
+  en: The publication list and citation counts are refreshed periodically from KCI and Google Scholar. The total at the top is the Google Scholar profile count; per-paper citations use the larger of the Google Scholar and KCI counts. Bibliographic details follow KCI for Korean-language papers and Google Scholar for English-language papers. The five most-cited papers come first, followed by the rest in reverse chronological order.
+  ja: 論文目録と被引用数は、KCIとGoogle Scholarから定期的に取得して更新する。上部の総被引用数はGoogle Scholarプロフィールの値で、論文ごとの被引用数はGoogle ScholarとKCIのうち大きい値を用いる。書誌情報は韓国語論文ではKCI、英語論文ではGoogle Scholarに従う。被引用数の上位5編を先に置き、残りは新しい順に並べる。
+  zh: 论文目录和被引次数定期从KCI和Google Scholar获取并更新。顶部的总被引次数为Google Scholar主页数值,每篇论文的被引次数取Google Scholar与KCI中较大的值。书目信息韩文论文依据KCI,英文论文依据Google Scholar。被引次数最高的5篇排在前面,其余按时间由近及远排列。
 scholar_date: {ko: Scholar 기준일, en: "Google Scholar as of", ja: Scholar 基準日, zh: Scholar 截至日期}
 kci_date: {ko: KCI 기준일, en: "KCI as of", ja: KCI 基準日, zh: KCI 截至日期}
 title_note:

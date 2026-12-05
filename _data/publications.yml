@@ -21,8 +21,8 @@ articles:
   gs_cites: 59
   in_scholar: true
   pages_source: KCI
-  cites: 59
-  cites_source: Google Scholar
+  cites: 72
+  cites_source: KCI
   featured: true
 - id: a026
   cv_no: 26
@@ -45,8 +45,8 @@ articles:
   role_label: 단독저자
   gs_cites: 47
   in_scholar: true
-  cites: 47
-  cites_source: Google Scholar
+  cites: 54
+  cites_source: KCI
   featured: true
 - id: a008
   cv_no: 8
@@ -70,7 +70,7 @@ articles:
   gs_cites: 39
   in_scholar: true
   cites: 39
-  cites_source: Google Scholar
+  cites_source: Scholar
   featured: true
 - id: a029
   cv_no: 29
@@ -93,29 +93,30 @@ articles:
   gs_cites: 36
   in_scholar: true
   cites: 36
-  cites_source: Google Scholar
+  cites_source: Scholar
   featured: true
-- id: a021
-  cv_no: 21
+- id: a030
+  cv_no: 30
   group: kci
-  raw: 'Hong, S., Park, S., Park, D. & Oh, S.(2019). Geography of Hallyu Studies: Analysis of Academic Discourse on Hallyu in International Research. Korea Journal. 59(2). 111-143. (교신, A&HCI/SCOPUS, 피인용: 27)'
-  role: 교신
-  cv_cites: 27
-  indexing: A&HCI/SCOPUS
-  authors: Hong, S., Park, S., Park, D. & Oh, S.
-  year: 2019
-  lang: en
-  title_en: 'Geography of Hallyu Studies: Analysis of Academic Discourse on Hallyu in International Research'
-  journal: Korea Journal
-  vol: 59(2). 111-143
-  kci_id: ART002475881
-  kci_cites: 8
-  doi: 10.25024/kj.2019.59.2.111
-  role_label: 교신저자
-  gs_cites: 29
+  raw: '박대민(2015). 사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석. <한국언론학보>, 59권 5호, 121-151. (단독, KCI-IF 2015(2년): 1.96, 피인용: 32)'
+  role: 단독
+  cv_cites: 32
+  impact: 'KCI-IF 2015(2년): 1.96'
+  authors: 박대민
+  year: 2015
+  title_ko: '사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석'
+  journal: 한국언론학보
+  vol: 59권 5호, 121-151
+  lang: ko
+  kci_id: ART002045267
+  kci_cites: 32
+  title_en: 'A Study of Double Validity Claims in Quotations: News Source Network Analysis of News on the Four Major Rivers Project in the Dong-A Ilbo and the Hankyoreh'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 21
   in_scholar: true
-  cites: 29
-  cites_source: Google Scholar
+  cites: 32
+  cites_source: KCI
   featured: true
 - id: a001
   cv_no: 1
@@ -137,6 +138,8 @@ articles:
   role_label: 교신저자
   gs_cites: null
   in_scholar: false
+  cites: 0
+  cites_source: KCI
 - id: a002
   cv_no: 2
   group: kci
@@ -157,6 +160,8 @@ articles:
   note: '정오표: 언론정보연구 63권 3호, 199-200 (KCI ART003367851)'
   gs_cites: null
   in_scholar: false
+  cites: 0
+  cites_source: KCI
 - id: a003
   cv_no: 3
   group: kci
@@ -179,7 +184,7 @@ articles:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a004
   cv_no: 4
   group: kci
@@ -202,7 +207,7 @@ articles:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a005
   cv_no: 5
   group: kci
@@ -224,8 +229,8 @@ articles:
   role_label: 교신저자
   gs_cites: 1
   in_scholar: true
-  cites: 1
-  cites_source: Google Scholar
+  cites: 2
+  cites_source: KCI
 - id: a006
   cv_no: 6
   group: kci
@@ -247,8 +252,8 @@ articles:
   role_label: 단독저자
   gs_cites: 0
   in_scholar: true
-  cites: 0
-  cites_source: Google Scholar
+  cites: 2
+  cites_source: KCI
 - id: a007
   cv_no: 7
   group: kci
@@ -268,7 +273,7 @@ articles:
   gs_cites: 11
   in_scholar: true
   cites: 11
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a040
   cv_no: 40
   group: other
@@ -286,7 +291,7 @@ articles:
   gs_cites: 2
   in_scholar: true
   cites: 2
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a009
   cv_no: 9
   group: kci
@@ -306,7 +311,7 @@ articles:
   gs_cites: 13
   in_scholar: true
   cites: 13
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a010
   cv_no: 10
   group: kci
@@ -327,8 +332,8 @@ articles:
   role_label: 단독저자
   gs_cites: 2
   in_scholar: true
-  cites: 2
-  cites_source: Google Scholar
+  cites: 3
+  cites_source: KCI
 - id: a011
   cv_no: 11
   group: kci
@@ -350,8 +355,8 @@ articles:
   role_label: 단독저자
   gs_cites: 7
   in_scholar: true
-  cites: 7
-  cites_source: Google Scholar
+  cites: 11
+  cites_source: KCI
 - id: a012
   cv_no: 12
   group: kci
@@ -375,7 +380,7 @@ articles:
   in_scholar: true
   pages_source: KCI
   cites: 2
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a013
   cv_no: 13
   group: kci
@@ -399,7 +404,7 @@ articles:
   in_scholar: true
   pages_source: KCI
   cites: 2
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a014
   cv_no: 14
   group: kci
@@ -422,7 +427,7 @@ articles:
   in_scholar: true
   pages_source: KCI
   cites: 1
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a015
   cv_no: 15
   group: kci
@@ -444,7 +449,7 @@ articles:
   gs_cites: 2
   in_scholar: true
   cites: 2
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a016
   cv_no: 16
   group: kci
@@ -467,8 +472,8 @@ articles:
   role_label: 교신저자
   gs_cites: 7
   in_scholar: true
-  cites: 7
-  cites_source: Google Scholar
+  cites: 25
+  cites_source: KCI
 - id: a017
   cv_no: 17
   group: kci
@@ -489,8 +494,8 @@ articles:
   role_label: 제1저자
   gs_cites: 8
   in_scholar: true
-  cites: 8
-  cites_source: Google Scholar
+  cites: 15
+  cites_source: KCI
 - id: a018
   cv_no: 18
   group: kci
@@ -511,8 +516,8 @@ articles:
   role_label: 단독저자
   gs_cites: 7
   in_scholar: true
-  cites: 7
-  cites_source: Google Scholar
+  cites: 15
+  cites_source: KCI
 - id: a041
   cv_no: 41
   group: other
@@ -548,8 +553,8 @@ articles:
   role_label: 단독저자
   gs_cites: 20
   in_scholar: true
-  cites: 20
-  cites_source: Google Scholar
+  cites: 28
+  cites_source: KCI
 - id: a020
   cv_no: 20
   group: kci
@@ -572,8 +577,29 @@ articles:
   gs_cites: 5
   in_scholar: true
   pages_source: KCI
-  cites: 5
-  cites_source: Google Scholar
+  cites: 12
+  cites_source: KCI
+- id: a021
+  cv_no: 21
+  group: kci
+  raw: 'Hong, S., Park, S., Park, D. & Oh, S.(2019). Geography of Hallyu Studies: Analysis of Academic Discourse on Hallyu in International Research. Korea Journal. 59(2). 111-143. (교신, A&HCI/SCOPUS, 피인용: 27)'
+  role: 교신
+  cv_cites: 27
+  indexing: A&HCI/SCOPUS
+  authors: Hong, S., Park, S., Park, D. & Oh, S.
+  year: 2019
+  lang: en
+  title_en: 'Geography of Hallyu Studies: Analysis of Academic Discourse on Hallyu in International Research'
+  journal: Korea Journal
+  vol: 59(2). 111-143
+  kci_id: ART002475881
+  kci_cites: 8
+  doi: 10.25024/kj.2019.59.2.111
+  role_label: 교신저자
+  gs_cites: 29
+  in_scholar: true
+  cites: 29
+  cites_source: Scholar
 - id: a022
   cv_no: 22
   group: kci
@@ -596,8 +622,8 @@ articles:
   gs_cites: 4
   in_scholar: true
   pages_source: KCI
-  cites: 4
-  cites_source: Google Scholar
+  cites: 5
+  cites_source: KCI
 - id: a023
   cv_no: 23
   group: kci
@@ -620,8 +646,8 @@ articles:
   gs_cites: 8
   in_scholar: true
   pages_source: KCI
-  cites: 8
-  cites_source: Google Scholar
+  cites: 9
+  cites_source: KCI
 - id: a024
   cv_no: 24
   group: kci
@@ -643,8 +669,8 @@ articles:
   role_label: 제1저자
   gs_cites: 0
   in_scholar: true
-  cites: 0
-  cites_source: Google Scholar
+  cites: 3
+  cites_source: KCI
 - id: a025
   cv_no: 25
   group: kci
@@ -666,8 +692,8 @@ articles:
   role_label: 교신저자
   gs_cites: 13
   in_scholar: true
-  cites: 13
-  cites_source: Google Scholar
+  cites: 20
+  cites_source: KCI
 - id: a027
   cv_no: 27
   group: kci
@@ -686,7 +712,7 @@ articles:
   gs_cites: 10
   in_scholar: true
   cites: 10
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a028
   cv_no: 28
   group: kci
@@ -708,8 +734,8 @@ articles:
   role_label: 제1저자
   gs_cites: 6
   in_scholar: true
-  cites: 6
-  cites_source: Google Scholar
+  cites: 12
+  cites_source: KCI
 - id: a042
   cv_no: 42
   group: other
@@ -726,7 +752,7 @@ articles:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a043
   cv_no: 43
   group: other
@@ -742,28 +768,6 @@ articles:
   role_label: 단독저자
   gs_cites: null
   in_scholar: false
-- id: a030
-  cv_no: 30
-  group: kci
-  raw: '박대민(2015). 사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석. <한국언론학보>, 59권 5호, 121-151. (단독, KCI-IF 2015(2년): 1.96, 피인용: 32)'
-  role: 단독
-  cv_cites: 32
-  impact: 'KCI-IF 2015(2년): 1.96'
-  authors: 박대민
-  year: 2015
-  title_ko: '사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석'
-  journal: 한국언론학보
-  vol: 59권 5호, 121-151
-  lang: ko
-  kci_id: ART002045267
-  kci_cites: 32
-  title_en: 'A Study of Double Validity Claims in Quotations: News Source Network Analysis of News on the Four Major Rivers Project in the Dong-A Ilbo and the Hankyoreh'
-  title_en_source: KCI
-  role_label: 단독저자
-  gs_cites: 21
-  in_scholar: true
-  cites: 21
-  cites_source: Google Scholar
 - id: a031
   cv_no: 31
   group: kci
@@ -784,8 +788,8 @@ articles:
   role_label: 제1저자
   gs_cites: 12
   in_scholar: true
-  cites: 12
-  cites_source: Google Scholar
+  cites: 15
+  cites_source: KCI
 - id: a032
   cv_no: 32
   group: kci
@@ -806,8 +810,8 @@ articles:
   role_label: 단독저자
   gs_cites: 11
   in_scholar: true
-  cites: 11
-  cites_source: Google Scholar
+  cites: 13
+  cites_source: KCI
 - id: a033
   cv_no: 33
   group: kci
@@ -829,7 +833,7 @@ articles:
   gs_cites: 3
   in_scholar: true
   cites: 3
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a034
   cv_no: 34
   group: kci
@@ -851,7 +855,7 @@ articles:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a035
   cv_no: 35
   group: kci
@@ -872,8 +876,8 @@ articles:
   role_label: 단독저자
   gs_cites: 2
   in_scholar: true
-  cites: 2
-  cites_source: Google Scholar
+  cites: 3
+  cites_source: KCI
 - id: a036
   cv_no: 36
   group: kci
@@ -894,8 +898,8 @@ articles:
   role_label: 단독저자
   gs_cites: 20
   in_scholar: true
-  cites: 20
-  cites_source: Google Scholar
+  cites: 22
+  cites_source: KCI
 - id: a037
   cv_no: 37
   group: kci
@@ -915,7 +919,7 @@ articles:
   gs_cites: 8
   in_scholar: true
   cites: 8
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: a039
   cv_no: 39
   group: kci
@@ -936,8 +940,8 @@ articles:
   role_label: 제1저자
   gs_cites: 5
   in_scholar: true
-  cites: 5
-  cites_source: Google Scholar
+  cites: 9
+  cites_source: KCI
 books:
 - id: b001
   raw: '박대민(2024). <미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로 (방송문화진흥총서 238)>. 서울: 율곡출판사. (ISBN: 9791191812695, 2024년 세종도서 학술부문 추천도서)'
@@ -951,7 +955,7 @@ books:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: b002
   raw: '유경한, 박대민 (2022.10.31). <블록체인 기반 신문사 비즈니스 모델>. 서울: 한국언론진흥재단. (ISBN: 9788957116449)'
   authors: 유경한, 박대민
@@ -963,7 +967,7 @@ books:
   gs_cites: 1
   in_scholar: true
   cites: 1
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: b003
   raw: '공훈의, 박대민(2019.7.25). <미디어 혁신과 뉴스스토리텔링>. 서울: 한국방송통신대학교출판문화원. (ISBN: 9788920034008)'
   authors: 공훈의, 박대민
@@ -985,7 +989,7 @@ books:
   gs_cites: 5
   in_scholar: true
   cites: 5
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: b005
   raw: '박대민, 박상현(2018.8.31). <뉴스 미디어 스타트업 액셀러레이터>. 서울: 한국언론진흥재단. (ISBN: 9788957114988)'
   authors: 박대민, 박상현
@@ -997,7 +1001,7 @@ books:
   gs_cites: 3
   in_scholar: true
   cites: 3
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: b006
   raw: '박대민, 임정욱, 손재권(2017.11.30). <뉴스 미디어 스타트업: 생태계와 비즈니스 모델>. 서울: 한국언론진흥재단. (ISBN: 9788957114810)'
   authors: 박대민, 임정욱, 손재권
@@ -1009,7 +1013,7 @@ books:
   gs_cites: 4
   in_scholar: true
   cites: 4
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: b007
   raw: '박대민, 김규찬, 이소은(2017.11.30). <미디어 문화기술 활성화 방안>. 서울: 한국언론진흥재단. (ISBN: 9788957114827)'
   authors: 박대민, 김규찬, 이소은
@@ -1021,7 +1025,7 @@ books:
   gs_cites: 3
   in_scholar: true
   cites: 3
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: b008
   raw: '박대민, 이중식, 서봉원(2016.11.30). <사용자 참여 뉴스 빅데이터 서비스 연구>. 서울: 한국언론진흥재단. (ISBN: 9788957114315)'
   authors: 박대민, 이중식, 서봉원
@@ -1033,7 +1037,7 @@ books:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: b009
   raw: '박대민, 백영민, 김선호(2015.11.30). <뉴스 빅데이터 분석 시스템 연구>. 서울: 한국언론진흥재단. (ISBN: 9788957113905)'
   authors: 박대민, 백영민, 김선호
@@ -1045,7 +1049,7 @@ books:
   gs_cites: 10
   in_scholar: true
   cites: 10
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: b010
   raw: '박대민, 김선호, 양정애(2014.12.10). <스마트 미디어 뉴스 생태계의 혁신 전략>. 서울: 한국언론진흥재단. (피인용: 2) (ISBN: 9788957113721)'
   authors: 박대민, 김선호, 양정애
@@ -1058,7 +1062,7 @@ books:
   gs_cites: 7
   in_scholar: true
   cites: 7
-  cites_source: Google Scholar
+  cites_source: Scholar
 reports:
 - id: r001
   raw: '김선호, 박대민, 박소영, 이혜림(근간). <AX 시대 저널리즘의 혁신 과제>. 서울: 한국언론진흥재단.'
@@ -1101,7 +1105,7 @@ reports:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: r006
   raw: '박대민(2016). 4장 인터넷 뉴스 빅데이터 분석. <2016 인터넷 언론 백서>, 85-142. 서울: 한국언론진흥재단. (북 챕터)'
   authors: 박대민
@@ -1135,7 +1139,7 @@ reports:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: r010
   raw: '박대민, 오세욱(2016.6). 인공지능 21년: 뉴스 빅데이터로 본 인공지능의 역사. <News Big Data Analytics & Insights>, 1권 2호. 서울: 한국언론진흥재단.'
   authors: 박대민, 오세욱
@@ -1145,7 +1149,7 @@ reports:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: r011
   raw: '박대민(2016.4). 신문 26년: 뉴스 빅데이터로 본 신문 보도의 역사. <News Big Data Analytics & Insights>, 1권 1호. 서울: 한국언론진흥재단.'
   authors: 박대민
@@ -1155,7 +1159,7 @@ reports:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: r012
   raw: '김선호, 박대민, 오세욱(2015.12). 6장 스트럭처 저널리즘, 데이터 저널리즘을 넘어서. <2015 해외 미디어 동향>. 213-255. 서울: 한국언론진흥재단. (북 챕터)'
   authors: 김선호, 박대민, 오세욱
@@ -1173,7 +1177,7 @@ reports:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: r014
   raw: '박대민, 최민재 편(2015). <쉽게 풀어 쓴 IT용어사전 365>. 서울: 한국언론진흥재단.'
   authors: 박대민, 최민재 편
@@ -1191,7 +1195,7 @@ reports:
   gs_cites: 2
   in_scholar: true
   cites: 2
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: r016
   raw: '박대민(2015.8). 망언의 네트워크: 신문 뉴스 빅데이터 분석으로 본 일본 망언 보도 10년사. <Media Issue>, 1권 12호. 서울: 한국언론진흥재단.'
   authors: 박대민
@@ -1201,7 +1205,7 @@ reports:
   gs_cites: 2
   in_scholar: true
   cites: 2
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: r017
   raw: 'Riordan, K.(2014.9). Accuracy, independence, and impartiality: How legacy media and digital natives approach standards in the digital age. 박대민, 양정애, 김선호 역(2015.1.) <디지털 시대의 저널리즘 원칙>. 한국언론진흥재단. (공동책임번역).'
   authors: Riordan, K.
@@ -1311,7 +1315,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c012
   raw: '박대민. (2025.11). 신유물론에서 신미디어론으로. 한국언론정보학회 가을철 정기학술대회 대주제 세션. 서울: 서울대학교.'
   authors: 박대민.
@@ -1358,7 +1362,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c017
   raw: '박대민. (2025.10). 한국 언론사의 AI 크롤러 정책: robots.txt 분석을 중심으로. 한국언론학회 가을철 정기학술대회. 서울: 성균관대학교.'
   authors: 박대민.
@@ -1369,7 +1373,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c018
   raw: '박대민. (2025.8). 공공 인공지능으로서 신뢰할 수 있는 저널리즘 인공지능. 한국미디어정책학회 세미나. 서울: FKI타워 파인.'
   authors: 박대민.
@@ -1398,7 +1402,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c021
   raw: '박대민, 정민화, 김예지, 정세훈(2025.5). 한국 경제 보도의 논조 편향: KLUE-RoBERTa 기반 전문가 혼합 모델 이용 대규모 내용분석. 한국언론학회 봄철 정기학술대회. 서울: 이화여자대학교.'
   authors: 박대민, 정민화, 김예지, 정세훈
@@ -1409,7 +1413,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c022
   raw: '오창학, 박대민 (2025.5). 한국언론의 중국 관련 경제 뉴스 빅데이터 분석. 한국언론학회 봄철 정기학술대회. 서울: 이화여자대학교. (교신 저자)'
   authors: 오창학, 박대민
@@ -1420,7 +1424,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c023
   raw: '박대민(2025.2). 과학기술 문화연구를 위한 시론. 한국언론학회 미디어 블록체인 & 스타트업 연구회 신년 세미나. 대구: 경북대학교.'
   authors: 박대민
@@ -1494,7 +1498,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c031
   raw: '박대민(2023.11). 저널리즘 인공지능의 가치: 사실성과 공정성의 조건으로 투명성과 다양성. 2023년 한국언론정보학회 가을철정기학술대회 대주제 세션. 대전: 충남대학교.'
   authors: 박대민
@@ -1514,7 +1518,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c033
   raw: '박대민(2023.9). 언론 신뢰도와 신뢰할 수 있는 인공지능 간 통약 가능성: 신뢰할 수 있는 인공지능 기반 저널리즘 인공지능의 모색. 2023년 언론과사회 기획세미나. 서울: 포레스트구구.'
   authors: 박대민
@@ -1552,7 +1556,7 @@ conferences:
   gs_cites: 5
   in_scholar: true
   cites: 5
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c037
   raw: '박대민(2022.11). 통과하면 사실로 인정되는 인공지능을 만들 수 있는가? 설명가능한 인공지능을 통한 사실성 제도로서 언론의 재구성에 대한 시론. 2022년 언론과사회 기획세미나: 저널리즘의 정당성 위기. 서울: 포레스트구구.'
   authors: 박대민
@@ -1563,7 +1567,7 @@ conferences:
   gs_cites: 2
   in_scholar: true
   cites: 2
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c038
   raw: '박대민(2022.10). 방송 동영상 활용 AI 학습데이터의 설계 및 표준화에 대한 시행 연구. 2022년 한국언론학회 가을철 정기학술대회. 서울: 서울대학교.'
   authors: 박대민
@@ -1745,7 +1749,7 @@ conferences:
   gs_cites: 4
   in_scholar: true
   cites: 4
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c058
   raw: '박대민(2018.5). 미디어 혁신을 위한 블록체인: 블록체인 기반 미디어 스타트업 네트워크 구상. 한국언론정보학회 봄철 정기학술대회. 서울: 한국예술종합학교.'
   authors: 박대민
@@ -1846,7 +1850,7 @@ conferences:
   gs_cites: 6
   in_scholar: true
   cites: 6
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c069
   raw: 'Park, D.(2016). Toward a debating machine: A news sentence network analysis algorithm based on similarity and cooccurrence. In Proceedings of HCI Korea 2016, (pp. 491-498). Hanbit Media, Inc..'
   authors: Park, D.
@@ -1857,7 +1861,7 @@ conferences:
   gs_cites: 1
   in_scholar: true
   cites: 1
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c070
   raw: '박대민(2015.11.). News media network analysis: Comparing media systems mathematically by news sources. 사이버커뮤니케이션학회 가을철 정기학술대회. 서울: 서울대학교.'
   authors: 박대민
@@ -1886,7 +1890,7 @@ conferences:
   gs_cites: 3
   in_scholar: true
   cites: 3
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c073
   raw: '박대민(2015.10.). 개체명과 주제 중심의 뉴스 의미연결망 분석. 한국언론학회 가을철 정기학술대회. 대전: 충남대학교.'
   authors: 박대민
@@ -1933,7 +1937,7 @@ conferences:
   gs_cites: 0
   in_scholar: true
   cites: 0
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c078
   raw: '박대민, 김기남, 강남용, 서봉원, 하효지, 온병원(2014.2.). 저널리즘 가치에 기초한 알고리즘을 이용한 뉴스의 시각화. 한국HCI학회 학술대회. 정선: 하이원리조트 컨벤션센터.'
   authors: 박대민, 김기남, 강남용, 서봉원, 하효지, 온병원
@@ -1944,7 +1948,7 @@ conferences:
   gs_cites: 3
   in_scholar: true
   cites: 3
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c079
   raw: '박대민(2013.10.). 뉴스 정보원 인용에서 척도 없는 연결망 현상과 언론의 편향성. 한국언론학회 가을철 정기학술대회. 서울: 건국대학교.'
   authors: 박대민
@@ -1991,7 +1995,7 @@ conferences:
   gs_cites: 2
   in_scholar: true
   cites: 2
-  cites_source: Google Scholar
+  cites_source: Scholar
 - id: c084
   raw: '박대민(2012.8.). 경제병행성: 미디어체계와 경제체계의 관계. 10회 문화연구캠프. 양평: 양평리조트호.'
   authors: 박대민
