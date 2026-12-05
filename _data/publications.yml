@@ -1,5 +1,123 @@
 updated: '2026-12-05'
 articles:
+- id: a038
+  cv_no: 38
+  group: kci
+  raw: '박대민(2013). 뉴스 기사의 빅데이터 분석 방법으로서 뉴스 정보원 연결망 분석. <한국언론학보>, 57권 6호, 233-261. (단독, KCI-IF 2013(2년): 2.57, 피인용: 72)'
+  role: 단독
+  cv_cites: 72
+  impact: 'KCI-IF 2013(2년): 2.57'
+  authors: 박대민
+  year: 2013
+  title_ko: 뉴스 기사의 빅데이터 분석 방법으로서 뉴스 정보원 연결망 분석
+  journal: 한국언론학보
+  vol: 57권 6호, 234-262
+  lang: ko
+  kci_id: ART001839872
+  kci_cites: 72
+  title_en: News Source Network Analysis as Big Data Analytics of News Articles
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 59
+  in_scholar: true
+  pages_source: KCI
+  cites: 72
+  cites_source: KCI
+  featured: true
+- id: a026
+  cv_no: 26
+  group: kci
+  raw: '박대민(2016). 장기 시계열 내용 분석을 위한 뉴스 빅데이터 분석의 활용 가능성: 100만 건 기사의 정보원과 주제로 본 신문 26년. <한국언론학보>, 60권 5호, 353-407. (단독, KCI-IF 2016(2년): 1.75, 피인용: 54)'
+  role: 단독
+  cv_cites: 54
+  impact: 'KCI-IF 2016(2년): 1.75'
+  authors: 박대민
+  year: 2016
+  title_ko: '장기 시계열 내용 분석을 위한 뉴스 빅데이터 분석의 활용 가능성: 100만 건 기사의 정보원과 주제로 본 신문 26년'
+  journal: 한국언론학보
+  vol: 60권 5호, 353-407
+  lang: ko
+  kci_id: ART002161296
+  kci_cites: 54
+  doi: 10.20879/kjjcs.2016.60.5.013
+  title_en: 'Automated Time Series Content Analysis with News Big Data Analytics: Analyzing Sources and Quotes in One Million News Articles for 26 Years'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 47
+  in_scholar: true
+  cites: 54
+  cites_source: KCI
+  featured: true
+- id: a008
+  cv_no: 8
+  group: kci
+  raw: '박대민, 이한종(2024). 챗GPT 등장 이후 인공지능 환각 연구 문헌 검토. <정보화정책>. 31권 2호. 3-38. (1저자 겸 교신 저자, KCI-IF 2023(2년): 4.08, 피인용: 31)'
+  role: 1저자겸교신저자
+  cv_cites: 31
+  impact: 'KCI-IF 2023(2년): 4.08'
+  authors: 박대민, 이한종
+  year: 2024
+  title_ko: 챗GPT 등장 이후 인공지능 환각 연구 문헌 검토
+  journal: 정보화정책
+  vol: 31권 2호. 3-38
+  lang: ko
+  kci_id: ART003094433
+  kci_cites: 14
+  doi: 10.22693/NIAIP.2024.31.2.003
+  title_en: 'Literature Review of AI Hallucination Research Since the Advent of ChatGPT: Focusing on Papers from arXiv'
+  title_en_source: KCI
+  role_label: 제1저자 겸 교신저자
+  gs_cites: 39
+  in_scholar: true
+  cites: 39
+  cites_source: Scholar
+  featured: true
+- id: a029
+  cv_no: 29
+  group: kci
+  raw: '박대민(2016). 뉴스 기사의 자연어처리: <뉴스소스 베타>를 중심으로. <커뮤니케이션이론>, 12권 1호, 4-52. (단독, KCI-IF 2016(2년): 1.36, 피인용: 34)'
+  role: 단독
+  cv_cites: 34
+  impact: 'KCI-IF 2016(2년): 1.36'
+  authors: 박대민
+  year: 2016
+  title_ko: '뉴스 기사의 자연어처리: <뉴스소스 베타>를 중심으로'
+  journal: 커뮤니케이션이론
+  vol: 12권 1호, 4-52
+  lang: ko
+  kci_id: ART002090283
+  kci_cites: 34
+  title_en: 'Natural Language Processing of News Articles: A Case of ‘NewsSource beta’'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 36
+  in_scholar: true
+  cites: 36
+  cites_source: Scholar
+  featured: true
+- id: a030
+  cv_no: 30
+  group: kci
+  raw: '박대민(2015). 사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석. <한국언론학보>, 59권 5호, 121-151. (단독, KCI-IF 2015(2년): 1.96, 피인용: 32)'
+  role: 단독
+  cv_cites: 32
+  impact: 'KCI-IF 2015(2년): 1.96'
+  authors: 박대민
+  year: 2015
+  title_ko: '사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석'
+  journal: 한국언론학보
+  vol: 59권 5호, 121-151
+  lang: ko
+  kci_id: ART002045267
+  kci_cites: 32
+  title_en: 'A Study of Double Validity Claims in Quotations: News Source Network Analysis of News on the Four Major Rivers Project in the Dong-A Ilbo and the Hankyoreh'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 21
+  in_scholar: true
+  cites: 32
+  cites_source: KCI
+  featured: true
 - id: a001
   cv_no: 1
   group: kci
@@ -156,28 +274,23 @@ articles:
   in_scholar: true
   cites: 11
   cites_source: Scholar
-- id: a008
-  cv_no: 8
-  group: kci
-  raw: '박대민, 이한종(2024). 챗GPT 등장 이후 인공지능 환각 연구 문헌 검토. <정보화정책>. 31권 2호. 3-38. (1저자 겸 교신 저자, KCI-IF 2023(2년): 4.08, 피인용: 31)'
-  role: 1저자겸교신저자
-  cv_cites: 31
-  impact: 'KCI-IF 2023(2년): 4.08'
-  authors: 박대민, 이한종
-  year: 2024
-  title_ko: 챗GPT 등장 이후 인공지능 환각 연구 문헌 검토
-  journal: 정보화정책
-  vol: 31권 2호. 3-38
-  lang: ko
-  kci_id: ART003094433
-  kci_cites: 14
-  doi: 10.22693/NIAIP.2024.31.2.003
-  title_en: 'Literature Review of AI Hallucination Research Since the Advent of ChatGPT: Focusing on Papers from arXiv'
-  title_en_source: KCI
-  role_label: 제1저자 겸 교신저자
-  gs_cites: 39
+- id: a040
+  cv_no: 40
+  group: other
+  raw: 'Bai, G., Wu, C., & Park, D. (2025). Perceptions of China in South Korean broadcast media: Bifurcated frames of politics and economy. Journal of Asian Governance, 2(4), 31–63. (공동교신, 비등재, 피인용: 0) https://doi.org/10.63851/001c.154118.'
+  role: 공동교신
+  cv_cites: 0
+  doi: 10.63851/001c.154118
+  authors: Bai, G., Wu, C., & Park, D.
+  year: 2025
+  lang: en
+  title_en: 'Perceptions of China in South Korean broadcast media: Bifurcated frames of politics and economy'
+  journal: Journal of Asian Governance
+  vol: 2(4), 31–63
+  role_label: 공동교신저자
+  gs_cites: 2
   in_scholar: true
-  cites: 39
+  cites: 2
   cites_source: Scholar
 - id: a009
   cv_no: 9
@@ -405,6 +518,21 @@ articles:
   in_scholar: true
   cites: 15
   cites_source: KCI
+- id: a041
+  cv_no: 41
+  group: other
+  raw: 'You, J., Park, D., Song, J., & Suh, B. (2022). A labeling task design for supporting algorithmic needs: Facilitating worker diversity and reducing AI Bias. arXiv:2205.08076. (2저자, 비등재, 피인용: 0)'
+  role: 2저자
+  cv_cites: 0
+  authors: You, J., Park, D., Song, J., & Suh, B.
+  year: 2022
+  lang: en
+  title_en: 'A labeling task design for supporting algorithmic needs: Facilitating worker diversity and reducing AI Bias. arXiv:2205.08076.'
+  role_label: 제2저자
+  journal: arXiv
+  vol: arXiv:2205.08076
+  gs_cites: null
+  in_scholar: false
 - id: a019
   cv_no: 19
   group: kci
@@ -566,29 +694,6 @@ articles:
   in_scholar: true
   cites: 20
   cites_source: KCI
-- id: a026
-  cv_no: 26
-  group: kci
-  raw: '박대민(2016). 장기 시계열 내용 분석을 위한 뉴스 빅데이터 분석의 활용 가능성: 100만 건 기사의 정보원과 주제로 본 신문 26년. <한국언론학보>, 60권 5호, 353-407. (단독, KCI-IF 2016(2년): 1.75, 피인용: 54)'
-  role: 단독
-  cv_cites: 54
-  impact: 'KCI-IF 2016(2년): 1.75'
-  authors: 박대민
-  year: 2016
-  title_ko: '장기 시계열 내용 분석을 위한 뉴스 빅데이터 분석의 활용 가능성: 100만 건 기사의 정보원과 주제로 본 신문 26년'
-  journal: 한국언론학보
-  vol: 60권 5호, 353-407
-  lang: ko
-  kci_id: ART002161296
-  kci_cites: 54
-  doi: 10.20879/kjjcs.2016.60.5.013
-  title_en: 'Automated Time Series Content Analysis with News Big Data Analytics: Analyzing Sources and Quotes in One Million News Articles for 26 Years'
-  title_en_source: KCI
-  role_label: 단독저자
-  gs_cites: 47
-  in_scholar: true
-  cites: 54
-  cites_source: KCI
 - id: a027
   cv_no: 27
   group: kci
@@ -631,50 +736,38 @@ articles:
   in_scholar: true
   cites: 12
   cites_source: KCI
-- id: a029
-  cv_no: 29
-  group: kci
-  raw: '박대민(2016). 뉴스 기사의 자연어처리: <뉴스소스 베타>를 중심으로. <커뮤니케이션이론>, 12권 1호, 4-52. (단독, KCI-IF 2016(2년): 1.36, 피인용: 34)'
+- id: a042
+  cv_no: 42
+  group: other
+  raw: '김옥태, 박대민(2016). 뉴스 빅데이터 분석을 통해 본 아동 담론 10년. <통합인문학연구>, 8권 2호, 63-87. (교신, 비등재, 피인용: 0)'
+  role: 교신
+  cv_cites: 0
+  authors: 김옥태, 박대민
+  year: 2016
+  title_ko: 뉴스 빅데이터 분석을 통해 본 아동 담론 10년
+  journal: 통합인문학연구
+  vol: 8권 2호, 63-87
+  lang: ko
+  role_label: 교신저자
+  gs_cites: 0
+  in_scholar: true
+  cites: 0
+  cites_source: Scholar
+- id: a043
+  cv_no: 43
+  group: other
+  raw: '박대민(2016). 신문의 미래: 빅데이터가 된 뉴스. <도서관>, 390호. 96-121. (단독, 비등재, 피인용: 0)'
   role: 단독
-  cv_cites: 34
-  impact: 'KCI-IF 2016(2년): 1.36'
+  cv_cites: 0
   authors: 박대민
   year: 2016
-  title_ko: '뉴스 기사의 자연어처리: <뉴스소스 베타>를 중심으로'
-  journal: 커뮤니케이션이론
-  vol: 12권 1호, 4-52
+  title_ko: '신문의 미래: 빅데이터가 된 뉴스'
+  journal: 도서관
+  vol: 390호. 96-121
   lang: ko
-  kci_id: ART002090283
-  kci_cites: 34
-  title_en: 'Natural Language Processing of News Articles: A Case of ‘NewsSource beta’'
-  title_en_source: KCI
   role_label: 단독저자
-  gs_cites: 36
-  in_scholar: true
-  cites: 36
-  cites_source: Scholar
-- id: a030
-  cv_no: 30
-  group: kci
-  raw: '박대민(2015). 사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석. <한국언론학보>, 59권 5호, 121-151. (단독, KCI-IF 2015(2년): 1.96, 피인용: 32)'
-  role: 단독
-  cv_cites: 32
-  impact: 'KCI-IF 2015(2년): 1.96'
-  authors: 박대민
-  year: 2015
-  title_ko: '사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석'
-  journal: 한국언론학보
-  vol: 59권 5호, 121-151
-  lang: ko
-  kci_id: ART002045267
-  kci_cites: 32
-  title_en: 'A Study of Double Validity Claims in Quotations: News Source Network Analysis of News on the Four Major Rivers Project in the Dong-A Ilbo and the Hankyoreh'
-  title_en_source: KCI
-  role_label: 단독저자
-  gs_cites: 21
-  in_scholar: true
-  cites: 32
-  cites_source: KCI
+  gs_cites: null
+  in_scholar: false
 - id: a031
   cv_no: 31
   group: kci
@@ -827,29 +920,6 @@ articles:
   in_scholar: true
   cites: 8
   cites_source: Scholar
-- id: a038
-  cv_no: 38
-  group: kci
-  raw: '박대민(2013). 뉴스 기사의 빅데이터 분석 방법으로서 뉴스 정보원 연결망 분석. <한국언론학보>, 57권 6호, 233-261. (단독, KCI-IF 2013(2년): 2.57, 피인용: 72)'
-  role: 단독
-  cv_cites: 72
-  impact: 'KCI-IF 2013(2년): 2.57'
-  authors: 박대민
-  year: 2013
-  title_ko: 뉴스 기사의 빅데이터 분석 방법으로서 뉴스 정보원 연결망 분석
-  journal: 한국언론학보
-  vol: 57권 6호, 234-262
-  lang: ko
-  kci_id: ART001839872
-  kci_cites: 72
-  title_en: News Source Network Analysis as Big Data Analytics of News Articles
-  title_en_source: KCI
-  role_label: 단독저자
-  gs_cites: 59
-  in_scholar: true
-  pages_source: KCI
-  cites: 72
-  cites_source: KCI
 - id: a039
   cv_no: 39
   group: kci
@@ -872,71 +942,6 @@ articles:
   in_scholar: true
   cites: 9
   cites_source: KCI
-- id: a040
-  cv_no: 40
-  group: other
-  raw: 'Bai, G., Wu, C., & Park, D. (2025). Perceptions of China in South Korean broadcast media: Bifurcated frames of politics and economy. Journal of Asian Governance, 2(4), 31–63. (공동교신, 비등재, 피인용: 0) https://doi.org/10.63851/001c.154118.'
-  role: 공동교신
-  cv_cites: 0
-  doi: 10.63851/001c.154118
-  authors: Bai, G., Wu, C., & Park, D.
-  year: 2025
-  lang: en
-  title_en: 'Perceptions of China in South Korean broadcast media: Bifurcated frames of politics and economy'
-  journal: Journal of Asian Governance
-  vol: 2(4), 31–63
-  role_label: 공동교신저자
-  gs_cites: 2
-  in_scholar: true
-  cites: 2
-  cites_source: Scholar
-- id: a041
-  cv_no: 41
-  group: other
-  raw: 'You, J., Park, D., Song, J., & Suh, B. (2022). A labeling task design for supporting algorithmic needs: Facilitating worker diversity and reducing AI Bias. arXiv:2205.08076. (2저자, 비등재, 피인용: 0)'
-  role: 2저자
-  cv_cites: 0
-  authors: You, J., Park, D., Song, J., & Suh, B.
-  year: 2022
-  lang: en
-  title_en: 'A labeling task design for supporting algorithmic needs: Facilitating worker diversity and reducing AI Bias. arXiv:2205.08076.'
-  role_label: 제2저자
-  journal: arXiv
-  vol: arXiv:2205.08076
-  gs_cites: null
-  in_scholar: false
-- id: a042
-  cv_no: 42
-  group: other
-  raw: '김옥태, 박대민(2016). 뉴스 빅데이터 분석을 통해 본 아동 담론 10년. <통합인문학연구>, 8권 2호, 63-87. (교신, 비등재, 피인용: 0)'
-  role: 교신
-  cv_cites: 0
-  authors: 김옥태, 박대민
-  year: 2016
-  title_ko: 뉴스 빅데이터 분석을 통해 본 아동 담론 10년
-  journal: 통합인문학연구
-  vol: 8권 2호, 63-87
-  lang: ko
-  role_label: 교신저자
-  gs_cites: 0
-  in_scholar: true
-  cites: 0
-  cites_source: Scholar
-- id: a043
-  cv_no: 43
-  group: other
-  raw: '박대민(2016). 신문의 미래: 빅데이터가 된 뉴스. <도서관>, 390호. 96-121. (단독, 비등재, 피인용: 0)'
-  role: 단독
-  cv_cites: 0
-  authors: 박대민
-  year: 2016
-  title_ko: '신문의 미래: 빅데이터가 된 뉴스'
-  journal: 도서관
-  vol: 390호. 96-121
-  lang: ko
-  role_label: 단독저자
-  gs_cites: null
-  in_scholar: false
 books:
 - id: b001
   raw: '박대민(2024). <미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로 (방송문화진흥총서 238)>. 서울: 율곡출판사. (ISBN: 9791191812695, 2024년 세종도서 학술부문 추천도서)'

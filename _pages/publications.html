@@ -17,20 +17,20 @@ author_profile: true
   <span><a href="{{ site.author.googlescholar }}">Google Scholar 프로필</a></span>
 </div>
 <p class="updated-note">
-  출판 목록과 피인용 수는 KCI와 Google Scholar에서 주기적으로 가져와 갱신한다. 논문별 피인용 수는 두 곳 중 큰 값을 쓴다.
+  출판 목록과 피인용 수는 KCI와 Google Scholar에서 주기적으로 가져와 갱신한다. 논문별 피인용 수는 두 곳 중 큰 값을 쓴다. 피인용 상위 5편을 먼저 두고, 나머지는 최신순으로 배열한다.
   {% if gs.updated %}Scholar 기준일 {{ gs.updated }}.{% endif %}
   {% if d.sources.kci %}KCI 기준일 {{ d.sources.kci }}.{% endif %}
   한국어 논문의 영문 제목은 KCI 표기를 따른다.
 </p>
 
-<h2 id="journal">학술지 논문 (등재지·국제학술지)</h2><hr />
-<ol class="pub-list" reversed>
-{% for a in d.articles %}{% if a.group == 'kci' %}{% include pub-item.html rec=a %}{% endif %}{% endfor %}
+<h2 id="featured">주요 논문 (피인용 상위)</h2><hr />
+<ol class="pub-list">
+{% for a in d.articles %}{% if a.featured %}{% include pub-item.html rec=a %}{% endif %}{% endfor %}
 </ol>
 
-<h2 id="other-journal">기타 학술지·프리프린트</h2><hr />
+<h2 id="journal">학술지 논문 (최신순)</h2><hr />
 <ol class="pub-list" reversed>
-{% for a in d.articles %}{% if a.group == 'other' %}{% include pub-item.html rec=a %}{% endif %}{% endfor %}
+{% for a in d.articles %}{% unless a.featured %}{% include pub-item.html rec=a %}{% endunless %}{% endfor %}
 </ol>
 
 <h2 id="books">단행본·연구서</h2><hr />

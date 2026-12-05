@@ -231,6 +231,21 @@ def finalize_cites(pub):
             else:
                 rec.pop("cites", None); rec.pop("cites_source", None)
 
+FEATURED_N = 5
+
+def order_articles(pub):
+    """논문 배열: 피인용 상위 FEATURED_N편(featured)을 피인용 내림차순으로 먼저, 나머지는 최신순(연도 내림차순, 동률은 CV 번호순)."""
+    arts = pub.get("articles", [])
+    for r in arts:
+        r.pop("featured", None)
+    key_c = lambda r: (-(r.get("cites") or 0), -int(r.get("year") or 0), r.get("cv_no") or 0)
+    top = [r for r in sorted(arts, key=key_c) if (r.get("cites") or 0) > 0][:FEATURED_N]
+    ids = {id(r) for r in top}
+    rest = sorted((r for r in arts if id(r) not in ids), key=lambda r: (-int(r.get("year") or 0), r.get("cv_no") or 0))
+    for r in top:
+        r["featured"] = True
+    pub["articles"] = top + rest
+
 # ------------------------------------------------------------------ main
 def main():
     ap = argparse.ArgumentParser()
@@ -261,6 +276,7 @@ def main():
         pub["updated"] = TODAY
         pub["sources"] = {"kci": TODAY if ok_kci else pub.get("sources", {}).get("kci"), "scholar": TODAY if ok_gs else pub.get("sources", {}).get("scholar")}
     finalize_cites(pub)
+    order_articles(pub)
     dump("publications.yml", pub); dump("pending_kci.yml", pending); dump("update_report.yml", report)
     log("완료:", report["status"], "| 확인 필요 KCI 후보", len(pending), "| 쪽수 불일치", len(report["page_mismatch"]))
 
