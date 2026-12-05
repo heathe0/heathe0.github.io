@@ -22,6 +22,10 @@ redirect_from:
 </div>
 {% endif %}
 
+최근 수상
+======
+- 2026년 홍콩 TOP FACULTY AWARD: Top Faculty Paper Award, International Conference on AI, Technology & Emerging Media (AI-TEM 2026), 홍콩침례대학교. 수상 전체 목록은 [CV]({{ base_path }}/cv/)에 있다.
+
 최근 논문
 ======
 <ol class="pub-list" start="1">
