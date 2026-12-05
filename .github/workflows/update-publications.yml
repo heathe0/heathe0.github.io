@@ -1,0 +1,51 @@
+# 매주 KCI와 Google Scholar에서 출판 목록·피인용·영문 제목을 가져와 _data를 갱신하고 사이트를 다시 배포한다.
+name: Update publications (KCI + Google Scholar)
+
+on:
+  schedule:
+    - cron: "17 21 * * 0"      # 매주 월요일 06:17 (KST)
+  workflow_dispatch:           # Actions 탭에서 수동 실행
+
+permissions:
+  contents: write              # _data, VERSION, CHANGELOG 커밋·태그
+  actions: write               # 배포 워크플로 실행
+
+concurrency:
+  group: update-publications
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+      - name: Fetch KCI and Google Scholar
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}          # 선택: 설정하면 Scholar 조회가 안정적이다
+          SCRAPERAPI_KEY: ${{ secrets.SCRAPERAPI_KEY }}    # 선택: SERPAPI_KEY가 없을 때 사용
+        run: python scripts/update_publications.py
+      - name: Commit, tag, deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- _data; then
+            echo "변경 없음"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/bump_version.py "KCI·Google Scholar 자동 갱신 (출판 목록, 피인용, 영문 제목)"
+          VER=$(cat VERSION)
+          git add _data VERSION CHANGELOG.md
+          git commit -m "chore(data): 출판 목록 자동 갱신 v${VER}"
+          git tag -a "v${VER}" -m "v${VER}: KCI·Google Scholar 자동 갱신"
+          git push origin HEAD --follow-tags
+          gh workflow run jekyll.yml --ref "${GITHUB_REF_NAME}"

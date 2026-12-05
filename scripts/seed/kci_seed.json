@@ -1,0 +1,218 @@
+{
+ "1": {
+  "kci_id": "ART003406329",
+  "doi": "",
+  "title_en": "Big Data Analysis of South Korean Media’s China-Related Social News Coverage",
+  "kci_cites": 0
+ },
+ "2": {
+  "kci_id": "ART003303110",
+  "doi": "10.22174/jcr.2026.63.1.1",
+  "title_en": "K-TONE: Korean Tone Analysis Dataset for Economic News",
+  "kci_cites": 0
+ },
+ "3": {
+  "kci_id": "ART003271277",
+  "doi": "10.21196/aprc.49.3.202512.005",
+  "title_en": "Big Data Analysis of South Korean Media’s China-Related Economic News Coverage",
+  "kci_cites": 0
+ },
+ "4": {
+  "kci_id": "ART003194712",
+  "doi": "10.5626/JOK.2025.52.4.319",
+  "title_en": "Tailored Sentiment Analysis of Economic News Based on a Mixture of Quotation and Attribute Encoders",
+  "kci_cites": 0
+ },
+ "5": {
+  "kci_id": "ART003192027",
+  "doi": "10.35820/JMCS.26.4.10",
+  "title_en": "Big Data Analysis of South Korean Broadcasting’s China-Related Political News Coverage",
+  "kci_cites": 2
+ },
+ "6": {
+  "kci_id": "ART003178887",
+  "doi": "10.20879/kjjcs.2025.69.1.004",
+  "title_en": "Analyzing Synchronized Fragmentation in Korean Media: Using the Ranked Fragmentation Index of News Sources",
+  "kci_cites": 2
+ },
+ "8": {
+  "kci_id": "ART003094433",
+  "doi": "10.22693/NIAIP.2024.31.2.003",
+  "title_en": "Literature Review of AI Hallucination Research Since the Advent of ChatGPT: Focusing on Papers from arXiv",
+  "kci_cites": 14
+ },
+ "10": {
+  "kci_id": "ART003032744",
+  "doi": "",
+  "title_en": "Topology of Media Bias: Fat-Tailed Distribution as Universal Distribution of Quotation by Analyzing News Source Networks with 16.5 Million Articles",
+  "kci_cites": 3
+ },
+ "11": {
+  "kci_id": "ART003019520",
+  "doi": "10.52874/medsoc.2023.11.31.4.5",
+  "title_en": "Journalism Artificial Intelligence Based on Trustworthy Artificial Intelligence: Toward a Commensurability between Media Trust and Trustworthiness of Artificial Intelligence System",
+  "kci_cites": 11
+ },
+ "12": {
+  "kci_id": "ART002962104",
+  "doi": "10.52874/medsoc.2023.05.31.2.137",
+  "title_en": "Artificial Intelligence as a Factuality Machine?: A Preliminary Study for the Reconstruction of Media as Factuality Systems Based on Explainable Artificial Intelligence",
+  "kci_cites": 1
+ },
+ "13": {
+  "kci_id": "ART002935680",
+  "doi": "10.22876/bnc.2023.24.1.002",
+  "title_en": "Standardization of AI Learning Data Using Broadcast Video: Focusing on the Classes of AI Hub Broadcast Video Dataset",
+  "kci_cites": 2
+ },
+ "14": {
+  "kci_id": "ART002935279",
+  "doi": "",
+  "title_en": "The Four Principles of Media Blockchain Business Models: Case Studies of the Press",
+  "kci_cites": 1
+ },
+ "15": {
+  "kci_id": "ART002917085",
+  "doi": "",
+  "title_en": "Evaluation of the Importance of Key Factors for Establishing News Media’s Blockchain Business Model",
+  "kci_cites": 2
+ },
+ "16": {
+  "kci_id": "ART002902823",
+  "doi": "10.21331/jprapr.2022.15.4.006",
+  "title_en": "Media Coverage of ESG: Big Data Approach",
+  "kci_cites": 25
+ },
+ "17": {
+  "kci_id": "ART002831246",
+  "doi": "",
+  "title_en": "Industrialization, Financialization, and Startupization of the Korean Wave: New Big Data Analysis of Hallyu and K-POP for 21 Years",
+  "kci_cites": 15
+ },
+ "18": {
+  "kci_id": "ART002820193",
+  "doi": "",
+  "title_en": "A Study on the Applicability of Media Videos of Deep Learning Models Related to Computer Vision",
+  "kci_cites": 15
+ },
+ "19": {
+  "kci_id": "ART002765496",
+  "doi": "",
+  "title_en": "NFT Art: Decentralization of the Art World and Aura of Traces",
+  "kci_cites": 28
+ },
+ "20": {
+  "kci_id": "ART002645007",
+  "doi": "10.22174/jcr.2020.57.4.55",
+  "title_en": "Artificial Intelligence and Informational Governmentality: Critics on Algorithmic Governmentality Studies",
+  "kci_cites": 12
+ },
+ "21": {
+  "kci_id": "ART002475881",
+  "doi": "10.25024/kj.2019.59.2.111",
+  "title_en": "Geography of Hallyu Studies: Analysis of Academic Discourse on Hallyu in International Research",
+  "kci_cites": 8
+ },
+ "22": {
+  "kci_id": "ART002459366",
+  "doi": "10.20879/kjjcs.2019.63.2.006",
+  "title_en": "Informational Governmentality as a Market Liberal Government: A Genealogical Analysis of Startup Discourse",
+  "kci_cites": 5
+ },
+ "23": {
+  "kci_id": "ART002421296",
+  "doi": "10.36494/JCAS.2018.12.35.4.145",
+  "title_en": "Cryptoeconomics of Media Blockchain: Critique of Steemit and Alternative Model",
+  "kci_cites": 9
+ },
+ "24": {
+  "kci_id": "ART002383963",
+  "doi": "10.20879/ct.2018.14.3.005",
+  "title_en": "A News Sentence Network Analysis Algorithm Based on Similarity, Cooccurrence, and News Sources",
+  "kci_cites": 3
+ },
+ "25": {
+  "kci_id": "ART002293522",
+  "doi": "10.20879/kjjcs.2017.61.6.010",
+  "title_en": "Knowledge Network Analysis on Hallyu Research",
+  "kci_cites": 20
+ },
+ "26": {
+  "kci_id": "ART002161296",
+  "doi": "10.20879/kjjcs.2016.60.5.013",
+  "title_en": "Automated Time Series Content Analysis with News Big Data Analytics: Analyzing Sources and Quotes in One Million News Articles for 26 Years",
+  "kci_cites": 54
+ },
+ "28": {
+  "kci_id": "ART002122868",
+  "doi": "10.22854/sbc.2016.28.1.7",
+  "title_en": "Big Data Analytics of Broadcasting News",
+  "kci_cites": 12
+ },
+ "29": {
+  "kci_id": "ART002090283",
+  "doi": "",
+  "title_en": "Natural Language Processing of News Articles: A Case of ‘NewsSource beta’",
+  "kci_cites": 34
+ },
+ "30": {
+  "kci_id": "ART002045267",
+  "doi": "",
+  "title_en": "A Study of Double Validity Claims in Quotations: News Source Network Analysis of News on the Four Major Rivers Project in the Dong-A Ilbo and the Hankyoreh",
+  "kci_cites": 32
+ },
+ "31": {
+  "kci_id": "ART001966413",
+  "doi": "",
+  "title_en": "Analysis of News Sources and Quotations in Korean Media Reports on the Quantitative Easing Policy: Critics on the Neo-Liberalistic Tendency of the Economic Journalism",
+  "kci_cites": 15
+ },
+ "32": {
+  "kci_id": "ART001936157",
+  "doi": "",
+  "title_en": "Financial Governmentality as Market Liberal Governmentality since 1980s",
+  "kci_cites": 13
+ },
+ "33": {
+  "kci_id": "ART001929438",
+  "doi": "",
+  "title_en": "A News Visualization Based on an Algorithm by Journalistic Values",
+  "kci_cites": 3
+ },
+ "34": {
+  "kci_id": "ART001913486",
+  "doi": "",
+  "title_en": "Representation of Governmental Mechanism in Computer Games: A Case of <Romance of Three Kingdoms>",
+  "kci_cites": 0
+ },
+ "35": {
+  "kci_id": "ART001900245",
+  "doi": "",
+  "title_en": "The General Mass Media System Theory Based on Theories of Habermas, Luhmann, Deleuze, Guattari, and Derrida",
+  "kci_cites": 3
+ },
+ "36": {
+  "kci_id": "ART001858535",
+  "doi": "",
+  "title_en": "Biases by Bursts of Quoting Sources in Journalism",
+  "kci_cites": 22
+ },
+ "37": {
+  "kci_id": "ART001853231",
+  "doi": "",
+  "title_en": "An Essay on Cultural Studies of Finance: Pioneering a Boundary between the Finance Market and the Life World",
+  "kci_cites": 8
+ },
+ "38": {
+  "kci_id": "ART001839872",
+  "doi": "",
+  "title_en": "News Source Network Analysis as Big Data Analytics of News Articles",
+  "kci_cites": 72
+ },
+ "39": {
+  "kci_id": "ART001501204",
+  "doi": "",
+  "title_en": "Online Science Shop: An Improved Participatory Model for Social Science and Technology",
+  "kci_cites": 9
+ }
+}

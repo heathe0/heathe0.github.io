@@ -1,0 +1,12 @@
+# 머리글 메뉴 순서
+main:
+  - title: "논문·저서"
+    url: /publications/
+  - title: "학술발표·강연"
+    url: /talks/
+  - title: "강의"
+    url: /teaching/
+  - title: "활동"
+    url: /activities/
+  - title: "CV"
+    url: /cv/

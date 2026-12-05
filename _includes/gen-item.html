@@ -1,0 +1,7 @@
+{% comment %} 저자(날짜). 본문 형식의 항목. 사용: {% include gen-item.html rec=x %} {% endcomment %}
+{% assign r = include.rec %}
+{% assign au = r.authors | escape | replace: '박대민', '<strong>박대민</strong>' | replace: 'Park, D.', '<strong>Park, D.</strong>' %}
+<li>{% if r.authors %}{{ au }} ({{ r.date | escape }}). {{ r.text | escape }}{% else %}{{ r.raw | escape }}{% endif %}
+  {% if r.award %}<div class="pub-meta"><span class="award">{{ r.award | escape }}</span></div>{% endif %}
+  {% if r.gs_cites != nil and r.gs_cites > 0 %}<div class="pub-meta"><span>Scholar 피인용 {{ r.gs_cites | escape }}</span></div>{% endif %}
+</li>

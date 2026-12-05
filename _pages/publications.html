@@ -1,0 +1,53 @@
+---
+layout: archive
+title: "논문·저서"
+permalink: /publications/
+author_profile: true
+---
+{% include base_path %}
+{% assign d = site.data.publications %}
+{% assign gs = site.data.scholar_profile %}
+
+<div class="stat-box">
+  {% if gs.citations %}
+  <span>Google Scholar 피인용 <b>{{ gs.citations }}</b> (2021년 이후 {{ gs.citations_5y }})</span>
+  <span>h-index <b>{{ gs.h_index }}</b> ({{ gs.h_index_5y }})</span>
+  <span>i10-index <b>{{ gs.i10_index }}</b> ({{ gs.i10_index_5y }})</span>
+  {% endif %}
+  <span><a href="{{ site.author.googlescholar }}">Google Scholar 프로필</a></span>
+</div>
+<p class="updated-note">
+  출판 목록과 피인용 수는 KCI와 Google Scholar에서 주기적으로 가져와 갱신한다.
+  {% if gs.updated %}Scholar 기준일 {{ gs.updated }}.{% endif %}
+  {% if d.sources.kci %}KCI 기준일 {{ d.sources.kci }}.{% endif %}
+  한국어 논문의 영문 제목은 KCI 표기를 따른다.
+</p>
+
+<h2 id="journal">학술지 논문 (등재지·국제학술지)</h2><hr />
+<ol class="pub-list" reversed>
+{% for a in d.articles %}{% if a.group == 'kci' %}{% include pub-item.html rec=a %}{% endif %}{% endfor %}
+</ol>
+
+<h2 id="other-journal">기타 학술지·프리프린트</h2><hr />
+<ol class="pub-list" reversed>
+{% for a in d.articles %}{% if a.group == 'other' %}{% include pub-item.html rec=a %}{% endif %}{% endfor %}
+</ol>
+
+<h2 id="books">단행본·연구서</h2><hr />
+<ol class="pub-list" reversed>
+{% for b in d.books %}
+{% assign au = b.authors | escape | replace: '박대민', '<strong>박대민</strong>' %}
+<li>{{ au }} ({{ b.date | escape }}). <span class="pub-title">{{ b.title_ko | escape }}</span>. {{ b.publisher | escape }}.
+  <div class="pub-meta">
+    {% if b.isbn %}<span>ISBN {{ b.isbn | escape }}</span>{% endif %}
+    {% if b.award %}<span class="award">{{ b.award | escape }}</span>{% endif %}
+    {% if b.gs_cites != nil %}<span>Scholar 피인용 {{ b.gs_cites | escape }}</span>{% endif %}
+  </div>
+</li>
+{% endfor %}
+</ol>
+
+<h2 id="reports">보고서·편서·북챕터·번역</h2><hr />
+<ol class="pub-list" reversed>
+{% for r in d.reports %}{% include gen-item.html rec=r %}{% endfor %}
+</ol>

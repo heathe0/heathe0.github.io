@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "학술발표·강연"
+permalink: /talks/
+author_profile: true
+---
+{% include base_path %}
+<h2 id="conferences">학술대회 발표 ({{ site.data.publications.conferences.size }}편)</h2><hr />
+<ol class="pub-list" reversed>
+{% for c in site.data.publications.conferences %}{% include gen-item.html rec=c %}{% endfor %}
+</ol>
+
+<h2 id="invited">초청 세미나·강연 ({{ site.data.talks.invited.size }}건)</h2><hr />
+<ol class="pub-list" reversed>
+{% for t in site.data.talks.invited %}{% include gen-item.html rec=t %}{% endfor %}
+</ol>

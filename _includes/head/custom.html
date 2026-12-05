@@ -1,0 +1,39 @@
+{% include base_path %}
+
+<!-- start custom head snippets -->
+
+<!-- Support for jQuery, this needs to be first so that it has a chance to load. -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></noscript>
+
+<!-- Support for Font Awesome -->
+ <link rel="preload" href="{{ base_path }}/assets/css/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="{{ base_path }}/assets/css/fontawesome.css"></noscript>
+
+<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
+<link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon-180x180.png"/>
+<link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/favicon.svg"/>
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-32x32.png" sizes="32x32"/>
+<link rel="icon" type="image/png" href="{{ base_path }}/images/favicon-192x192.png" sizes="192x192"/>
+<link rel="manifest" href="{{ base_path }}/images/manifest.json"/>
+<link rel="icon" href="{{ base_path }}/images/favicon.ico"/>
+<meta name="theme-color" content="var(--global-bg-color)"/>
+
+<!-- end custom head snippets -->
+
+<!-- 출판 목록 스타일 -->
+<style>
+  .pub-list { padding-left: 1.6em; }
+  .pub-list li { margin-bottom: 1em; line-height: 1.55; }
+  .pub-en { color: #6a6f73; font-size: 0.92em; margin-top: 0.1em; }
+  .pub-meta { font-size: 0.82em; margin-top: 0.25em; }
+  .pub-meta span, .pub-meta a { display: inline-block; margin: 0 0.4em 0.2em 0; padding: 0.05em 0.55em; border: 1px solid #d0d3d6; border-radius: 3px; color: #494e52; text-decoration: none; }
+  .pub-meta .award { border-color: #c79100; color: #8a6400; font-weight: 600; }
+  .stat-box { display: flex; flex-wrap: wrap; gap: 0.6em 1.6em; margin: 0 0 1.2em; padding: 0.7em 1em; background: #f6f7f8; border-radius: 4px; font-size: 0.92em; }
+  .stat-box b { font-size: 1.15em; }
+  .updated-note { color: #6a6f73; font-size: 0.82em; }
+  table.cv-table td { vertical-align: top; }
+</style>

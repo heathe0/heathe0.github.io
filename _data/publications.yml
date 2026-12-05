@@ -1,0 +1,1904 @@
+updated: '2026-12-05'
+articles:
+- id: a001
+  cv_no: 1
+  group: kci
+  raw: '오창학, 박대민(2026). 한국 언론의 중국 관련 사회 보도 빅데이터 분석. <중국지식네트워크>. 28권. 113-156. (교신 저자, KCI-IF 2025(2년): 0.5, 피인용: 0)'
+  role: 교신저자
+  cv_cites: 0
+  impact: 'KCI-IF 2025(2년): 0.5'
+  authors: 오창학, 박대민
+  year: 2026
+  title_ko: 한국 언론의 중국 관련 사회 보도 빅데이터 분석
+  journal: 중국지식네트워크
+  vol: 28권. 113-156
+  lang: ko
+  kci_id: ART003406329
+  kci_cites: 0
+  title_en: Big Data Analysis of South Korean Media’s China-Related Social News Coverage
+  title_en_source: KCI
+  role_label: 교신저자
+  gs_cites: null
+  in_scholar: false
+- id: a002
+  cv_no: 2
+  group: kci
+  raw: '박대민, 정민화, 김예지, 정세훈(2026). K-TONE: 논조분석을 위한 한국어 경제 뉴스 벤치마크 데이터세트. <언론정보연구>. 63권 1호. 1-47.( KCI-IF 2025(2년): 2.28, 피인용: 0)'
+  cv_cites: 0
+  impact: 'KCI-IF 2025(2년): 2.28'
+  authors: 박대민, 정민화, 김예지, 정세훈
+  year: 2026
+  title_ko: 'K-TONE: 논조분석을 위한 한국어 경제 뉴스 벤치마크 데이터세트'
+  journal: 언론정보연구
+  vol: 63권 1호. 1-47
+  lang: ko
+  kci_id: ART003303110
+  kci_cites: 0
+  doi: 10.22174/jcr.2026.63.1.1
+  title_en: 'K-TONE: Korean Tone Analysis Dataset for Economic News'
+  title_en_source: KCI
+  note: '정오표: 언론정보연구 63권 3호, 199-200 (KCI ART003367851)'
+  gs_cites: null
+  in_scholar: false
+- id: a003
+  cv_no: 3
+  group: kci
+  raw: '오창학, 박대민(2025). 한국 언론의 중국 관련 경제 뉴스 빅데이터 분석. <중소연구>. 49권 3호. 155-185. (교신 저자, KCI-IF 2024(2년): 1.01, 피인용: 0)'
+  role: 교신저자
+  cv_cites: 0
+  impact: 'KCI-IF 2024(2년): 1.01'
+  authors: 오창학, 박대민
+  year: 2025
+  title_ko: 한국 언론의 중국 관련 경제 뉴스 빅데이터 분석
+  journal: 중소연구
+  vol: 49권 3호. 155-185
+  lang: ko
+  kci_id: ART003271277
+  kci_cites: 0
+  doi: 10.21196/aprc.49.3.202512.005
+  title_en: Big Data Analysis of South Korean Media’s China-Related Economic News Coverage
+  title_en_source: KCI
+  role_label: 교신저자
+  gs_cites: 0
+  in_scholar: true
+- id: a004
+  cv_no: 4
+  group: kci
+  raw: '최서인, 박대민, 온병원(2025). 인용문 및 속성 인코더 혼합 모델 기반 경제 뉴스 맞춤형 감성 분석. <정보과학회 논문지>. 52권 4호. 319-330. https://doi.org/10.5626/JOK.2025.52.4.319 (공동교신저자, KCI-IF 2023(2년): 0.29, 피인용: 0)'
+  role: 공동교신저자
+  cv_cites: 0
+  impact: 'KCI-IF 2023(2년): 0.29'
+  doi: 10.5626/JOK.2025.52.4.319
+  authors: 최서인, 박대민, 온병원
+  year: 2025
+  title_ko: 인용문 및 속성 인코더 혼합 모델 기반 경제 뉴스 맞춤형 감성 분석
+  journal: 정보과학회 논문지
+  vol: 52권 4호. 319-330
+  lang: ko
+  kci_id: ART003194712
+  kci_cites: 0
+  title_en: Tailored Sentiment Analysis of Economic News Based on a Mixture of Quotation and Attribute Encoders
+  title_en_source: KCI
+  role_label: 공동교신저자
+  gs_cites: 0
+  in_scholar: true
+- id: a005
+  cv_no: 5
+  group: kci
+  raw: '오창학, 박대민(2025). 한국 방송의 중국 관련 정치 보도 빅데이터 분석. <현대중국연구>. 26권 4호. 337-368. (교신 저자, KCI-IF 2023(2년): 0.7, 피인용: 2)'
+  role: 교신저자
+  cv_cites: 2
+  impact: 'KCI-IF 2023(2년): 0.7'
+  authors: 오창학, 박대민
+  year: 2025
+  title_ko: 한국 방송의 중국 관련 정치 보도 빅데이터 분석
+  journal: 현대중국연구
+  vol: 26권 4호. 337-368
+  lang: ko
+  kci_id: ART003192027
+  kci_cites: 2
+  doi: 10.35820/JMCS.26.4.10
+  title_en: Big Data Analysis of South Korean Broadcasting’s China-Related Political News Coverage
+  title_en_source: KCI
+  role_label: 교신저자
+  gs_cites: 1
+  in_scholar: true
+- id: a006
+  cv_no: 6
+  group: kci
+  raw: '박대민(2025). 한국 언론의 동조화된 파편화: 뉴스 정보원 순위별 파편화 지수 분석. <한국언론학보>. 69권 1호. 114-152. (단독 저자, KCI-IF 2023(2년): 3.27, 피인용: 2)'
+  role: 단독저자
+  cv_cites: 2
+  impact: 'KCI-IF 2023(2년): 3.27'
+  authors: 박대민
+  year: 2025
+  title_ko: '한국 언론의 동조화된 파편화: 뉴스 정보원 순위별 파편화 지수 분석'
+  journal: 한국언론학보
+  vol: 69권 1호. 114-152
+  lang: ko
+  kci_id: ART003178887
+  kci_cites: 2
+  doi: 10.20879/kjjcs.2025.69.1.004
+  title_en: 'Analyzing Synchronized Fragmentation in Korean Media: Using the Ranked Fragmentation Index of News Sources'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 0
+  in_scholar: true
+- id: a007
+  cv_no: 7
+  group: kci
+  raw: 'Park, D., Lee, H. & Jeong, S. (2025). Production and correction of misinformation about fine dust in the Korean news media: A big data analysis of news from 2009 to 2019. American Behavioral Scientist, 69(2). 219-230, DOI: 10.1177/00027642221118287 (1저자, SSCI, JCR-IF(2024): 2.3, 피인용: 12)'
+  role: 1저자
+  cv_cites: 12
+  impact: 'JCR-IF(2024): 2.3'
+  indexing: SSCI
+  doi: 10.1177/00027642221118287
+  authors: Park, D., Lee, H. & Jeong, S.
+  year: 2025
+  lang: en
+  title_en: 'Production and correction of misinformation about fine dust in the Korean news media: A big data analysis of news from 2009 to 2019'
+  journal: American Behavioral Scientist
+  vol: 69(2). 219-230
+  role_label: 제1저자
+  gs_cites: 11
+  in_scholar: true
+- id: a008
+  cv_no: 8
+  group: kci
+  raw: '박대민, 이한종(2024). 챗GPT 등장 이후 인공지능 환각 연구 문헌 검토. <정보화정책>. 31권 2호. 3-38. (1저자 겸 교신 저자, KCI-IF 2023(2년): 4.08, 피인용: 31)'
+  role: 1저자겸교신저자
+  cv_cites: 31
+  impact: 'KCI-IF 2023(2년): 4.08'
+  authors: 박대민, 이한종
+  year: 2024
+  title_ko: 챗GPT 등장 이후 인공지능 환각 연구 문헌 검토
+  journal: 정보화정책
+  vol: 31권 2호. 3-38
+  lang: ko
+  kci_id: ART003094433
+  kci_cites: 14
+  doi: 10.22693/NIAIP.2024.31.2.003
+  title_en: 'Literature Review of AI Hallucination Research Since the Advent of ChatGPT: Focusing on Papers from arXiv'
+  title_en_source: KCI
+  role_label: 제1저자 겸 교신저자
+  gs_cites: 39
+  in_scholar: true
+- id: a009
+  cv_no: 9
+  group: kci
+  raw: 'Park, D., Kim, D. & Park, A. (2024). Agendas on nursing in South Korea media: Natural language processing and network analysis of news from 2005 to 2022. Journal of Medical Internet Research, 26. DOI: 10.2196/50518 (1저자, SCIE, Q1, JCR-IF(2023): 7.4, 피인용: 10)'
+  role: 1저자
+  cv_cites: 10
+  impact: 'JCR-IF(2023): 7.4'
+  indexing: SCIE/Q1
+  doi: 10.2196/50518
+  authors: Park, D., Kim, D. & Park, A.
+  year: 2024
+  lang: en
+  title_en: 'Agendas on nursing in South Korea media: Natural language processing and network analysis of news from 2005 to 2022'
+  journal: Journal of Medical Internet Research
+  vol: '26'
+  role_label: 제1저자
+  gs_cites: 13
+  in_scholar: true
+- id: a010
+  cv_no: 10
+  group: kci
+  raw: '박대민(2023). 편향의 위상학: 1650만 건 기사의 뉴스 정보원 연결망 분석과 두터운 꼬리 분포. <한국언론학보>. 67권 6호. 189-222. (단독 저자, KCI-IF 2022(2년): 2.99, 피인용: 3)'
+  role: 단독저자
+  cv_cites: 3
+  impact: 'KCI-IF 2022(2년): 2.99'
+  authors: 박대민
+  year: 2023
+  title_ko: '편향의 위상학: 1650만 건 기사의 뉴스 정보원 연결망 분석과 두터운 꼬리 분포'
+  journal: 한국언론학보
+  vol: 67권 6호. 189-222
+  lang: ko
+  kci_id: ART003032744
+  kci_cites: 3
+  title_en: 'Topology of Media Bias: Fat-Tailed Distribution as Universal Distribution of Quotation by Analyzing News Source Networks with 16.5 Million Articles'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 2
+  in_scholar: true
+- id: a011
+  cv_no: 11
+  group: kci
+  raw: '박대민(2023). 신뢰할 수 있는 인공지능 기반의 저널리즘 인공지능: 언론 신뢰와 인공지능 신뢰성의 통약가능성을 바탕으로. <언론과사회>. 31권 4호. 5-47. (단독 저자, KCI-IF 2022(2년): 1.25, 피인용: 11)'
+  role: 단독저자
+  cv_cites: 11
+  impact: 'KCI-IF 2022(2년): 1.25'
+  authors: 박대민
+  year: 2023
+  title_ko: '신뢰할 수 있는 인공지능 기반의 저널리즘 인공지능: 언론 신뢰와 인공지능 신뢰성의 통약가능성을 바탕으로'
+  journal: 언론과사회
+  vol: 31권 4호. 5-47
+  lang: ko
+  kci_id: ART003019520
+  kci_cites: 11
+  doi: 10.52874/medsoc.2023.11.31.4.5
+  title_en: 'Journalism Artificial Intelligence Based on Trustworthy Artificial Intelligence: Toward a Commensurability between Media Trust and Trustworthiness of Artificial Intelligence System'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 7
+  in_scholar: true
+- id: a012
+  cv_no: 12
+  group: kci
+  raw: '박대민(2023). ‘통과하면 사실로 인정되는 인공지능’을 만들 수 있는가: 설명가능한 인공지능을 통한 사실성 제도로서 언론의 재구성을 위한 시론. <언론과사회>. 31권 2호. 139-181. (단독 저자, KCI-IF 2022(2년): 1.25, 피인용: 1)'
+  role: 단독저자
+  cv_cites: 1
+  impact: 'KCI-IF 2022(2년): 1.25'
+  authors: 박대민
+  year: 2023
+  title_ko: '‘통과하면 사실로 인정되는 인공지능’을 만들 수 있는가: 설명가능한 인공지능을 통한 사실성 제도로서 언론의 재구성을 위한 시론'
+  journal: 언론과사회
+  vol: 31권 2호. 139-181
+  lang: ko
+  kci_id: ART002962104
+  kci_cites: 1
+  doi: 10.52874/medsoc.2023.05.31.2.137
+  title_en: 'Artificial Intelligence as a Factuality Machine?: A Preliminary Study for the Reconstruction of Media as Factuality Systems Based on Explainable Artificial Intelligence'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 2
+  in_scholar: true
+- id: a013
+  cv_no: 13
+  group: kci
+  raw: '박대민(2023). 방송 동영상 활용 AI 학습데이터의 표준화: AI 허브의 데이터셋 관련 문서를 통한 객체, 행동, 상황 클래스 설계 분석을 중심으로. <방송과커뮤니케이션>. 24권 1호. 32-101. (단독 저자, KCI-IF 2021(2년): 2.0, 피인용: 2)'
+  role: 단독저자
+  cv_cites: 2
+  impact: 'KCI-IF 2021(2년): 2.0'
+  authors: 박대민
+  year: 2023
+  title_ko: '방송 동영상 활용 AI 학습데이터의 표준화: AI 허브의 데이터셋 관련 문서를 통한 객체, 행동, 상황 클래스 설계 분석을 중심으로'
+  journal: 방송과커뮤니케이션
+  vol: 24권 1호. 32-101
+  lang: ko
+  kci_id: ART002935680
+  kci_cites: 2
+  doi: 10.22876/bnc.2023.24.1.002
+  title_en: 'Standardization of AI Learning Data Using Broadcast Video: Focusing on the Classes of AI Hub Broadcast Video Dataset'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 2
+  in_scholar: true
+- id: a014
+  cv_no: 14
+  group: kci
+  raw: '박대민, 유경한, 강지안(2023). 미디어 블록체인 비즈니스 모델의 설계 4원칙: 언론사 사례 분석을 바탕으로. <한국언론학보>. 67권 1호. 38-81. (1저자, KCI-IF 2022(2년): 2.99, 피인용: 1)'
+  role: 1저자
+  cv_cites: 1
+  impact: 'KCI-IF 2022(2년): 2.99'
+  authors: 박대민, 유경한, 강지안
+  year: 2023
+  title_ko: '미디어 블록체인 비즈니스 모델의 설계 4원칙: 언론사 사례 분석을 바탕으로'
+  journal: 한국언론학보
+  vol: 67권 1호. 38-81
+  lang: ko
+  kci_id: ART002935279
+  kci_cites: 1
+  title_en: 'The Four Principles of Media Blockchain Business Models: Case Studies of the Press'
+  title_en_source: KCI
+  role_label: 제1저자
+  gs_cites: 1
+  in_scholar: true
+- id: a015
+  cv_no: 15
+  group: kci
+  raw: '유경한, 곽은아, 박대민(2022). 언론사 블록체인 비즈니스 모델 정립을 위한 핵심 요인 중요도 평가. <정보통신정책연구>. 29권 4호. 57-95. (교신 저자, KCI-IF 2021(2년): 1.35, 피인용: 2)'
+  role: 교신저자
+  cv_cites: 2
+  impact: 'KCI-IF 2021(2년): 1.35'
+  authors: 유경한, 곽은아, 박대민
+  year: 2022
+  title_ko: 언론사 블록체인 비즈니스 모델 정립을 위한 핵심 요인 중요도 평가
+  journal: 정보통신정책연구
+  vol: 29권 4호. 57-95
+  lang: ko
+  kci_id: ART002917085
+  kci_cites: 2
+  title_en: Evaluation of the Importance of Key Factors for Establishing News Media’s Blockchain Business Model
+  title_en_source: KCI
+  role_label: 교신저자
+  gs_cites: 2
+  in_scholar: true
+- id: a016
+  cv_no: 16
+  group: kci
+  raw: '박한나, 박대민(2022). ESG 이슈에 관한 뉴스 빅데이터 분석 연구. <광고PR실학연구>. 15권 4호. 146-176. (교신 저자, KCI-IF 2021(2년): 1.6, 피인용: 25, 2023년 한국광고PR실학회 ‘올해의 논문상’)'
+  role: 교신저자
+  cv_cites: 25
+  impact: 'KCI-IF 2021(2년): 1.6'
+  award: 2023년 한국광고PR실학회 ‘올해의 논문상’
+  authors: 박한나, 박대민
+  year: 2022
+  title_ko: ESG 이슈에 관한 뉴스 빅데이터 분석 연구
+  journal: 광고PR실학연구
+  vol: 15권 4호. 146-176
+  lang: ko
+  kci_id: ART002902823
+  kci_cites: 25
+  doi: 10.21331/jprapr.2022.15.4.006
+  title_en: 'Media Coverage of ESG: Big Data Approach'
+  title_en_source: KCI
+  role_label: 교신저자
+  gs_cites: 7
+  in_scholar: true
+- id: a017
+  cv_no: 17
+  group: kci
+  raw: '박대민, 이규탁(2022). 한류의 산업화, 금융화, 그리고 스타트업화: 한류와 K-POP 보도 21년치 뉴스 빅데이터 분석을 중심으로. <한국언론정보학보>. 112호, 7-66. (1저자, KCI-IF 2021(2년): 1.87, 피인용: 15)'
+  role: 1저자
+  cv_cites: 15
+  impact: 'KCI-IF 2021(2년): 1.87'
+  authors: 박대민, 이규탁
+  year: 2022
+  title_ko: '한류의 산업화, 금융화, 그리고 스타트업화: 한류와 K-POP 보도 21년치 뉴스 빅데이터 분석을 중심으로'
+  journal: 한국언론정보학보
+  vol: 112호, 7-66
+  lang: ko
+  kci_id: ART002831246
+  kci_cites: 15
+  title_en: 'Industrialization, Financialization, and Startupization of the Korean Wave: New Big Data Analysis of Hallyu and K-POP for 21 Years'
+  title_en_source: KCI
+  role_label: 제1저자
+  gs_cites: 8
+  in_scholar: true
+- id: a018
+  cv_no: 18
+  group: kci
+  raw: '박대민(2022). 미디어 인공지능: 컴퓨터 비전 분야 딥러닝 모델의 미디어 동영상 적용 가능성에 관한 연구. <커뮤니케이션이론>. 18권 1호, 111-154. (단독, KCI-IF 2021(2년): 1.96, 피인용: 15)'
+  role: 단독
+  cv_cites: 15
+  impact: 'KCI-IF 2021(2년): 1.96'
+  authors: 박대민
+  year: 2022
+  title_ko: '미디어 인공지능: 컴퓨터 비전 분야 딥러닝 모델의 미디어 동영상 적용 가능성에 관한 연구'
+  journal: 커뮤니케이션이론
+  vol: 18권 1호, 111-154
+  lang: ko
+  kci_id: ART002820193
+  kci_cites: 15
+  title_en: A Study on the Applicability of Media Videos of Deep Learning Models Related to Computer Vision
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 7
+  in_scholar: true
+- id: a019
+  cv_no: 19
+  group: kci
+  raw: '박대민(2021). NFT 아트: 예술계의 탈중앙화와 흔적의 아우라. <한국언론정보학보>. 109권, 127-152. (단독, KCI-IF 2021(2년): 1.87, 피인용: 26)'
+  role: 단독
+  cv_cites: 26
+  impact: 'KCI-IF 2021(2년): 1.87'
+  authors: 박대민
+  year: 2021
+  title_ko: 'NFT 아트: 예술계의 탈중앙화와 흔적의 아우라'
+  journal: 한국언론정보학보
+  vol: 109권, 127-152
+  lang: ko
+  kci_id: ART002765496
+  kci_cites: 28
+  title_en: 'NFT Art: Decentralization of the Art World and Aura of Traces'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 20
+  in_scholar: true
+- id: a020
+  cv_no: 20
+  group: kci
+  raw: '박대민(2020). 인공지능과 정보통치성: 인공지능과 자동화 사회에 대한 알고리듬 통치성의 비판적 확장으로서 정보통치성. <언론정보연구>. 57권 4호. 56-95. (단독, KCI-IF 2020(2년): 2.24, 피인용: 12)'
+  role: 단독
+  cv_cites: 12
+  impact: 'KCI-IF 2020(2년): 2.24'
+  authors: 박대민
+  year: 2020
+  title_ko: '인공지능과 정보통치성: 인공지능과 자동화 사회에 대한 알고리듬 통치성의 비판적 확장으로서 정보통치성'
+  journal: 언론정보연구
+  vol: 57권 4호. 56-95
+  lang: ko
+  kci_id: ART002645007
+  kci_cites: 12
+  doi: 10.22174/jcr.2020.57.4.55
+  title_en: 'Artificial Intelligence and Informational Governmentality: Critics on Algorithmic Governmentality Studies'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 5
+  in_scholar: true
+- id: a021
+  cv_no: 21
+  group: kci
+  raw: 'Hong, S., Park, S., Park, D. & Oh, S.(2019). Geography of Hallyu Studies: Analysis of Academic Discourse on Hallyu in International Research. Korea Journal. 59(2). 111-143. (교신, A&HCI/SCOPUS, 피인용: 27)'
+  role: 교신
+  cv_cites: 27
+  indexing: A&HCI/SCOPUS
+  authors: Hong, S., Park, S., Park, D. & Oh, S.
+  year: 2019
+  lang: en
+  title_en: 'Geography of Hallyu Studies: Analysis of Academic Discourse on Hallyu in International Research'
+  journal: Korea Journal
+  vol: 59(2). 111-143
+  kci_id: ART002475881
+  kci_cites: 8
+  doi: 10.25024/kj.2019.59.2.111
+  role_label: 교신저자
+  gs_cites: 29
+  in_scholar: true
+- id: a022
+  cv_no: 22
+  group: kci
+  raw: '박대민(2019). 시장 자유주의 통치성으로서 정보통치성: 스타트업 담론의 계보학적 분석. <한국언론학보>. 63권 2호, 177-209. (단독, KCI-IF 2019(2년): 1.88, 피인용: 5)'
+  role: 단독
+  cv_cites: 5
+  impact: 'KCI-IF 2019(2년): 1.88'
+  authors: 박대민
+  year: 2019
+  title_ko: '시장 자유주의 통치성으로서 정보통치성: 스타트업 담론의 계보학적 분석'
+  journal: 한국언론학보
+  vol: 63권 2호, 177-209
+  lang: ko
+  kci_id: ART002459366
+  kci_cites: 5
+  doi: 10.20879/kjjcs.2019.63.2.006
+  title_en: 'Informational Governmentality as a Market Liberal Government: A Genealogical Analysis of Startup Discourse'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 4
+  in_scholar: true
+- id: a023
+  cv_no: 23
+  group: kci
+  raw: '박대민(2018). 미디어 블록체인의 크립토이코노믹스: 스팀잇 비판과 대안 모형. <사이버커뮤니케이션학보>. 35권 4호, 145-202. (단독, KCI-IF 2018(2년): 1.64, 피인용: 9)'
+  role: 단독
+  cv_cites: 9
+  impact: 'KCI-IF 2018(2년): 1.64'
+  authors: 박대민
+  year: 2018
+  title_ko: '미디어 블록체인의 크립토이코노믹스: 스팀잇 비판과 대안 모형'
+  journal: 사이버커뮤니케이션학보
+  vol: 35권 4호, 145-202
+  lang: ko
+  kci_id: ART002421296
+  kci_cites: 9
+  doi: 10.36494/JCAS.2018.12.35.4.145
+  title_en: 'Cryptoeconomics of Media Blockchain: Critique of Steemit and Alternative Model'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 8
+  in_scholar: true
+- id: a024
+  cv_no: 24
+  group: kci
+  raw: '박대민, 서봉원, 김상현, 유재연, 송정우(2018). 유사도, 기사 공동 출현, 정보원에 기초한 뉴스 문장연결망 분석 알고리즘 제안. <커뮤니케이션이론>, 14권 3호. 5-57. (1저자, KCI-IF 2020(2년): 1.62, 피인용: 3)'
+  role: 1저자
+  cv_cites: 3
+  impact: 'KCI-IF 2020(2년): 1.62'
+  authors: 박대민, 서봉원, 김상현, 유재연, 송정우
+  year: 2018
+  title_ko: 유사도, 기사 공동 출현, 정보원에 기초한 뉴스 문장연결망 분석 알고리즘 제안
+  journal: 커뮤니케이션이론
+  vol: 14권 3호. 5-57
+  lang: ko
+  kci_id: ART002383963
+  kci_cites: 3
+  doi: 10.20879/ct.2018.14.3.005
+  title_en: A News Sentence Network Analysis Algorithm Based on Similarity, Cooccurrence, and News Sources
+  title_en_source: KCI
+  role_label: 제1저자
+  gs_cites: 0
+  in_scholar: true
+- id: a025
+  cv_no: 25
+  group: kci
+  raw: '홍석경, 박대민, 박소정(2017). 한류 연구의 지식연결망 분석. <한국언론학보>, 61권 6호. 318-353. (교신 저자, KCI-IF 2017(2년): 1.81, 피인용: 20)'
+  role: 교신저자
+  cv_cites: 20
+  impact: 'KCI-IF 2017(2년): 1.81'
+  authors: 홍석경, 박대민, 박소정
+  year: 2017
+  title_ko: 한류 연구의 지식연결망 분석
+  journal: 한국언론학보
+  vol: 61권 6호. 318-353
+  lang: ko
+  kci_id: ART002293522
+  kci_cites: 20
+  doi: 10.20879/kjjcs.2017.61.6.010
+  title_en: Knowledge Network Analysis on Hallyu Research
+  title_en_source: KCI
+  role_label: 교신저자
+  gs_cites: 13
+  in_scholar: true
+- id: a026
+  cv_no: 26
+  group: kci
+  raw: '박대민(2016). 장기 시계열 내용 분석을 위한 뉴스 빅데이터 분석의 활용 가능성: 100만 건 기사의 정보원과 주제로 본 신문 26년. <한국언론학보>, 60권 5호, 353-407. (단독, KCI-IF 2016(2년): 1.75, 피인용: 54)'
+  role: 단독
+  cv_cites: 54
+  impact: 'KCI-IF 2016(2년): 1.75'
+  authors: 박대민
+  year: 2016
+  title_ko: '장기 시계열 내용 분석을 위한 뉴스 빅데이터 분석의 활용 가능성: 100만 건 기사의 정보원과 주제로 본 신문 26년'
+  journal: 한국언론학보
+  vol: 60권 5호, 353-407
+  lang: ko
+  kci_id: ART002161296
+  kci_cites: 54
+  doi: 10.20879/kjjcs.2016.60.5.013
+  title_en: 'Automated Time Series Content Analysis with News Big Data Analytics: Analyzing Sources and Quotes in One Million News Articles for 26 Years'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 47
+  in_scholar: true
+- id: a027
+  cv_no: 27
+  group: kci
+  raw: 'Park, D., Kim, G., & On, B. (2016). Understanding the network fundamentals of the news sources associated with a specific topic. Information Sciences. 327, 32-52. (1저자, SCI Q1, JCR-IF 2016(2년): 4.832, 피인용: 11)'
+  role: 1저자
+  cv_cites: 11
+  impact: 'JCR-IF 2016(2년): 4.832'
+  indexing: SCI Q1
+  authors: Park, D., Kim, G., & On, B.
+  year: 2016
+  lang: en
+  title_en: Understanding the network fundamentals of the news sources associated with a specific topic
+  journal: Information Sciences
+  vol: 327, 32-52
+  role_label: 제1저자
+  gs_cites: 10
+  in_scholar: true
+- id: a028
+  cv_no: 28
+  group: kci
+  raw: '박대민, 오세욱(2016). 방송 뉴스 빅데이터 분석의 가능성. <방송문화연구>, 28권 1호, 7-51. (1저자, KCI-IF 2016(2년): 1.95, 피인용: 12)'
+  role: 1저자
+  cv_cites: 12
+  impact: 'KCI-IF 2016(2년): 1.95'
+  authors: 박대민, 오세욱
+  year: 2016
+  title_ko: 방송 뉴스 빅데이터 분석의 가능성
+  journal: 방송문화연구
+  vol: 28권 1호, 7-51
+  lang: ko
+  kci_id: ART002122868
+  kci_cites: 12
+  doi: 10.22854/sbc.2016.28.1.7
+  title_en: Big Data Analytics of Broadcasting News
+  title_en_source: KCI
+  role_label: 제1저자
+  gs_cites: 6
+  in_scholar: true
+- id: a029
+  cv_no: 29
+  group: kci
+  raw: '박대민(2016). 뉴스 기사의 자연어처리: <뉴스소스 베타>를 중심으로. <커뮤니케이션이론>, 12권 1호, 4-52. (단독, KCI-IF 2016(2년): 1.36, 피인용: 34)'
+  role: 단독
+  cv_cites: 34
+  impact: 'KCI-IF 2016(2년): 1.36'
+  authors: 박대민
+  year: 2016
+  title_ko: '뉴스 기사의 자연어처리: <뉴스소스 베타>를 중심으로'
+  journal: 커뮤니케이션이론
+  vol: 12권 1호, 4-52
+  lang: ko
+  kci_id: ART002090283
+  kci_cites: 34
+  title_en: 'Natural Language Processing of News Articles: A Case of ‘NewsSource beta’'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 36
+  in_scholar: true
+- id: a030
+  cv_no: 30
+  group: kci
+  raw: '박대민(2015). 사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석. <한국언론학보>, 59권 5호, 121-151. (단독, KCI-IF 2015(2년): 1.96, 피인용: 32)'
+  role: 단독
+  cv_cites: 32
+  impact: 'KCI-IF 2015(2년): 1.96'
+  authors: 박대민
+  year: 2015
+  title_ko: '사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석'
+  journal: 한국언론학보
+  vol: 59권 5호, 121-151
+  lang: ko
+  kci_id: ART002045267
+  kci_cites: 32
+  title_en: 'A Study of Double Validity Claims in Quotations: News Source Network Analysis of News on the Four Major Rivers Project in the Dong-A Ilbo and the Hankyoreh'
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 21
+  in_scholar: true
+- id: a031
+  cv_no: 31
+  group: kci
+  raw: '박대민, 박진우(2015). 양적 완화 정책에 대한 국내 언론 보도의 정보원 및 인용문 분석: 경제 저널리즘의 신자유주의적 경향에 대한 비판적 고찰. <한국언론학보>, 59권 1호, 37-61. (1저자, KCI-IF 2017(2년): 1.96, 피인용: 15)'
+  role: 1저자
+  cv_cites: 15
+  impact: 'KCI-IF 2017(2년): 1.96'
+  authors: 박대민, 박진우
+  year: 2015
+  title_ko: '양적 완화 정책에 대한 국내 언론 보도의 정보원 및 인용문 분석: 경제 저널리즘의 신자유주의적 경향에 대한 비판적 고찰'
+  journal: 한국언론학보
+  vol: 59권 1호, 37-61
+  lang: ko
+  kci_id: ART001966413
+  kci_cites: 15
+  title_en: 'Analysis of News Sources and Quotations in Korean Media Reports on the Quantitative Easing Policy: Critics on the Neo-Liberalistic Tendency of the Economic Journalism'
+  title_en_source: KCI
+  role_label: 제1저자
+  gs_cites: 12
+  in_scholar: true
+- id: a032
+  cv_no: 32
+  group: kci
+  raw: '박대민(2014). 시장 자유주의 통치성의 계보학: 1980년대 이후 선호하는 인간의 통치로서 금융통치성의 대두. <커뮤니케이션이론>, 10권 4호, 224-262. (단독, KCI-IF 2014(2년): 1.24, 피인용: 13)'
+  role: 단독
+  cv_cites: 13
+  impact: 'KCI-IF 2014(2년): 1.24'
+  authors: 박대민
+  year: 2014
+  title_ko: '시장 자유주의 통치성의 계보학: 1980년대 이후 선호하는 인간의 통치로서 금융통치성의 대두'
+  journal: 커뮤니케이션이론
+  vol: 10권 4호, 224-262
+  lang: ko
+  kci_id: ART001936157
+  kci_cites: 13
+  title_en: Financial Governmentality as Market Liberal Governmentality since 1980s
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 11
+  in_scholar: true
+- id: a033
+  cv_no: 33
+  group: kci
+  raw: '박대민, 김기남, 강남용, 서봉원, 하효지, 온병원(2014). 저널리즘 가치에 기초한 알고리즘을 이용한 뉴스의 시각화. <한국HCI학회 논문지>, 9권 2호, 5-12. (1저자, KCI-IF 2014(2년): 0.47, 피인용: 3)'
+  role: 1저자
+  cv_cites: 3
+  impact: 'KCI-IF 2014(2년): 0.47'
+  authors: 박대민, 김기남, 강남용, 서봉원, 하효지, 온병원
+  year: 2014
+  title_ko: 저널리즘 가치에 기초한 알고리즘을 이용한 뉴스의 시각화
+  journal: 한국HCI학회 논문지
+  vol: 9권 2호, 5-12
+  lang: ko
+  kci_id: ART001929438
+  kci_cites: 3
+  title_en: A News Visualization Based on an Algorithm by Journalistic Values
+  title_en_source: KCI
+  role_label: 제1저자
+  gs_cites: 3
+  in_scholar: true
+- id: a034
+  cv_no: 34
+  group: kci
+  raw: '박대민, 최순욱(2014). 컴퓨터 게임에 나타난 통치 메커니즘의 표상: 전략 시뮬레이션게임 ‘삼국지 3’의 사례. <사이버커뮤니케이션학보>, 31권 3호, 53-94. (1저자, KCI-IF 2014(2년): 2.3, 피인용: 0)'
+  role: 1저자
+  cv_cites: 0
+  impact: 'KCI-IF 2014(2년): 2.3'
+  authors: 박대민, 최순욱
+  year: 2014
+  title_ko: '컴퓨터 게임에 나타난 통치 메커니즘의 표상: 전략 시뮬레이션게임 ‘삼국지 3’의 사례'
+  journal: 사이버커뮤니케이션학보
+  vol: 31권 3호, 53-94
+  lang: ko
+  kci_id: ART001913486
+  kci_cites: 0
+  title_en: 'Representation of Governmental Mechanism in Computer Games: A Case of <Romance of Three Kingdoms>'
+  title_en_source: KCI
+  role_label: 제1저자
+  gs_cites: 0
+  in_scholar: true
+- id: a035
+  cv_no: 35
+  group: kci
+  raw: '박대민(2014). 하버마스, 루만, 들뢰즈, 가타리의 이론을 통한 일반 대중매체 체계이론의 제안. <한국언론정보학보>, 67호, 119-151. (단독, KCI-IF 2014(2년): 1.47, 피인용: 3)'
+  role: 단독
+  cv_cites: 3
+  impact: 'KCI-IF 2014(2년): 1.47'
+  authors: 박대민
+  year: 2014
+  title_ko: 하버마스, 루만, 들뢰즈, 가타리의 이론을 통한 일반 대중매체 체계이론의 제안
+  journal: 한국언론정보학보
+  vol: 67호, 119-151
+  lang: ko
+  kci_id: ART001900245
+  kci_cites: 3
+  title_en: The General Mass Media System Theory Based on Theories of Habermas, Luhmann, Deleuze, Guattari, and Derrida
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 2
+  in_scholar: true
+- id: a036
+  cv_no: 36
+  group: kci
+  raw: '박대민(2014). 뉴스 정보원 인용에서의 폭발성과 언론의 편향성. <커뮤니케이션 이론>, 10권 1호, 295-324. (단독, KCI-IF 2014(2년): 1.24, 피인용: 22)'
+  role: 단독
+  cv_cites: 22
+  impact: 'KCI-IF 2014(2년): 1.24'
+  authors: 박대민
+  year: 2014
+  title_ko: 뉴스 정보원 인용에서의 폭발성과 언론의 편향성
+  journal: 커뮤니케이션 이론
+  vol: 10권 1호, 295-324
+  lang: ko
+  kci_id: ART001858535
+  kci_cites: 22
+  title_en: Biases by Bursts of Quoting Sources in Journalism
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 20
+  in_scholar: true
+- id: a037
+  cv_no: 37
+  group: kci
+  raw: '박대민(2014). 금융에 관한 문화연구를 위한 시론: 금융시장과 생활세계 간의 경계에 대한 탐구를 위하여. <한국언론학보>, 58권 1호, 95-122. (KCI-IF 2014(2년): 1.94, 피인용: 8)'
+  cv_cites: 8
+  impact: 'KCI-IF 2014(2년): 1.94'
+  authors: 박대민
+  year: 2014
+  title_ko: '금융에 관한 문화연구를 위한 시론: 금융시장과 생활세계 간의 경계에 대한 탐구를 위하여'
+  journal: 한국언론학보
+  vol: 58권 1호, 95-122
+  lang: ko
+  kci_id: ART001853231
+  kci_cites: 8
+  title_en: 'An Essay on Cultural Studies of Finance: Pioneering a Boundary between the Finance Market and the Life World'
+  title_en_source: KCI
+  gs_cites: 8
+  in_scholar: true
+- id: a038
+  cv_no: 38
+  group: kci
+  raw: '박대민(2013). 뉴스 기사의 빅데이터 분석 방법으로서 뉴스 정보원 연결망 분석. <한국언론학보>, 57권 6호, 233-261. (단독, KCI-IF 2013(2년): 2.57, 피인용: 72)'
+  role: 단독
+  cv_cites: 72
+  impact: 'KCI-IF 2013(2년): 2.57'
+  authors: 박대민
+  year: 2013
+  title_ko: 뉴스 기사의 빅데이터 분석 방법으로서 뉴스 정보원 연결망 분석
+  journal: 한국언론학보
+  vol: 57권 6호, 233-261
+  lang: ko
+  kci_id: ART001839872
+  kci_cites: 72
+  title_en: News Source Network Analysis as Big Data Analytics of News Articles
+  title_en_source: KCI
+  role_label: 단독저자
+  gs_cites: 59
+  in_scholar: true
+- id: a039
+  cv_no: 39
+  group: kci
+  raw: '박대민, 이중식(2010). 사회적 과학기술 발전을 위한 새로운 시민참여모형: 온라인과학상점. <커뮤니케이션이론>, 6권 2호, 6-47. (1저자, KCI-IF 2010(2년): 1.9, 피인용: 9)'
+  role: 1저자
+  cv_cites: 9
+  impact: 'KCI-IF 2010(2년): 1.9'
+  authors: 박대민, 이중식
+  year: 2010
+  title_ko: '사회적 과학기술 발전을 위한 새로운 시민참여모형: 온라인과학상점'
+  journal: 커뮤니케이션이론
+  vol: 6권 2호, 6-47
+  lang: ko
+  kci_id: ART001501204
+  kci_cites: 9
+  title_en: 'Online Science Shop: An Improved Participatory Model for Social Science and Technology'
+  title_en_source: KCI
+  role_label: 제1저자
+  gs_cites: 5
+  in_scholar: true
+- id: a040
+  cv_no: 40
+  group: other
+  raw: 'Bai, G., Wu, C., & Park, D. (2025). Perceptions of China in South Korean broadcast media: Bifurcated frames of politics and economy. Journal of Asian Governance, 2(4), 31–63. (공동교신, 비등재, 피인용: 0) https://doi.org/10.63851/001c.154118.'
+  role: 공동교신
+  cv_cites: 0
+  doi: 10.63851/001c.154118
+  authors: Bai, G., Wu, C., & Park, D.
+  year: 2025
+  lang: en
+  title_en: 'Perceptions of China in South Korean broadcast media: Bifurcated frames of politics and economy'
+  journal: Journal of Asian Governance
+  vol: 2(4), 31–63
+  role_label: 공동교신저자
+  gs_cites: 2
+  in_scholar: true
+- id: a041
+  cv_no: 41
+  group: other
+  raw: 'You, J., Park, D., Song, J., & Suh, B. (2022). A labeling task design for supporting algorithmic needs: Facilitating worker diversity and reducing AI Bias. arXiv:2205.08076. (2저자, 비등재, 피인용: 0)'
+  role: 2저자
+  cv_cites: 0
+  authors: You, J., Park, D., Song, J., & Suh, B.
+  year: 2022
+  lang: en
+  title_en: 'A labeling task design for supporting algorithmic needs: Facilitating worker diversity and reducing AI Bias. arXiv:2205.08076.'
+  role_label: 제2저자
+  journal: arXiv
+  vol: arXiv:2205.08076
+  gs_cites: null
+  in_scholar: false
+- id: a042
+  cv_no: 42
+  group: other
+  raw: '김옥태, 박대민(2016). 뉴스 빅데이터 분석을 통해 본 아동 담론 10년. <통합인문학연구>, 8권 2호, 63-87. (교신, 비등재, 피인용: 0)'
+  role: 교신
+  cv_cites: 0
+  authors: 김옥태, 박대민
+  year: 2016
+  title_ko: 뉴스 빅데이터 분석을 통해 본 아동 담론 10년
+  journal: 통합인문학연구
+  vol: 8권 2호, 63-87
+  lang: ko
+  role_label: 교신저자
+  gs_cites: 0
+  in_scholar: true
+- id: a043
+  cv_no: 43
+  group: other
+  raw: '박대민(2016). 신문의 미래: 빅데이터가 된 뉴스. <도서관>, 390호. 96-121. (단독, 비등재, 피인용: 0)'
+  role: 단독
+  cv_cites: 0
+  authors: 박대민
+  year: 2016
+  title_ko: '신문의 미래: 빅데이터가 된 뉴스'
+  journal: 도서관
+  vol: 390호. 96-121
+  lang: ko
+  role_label: 단독저자
+  gs_cites: null
+  in_scholar: false
+books:
+- id: b001
+  raw: '박대민(2024). <미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로 (방송문화진흥총서 238)>. 서울: 율곡출판사. (ISBN: 9791191812695, 2024년 세종도서 학술부문 추천도서)'
+  authors: 박대민
+  date: '2024'
+  year: 2024
+  title_ko: '미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로 (방송문화진흥총서 238)'
+  publisher: '서울: 율곡출판사'
+  isbn: '9791191812695'
+  award: 2024년 세종도서 학술부문 추천도서
+  gs_cites: 0
+  in_scholar: true
+- id: b002
+  raw: '유경한, 박대민 (2022.10.31). <블록체인 기반 신문사 비즈니스 모델>. 서울: 한국언론진흥재단. (ISBN: 9788957116449)'
+  authors: 유경한, 박대민
+  date: 2022.10.31
+  year: 2022
+  title_ko: 블록체인 기반 신문사 비즈니스 모델
+  publisher: '서울: 한국언론진흥재단'
+  isbn: '9788957116449'
+  gs_cites: 1
+  in_scholar: true
+- id: b003
+  raw: '공훈의, 박대민(2019.7.25). <미디어 혁신과 뉴스스토리텔링>. 서울: 한국방송통신대학교출판문화원. (ISBN: 9788920034008)'
+  authors: 공훈의, 박대민
+  date: 2019.7.25
+  year: 2019
+  title_ko: 미디어 혁신과 뉴스스토리텔링
+  publisher: '서울: 한국방송통신대학교출판문화원'
+  isbn: '9788920034008'
+  gs_cites: null
+  in_scholar: false
+- id: b004
+  raw: '박대민, 명승은(2018.10.31). <미디어 블록체인, 플랫폼리스의 기술>. 서울: 한국언론진흥재단. (ISBN: 9788957114995)'
+  authors: 박대민, 명승은
+  date: 2018.10.31
+  year: 2018
+  title_ko: 미디어 블록체인, 플랫폼리스의 기술
+  publisher: '서울: 한국언론진흥재단'
+  isbn: '9788957114995'
+  gs_cites: 5
+  in_scholar: true
+- id: b005
+  raw: '박대민, 박상현(2018.8.31). <뉴스 미디어 스타트업 액셀러레이터>. 서울: 한국언론진흥재단. (ISBN: 9788957114988)'
+  authors: 박대민, 박상현
+  date: 2018.8.31
+  year: 2018
+  title_ko: 뉴스 미디어 스타트업 액셀러레이터
+  publisher: '서울: 한국언론진흥재단'
+  isbn: '9788957114988'
+  gs_cites: 3
+  in_scholar: true
+- id: b006
+  raw: '박대민, 임정욱, 손재권(2017.11.30). <뉴스 미디어 스타트업: 생태계와 비즈니스 모델>. 서울: 한국언론진흥재단. (ISBN: 9788957114810)'
+  authors: 박대민, 임정욱, 손재권
+  date: 2017.11.30
+  year: 2017
+  title_ko: '뉴스 미디어 스타트업: 생태계와 비즈니스 모델'
+  publisher: '서울: 한국언론진흥재단'
+  isbn: '9788957114810'
+  gs_cites: 4
+  in_scholar: true
+- id: b007
+  raw: '박대민, 김규찬, 이소은(2017.11.30). <미디어 문화기술 활성화 방안>. 서울: 한국언론진흥재단. (ISBN: 9788957114827)'
+  authors: 박대민, 김규찬, 이소은
+  date: 2017.11.30
+  year: 2017
+  title_ko: 미디어 문화기술 활성화 방안
+  publisher: '서울: 한국언론진흥재단'
+  isbn: '9788957114827'
+  gs_cites: 3
+  in_scholar: true
+- id: b008
+  raw: '박대민, 이중식, 서봉원(2016.11.30). <사용자 참여 뉴스 빅데이터 서비스 연구>. 서울: 한국언론진흥재단. (ISBN: 9788957114315)'
+  authors: 박대민, 이중식, 서봉원
+  date: 2016.11.30
+  year: 2016
+  title_ko: 사용자 참여 뉴스 빅데이터 서비스 연구
+  publisher: '서울: 한국언론진흥재단'
+  isbn: '9788957114315'
+  gs_cites: 0
+  in_scholar: true
+- id: b009
+  raw: '박대민, 백영민, 김선호(2015.11.30). <뉴스 빅데이터 분석 시스템 연구>. 서울: 한국언론진흥재단. (ISBN: 9788957113905)'
+  authors: 박대민, 백영민, 김선호
+  date: 2015.11.30
+  year: 2015
+  title_ko: 뉴스 빅데이터 분석 시스템 연구
+  publisher: '서울: 한국언론진흥재단'
+  isbn: '9788957113905'
+  gs_cites: 10
+  in_scholar: true
+- id: b010
+  raw: '박대민, 김선호, 양정애(2014.12.10). <스마트 미디어 뉴스 생태계의 혁신 전략>. 서울: 한국언론진흥재단. (피인용: 2) (ISBN: 9788957113721)'
+  authors: 박대민, 김선호, 양정애
+  date: 2014.12.10
+  year: 2014
+  title_ko: 스마트 미디어 뉴스 생태계의 혁신 전략
+  publisher: '서울: 한국언론진흥재단'
+  isbn: '9788957113721'
+  cv_cites: 2
+  gs_cites: 7
+  in_scholar: true
+reports:
+- id: r001
+  raw: '김선호, 박대민, 박소영, 이혜림(근간). <AX 시대 저널리즘의 혁신 과제>. 서울: 한국언론진흥재단.'
+  authors: 김선호, 박대민, 박소영, 이혜림
+  date: 근간
+  year: null
+  text: '<AX 시대 저널리즘의 혁신 과제>. 서울: 한국언론진흥재단.'
+  gs_cites: null
+  in_scholar: false
+- id: r002
+  raw: '박대민, 김창욱, 오창학, 이상규(2026.2). <2024-25년 국내 과학 언론 보도 현황 통계 조사>. 서울: 한국과학창의재단.'
+  authors: 박대민, 김창욱, 오창학, 이상규
+  date: '2026.2'
+  year: 2026
+  text: '<2024-25년 국내 과학 언론 보도 현황 통계 조사>. 서울: 한국과학창의재단.'
+  gs_cites: null
+  in_scholar: false
+- id: r003
+  raw: '박대민, 최순욱(2025.12). <AI 시대 연합뉴스의 기사는 어떻게 달라져야 하나>. 서울: 뉴스통신진흥회.'
+  authors: 박대민, 최순욱
+  date: '2025.12'
+  year: 2025
+  text: '<AI 시대 연합뉴스의 기사는 어떻게 달라져야 하나>. 서울: 뉴스통신진흥회.'
+  gs_cites: null
+  in_scholar: false
+- id: r004
+  raw: '박대민(2024.1). 4장 신뢰할 수 있는 인공지능과 인공지능 윤리. 박찬경 (편), <인공지능 시대의 윤리 또는 윤리적 인공지능: 기술, 정책, 철학>. 대구: 대구경북지역혁신플랫폼 전자정보기기사업단. URL: https://aiethics.netlify.app/tai.'
+  authors: 박대민
+  date: '2024.1'
+  year: 2024
+  text: '4장 신뢰할 수 있는 인공지능과 인공지능 윤리. 박찬경 (편), <인공지능 시대의 윤리 또는 윤리적 인공지능: 기술, 정책, 철학>. 대구: 대구경북지역혁신플랫폼 전자정보기기사업단. URL: https://aiethics.netlify.app/tai.'
+  gs_cites: null
+  in_scholar: false
+- id: r005
+  raw: '박대민(2017.5). 중국 보도 10년: 뉴스 빅데이터 분석으로 본 10대 사건. <Media Issue>, 3권 5호. 서울: 한국언론진흥재단.'
+  authors: 박대민
+  date: '2017.5'
+  year: 2017
+  text: '중국 보도 10년: 뉴스 빅데이터 분석으로 본 10대 사건. <Media Issue>, 3권 5호. 서울: 한국언론진흥재단.'
+  gs_cites: 0
+  in_scholar: true
+- id: r006
+  raw: '박대민(2016). 4장 인터넷 뉴스 빅데이터 분석. <2016 인터넷 언론 백서>, 85-142. 서울: 한국언론진흥재단. (북 챕터)'
+  authors: 박대민
+  date: '2016'
+  year: 2016
+  text: '4장 인터넷 뉴스 빅데이터 분석. <2016 인터넷 언론 백서>, 85-142. 서울: 한국언론진흥재단. (북 챕터)'
+  gs_cites: null
+  in_scholar: false
+- id: r007
+  raw: '박대민(2016.12) 경제위기 시기 보도의 뉴스 빅데이터 분석: 외환위기와 금융위기. <News Big Data Analytics & Insights>, 1권 5호. 서울: 한국언론진흥재단.'
+  authors: 박대민
+  date: '2016.12'
+  year: 2016
+  text: '경제위기 시기 보도의 뉴스 빅데이터 분석: 외환위기와 금융위기. <News Big Data Analytics & Insights>, 1권 5호. 서울: 한국언론진흥재단.'
+  gs_cites: null
+  in_scholar: false
+- id: r008
+  raw: '박대민(2016.12) 뉴스 빅데이터로 본 아동 보도 20년: ‘결식아동’에서 ‘성범죄’를 거쳐 ‘아동학대’로. <News Big Data Analytics & Insights>, 1권 4호. 서울: 한국언론진흥재단.'
+  authors: 박대민
+  date: '2016.12'
+  year: 2016
+  text: '뉴스 빅데이터로 본 아동 보도 20년: ‘결식아동’에서 ‘성범죄’를 거쳐 ‘아동학대’로. <News Big Data Analytics & Insights>, 1권 4호. 서울: 한국언론진흥재단.'
+  gs_cites: null
+  in_scholar: false
+- id: r009
+  raw: '박대민, 이규탁(2016.9). 한류 16년: 뉴스 빅데이터로 본 한류 보도, 지금은 케이팝 시대. <News Big Data Analytics & Insights>, 1권 3호. 서울: 한국언론진흥재단.'
+  authors: 박대민, 이규탁
+  date: '2016.9'
+  year: 2016
+  text: '한류 16년: 뉴스 빅데이터로 본 한류 보도, 지금은 케이팝 시대. <News Big Data Analytics & Insights>, 1권 3호. 서울: 한국언론진흥재단.'
+  gs_cites: 0
+  in_scholar: true
+- id: r010
+  raw: '박대민, 오세욱(2016.6). 인공지능 21년: 뉴스 빅데이터로 본 인공지능의 역사. <News Big Data Analytics & Insights>, 1권 2호. 서울: 한국언론진흥재단.'
+  authors: 박대민, 오세욱
+  date: '2016.6'
+  year: 2016
+  text: '인공지능 21년: 뉴스 빅데이터로 본 인공지능의 역사. <News Big Data Analytics & Insights>, 1권 2호. 서울: 한국언론진흥재단.'
+  gs_cites: 0
+  in_scholar: true
+- id: r011
+  raw: '박대민(2016.4). 신문 26년: 뉴스 빅데이터로 본 신문 보도의 역사. <News Big Data Analytics & Insights>, 1권 1호. 서울: 한국언론진흥재단.'
+  authors: 박대민
+  date: '2016.4'
+  year: 2016
+  text: '신문 26년: 뉴스 빅데이터로 본 신문 보도의 역사. <News Big Data Analytics & Insights>, 1권 1호. 서울: 한국언론진흥재단.'
+  gs_cites: 0
+  in_scholar: true
+- id: r012
+  raw: '김선호, 박대민, 오세욱(2015.12). 6장 스트럭처 저널리즘, 데이터 저널리즘을 넘어서. <2015 해외 미디어 동향>. 213-255. 서울: 한국언론진흥재단. (북 챕터)'
+  authors: 김선호, 박대민, 오세욱
+  date: '2015.12'
+  year: 2015
+  text: '6장 스트럭처 저널리즘, 데이터 저널리즘을 넘어서. <2015 해외 미디어 동향>. 213-255. 서울: 한국언론진흥재단. (북 챕터)'
+  gs_cites: null
+  in_scholar: false
+- id: r013
+  raw: '박대민(2015.11). 신문에서 본 IT용어 100단어 풀이. <Media Issue>, 1권 17호. 서울: 한국언론진흥재단.'
+  authors: 박대민
+  date: '2015.11'
+  year: 2015
+  text: '신문에서 본 IT용어 100단어 풀이. <Media Issue>, 1권 17호. 서울: 한국언론진흥재단.'
+  gs_cites: 0
+  in_scholar: true
+- id: r014
+  raw: '박대민, 최민재 편(2015). <쉽게 풀어 쓴 IT용어사전 365>. 서울: 한국언론진흥재단.'
+  authors: 박대민, 최민재 편
+  date: '2015'
+  year: 2015
+  text: '<쉽게 풀어 쓴 IT용어사전 365>. 서울: 한국언론진흥재단.'
+  gs_cites: null
+  in_scholar: false
+- id: r015
+  raw: '박대민, 김선호(2015.9). 청년실업: 언론보도와 국민인식. <Media Issue>, 1권 14호. 서울: 한국언론진흥재단.'
+  authors: 박대민, 김선호
+  date: '2015.9'
+  year: 2015
+  text: '청년실업: 언론보도와 국민인식. <Media Issue>, 1권 14호. 서울: 한국언론진흥재단.'
+  gs_cites: 2
+  in_scholar: true
+- id: r016
+  raw: '박대민(2015.8). 망언의 네트워크: 신문 뉴스 빅데이터 분석으로 본 일본 망언 보도 10년사. <Media Issue>, 1권 12호. 서울: 한국언론진흥재단.'
+  authors: 박대민
+  date: '2015.8'
+  year: 2015
+  text: '망언의 네트워크: 신문 뉴스 빅데이터 분석으로 본 일본 망언 보도 10년사. <Media Issue>, 1권 12호. 서울: 한국언론진흥재단.'
+  gs_cites: 2
+  in_scholar: true
+- id: r017
+  raw: 'Riordan, K.(2014.9). Accuracy, independence, and impartiality: How legacy media and digital natives approach standards in the digital age. 박대민, 양정애, 김선호 역(2015.1.) <디지털 시대의 저널리즘 원칙>. 한국언론진흥재단. (공동책임번역).'
+  authors: Riordan, K.
+  date: '2014.9'
+  year: 2014
+  text: 'Accuracy, independence, and impartiality: How legacy media and digital natives approach standards in the digital age. 박대민, 양정애, 김선호 역(2015.1.) <디지털 시대의 저널리즘 원칙>. 한국언론진흥재단. (공동책임번역).'
+  gs_cites: null
+  in_scholar: false
+conferences:
+- id: c001
+  raw: '박대민 (2026.12). AI 시대 뉴스 콘텐츠의 가치와 언론사의 저작권 사업 추진 방안. 서울: 여의도 FKI타워 루비홀.'
+  authors: 박대민
+  date: '2026.12'
+  year: 2026
+  text: 'AI 시대 뉴스 콘텐츠의 가치와 언론사의 저작권 사업 추진 방안. 서울: 여의도 FKI타워 루비홀.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c002
+  raw: '박대민, 박소영(2026.12). 저널리즘 AX 전략. 사이버커뮤니케이션학회 가을철정기학술대회. 서울: 한양대학교.'
+  authors: 박대민, 박소영
+  date: '2026.12'
+  year: 2026
+  text: '저널리즘 AX 전략. 사이버커뮤니케이션학회 가을철정기학술대회. 서울: 한양대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c003
+  raw: 'Park, D., Choi, J., Yoo, J., Oh, J., Jeong, S.-H., & Ihm, J. (2026, October 16–18). Political tone in South Korean news, 2016–2025: A large-scale longitudinal analysis of 12.5 million quotations using a mixture-of-experts classifier. International Conference on AI, Technology & Emerging Media (AI-TEM 2026), Hong Kong Baptist University, Hong Kong. (Top Faculty Paper Award)'
+  authors: Park, D., Choi, J., Yoo, J., Oh, J., Jeong, S.-H., & Ihm, J.
+  date: 2026, October 16–18
+  year: 2026
+  text: 'Political tone in South Korean news, 2016–2025: A large-scale longitudinal analysis of 12.5 million quotations using a mixture-of-experts classifier. International Conference on AI, Technology & Emerging Media (AI-TEM 2026), Hong Kong Baptist University, Hong Kong. (Top Faculty Paper Award)'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c004
+  raw: 'Park, D., Lee, J., & Han, Y. (2026). When capital becomes the bottleneck in the innovation supply chain: Network structure and scaling risk. European Decision Sciences Institute 2026 Annual Conference, Porto, Portugal.'
+  authors: Park, D., Lee, J., & Han, Y.
+  date: '2026'
+  year: 2026
+  text: 'When capital becomes the bottleneck in the innovation supply chain: Network structure and scaling risk. European Decision Sciences Institute 2026 Annual Conference, Porto, Portugal.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c005
+  raw: '박대민(2026.11). 저널리즘 AI 전환을 위한 노동 관점의 언론사 AI 단체협약 가이드라인. 한국언론정보학회 가을철 정기학술대회 서울: 연세대학교.'
+  authors: 박대민
+  date: '2026.11'
+  year: 2026
+  text: '저널리즘 AI 전환을 위한 노동 관점의 언론사 AI 단체협약 가이드라인. 한국언론정보학회 가을철 정기학술대회 서울: 연세대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c006
+  raw: '박대민(2026.10). 뉴스 의미연결망 시계열 분석을 위한 연결정도 중앙성의 정규화: 로그 변환 연결정도 중앙성의 기준연도 기반 Z-score 표준화 방법. 2026년 한국언론학회 가을철 정기학술대회. 경기: 아주대학교.'
+  authors: 박대민
+  date: '2026.10'
+  year: 2026
+  text: '뉴스 의미연결망 시계열 분석을 위한 연결정도 중앙성의 정규화: 로그 변환 연결정도 중앙성의 기준연도 기반 Z-score 표준화 방법. 2026년 한국언론학회 가을철 정기학술대회. 경기: 아주대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c007
+  raw: '박대민(2026.10). 뉴스 빅데이터 분석을 통해 본 한국 과학기술 보도의 IT화, 산업화, 사회화. 2026년 한국언론학회 가을철 정기학술대회. 경기: 아주대학교.'
+  authors: 박대민
+  date: '2026.10'
+  year: 2026
+  text: '뉴스 빅데이터 분석을 통해 본 한국 과학기술 보도의 IT화, 산업화, 사회화. 2026년 한국언론학회 가을철 정기학술대회. 경기: 아주대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c008
+  raw: '박대민(2026.5). 인공지능으로 증강된 소통. 한국소통학회 봄철 정기학술대회 카카오 후원세션. 경기: 중부대학교.'
+  authors: 박대민
+  date: '2026.5'
+  year: 2026
+  text: '인공지능으로 증강된 소통. 한국소통학회 봄철 정기학술대회 카카오 후원세션. 경기: 중부대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c009
+  raw: '박대민, 최종찬, 유지선, 정세훈, 임소영(2026.5). AI 기반 정치 뉴스 학습 데이터 구축 및 논조 분석. 사이버커뮤니케이션학회 봄철정기학술대회. 경주: 코모도호텔.'
+  authors: 박대민, 최종찬, 유지선, 정세훈, 임소영
+  date: '2026.5'
+  year: 2026
+  text: 'AI 기반 정치 뉴스 학습 데이터 구축 및 논조 분석. 사이버커뮤니케이션학회 봄철정기학술대회. 경주: 코모도호텔.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c010
+  raw: '박대민(2026.2). 현대 시장 자유주의 통치성 연구. 2026년 언론과사회 기획세미나. 서울: 서강대학교.'
+  authors: 박대민
+  date: '2026.2'
+  year: 2026
+  text: '현대 시장 자유주의 통치성 연구. 2026년 언론과사회 기획세미나. 서울: 서강대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c011
+  raw: '박정일, 온병원, 박대민. (2025.12). Qwen 기반 DQN 강화학습을 활용한 인용문 QA 데이터셋 최적화 연구. 2025 한국정보기술학회 추계 종합학술대회. 제주: 메종 글래드 제주. (공동교신저자, 한국정보기술학회 추계종합술학술대회 일반 부문 우수논문상)'
+  authors: 박정일, 온병원, 박대민.
+  date: '2025.12'
+  year: 2025
+  text: 'Qwen 기반 DQN 강화학습을 활용한 인용문 QA 데이터셋 최적화 연구. 2025 한국정보기술학회 추계 종합학술대회. 제주: 메종 글래드 제주. (공동교신저자, 한국정보기술학회 추계종합술학술대회 일반 부문 우수논문상)'
+  recent: true
+  gs_cites: 0
+  in_scholar: true
+- id: c012
+  raw: '박대민. (2025.11). 신유물론에서 신미디어론으로. 한국언론정보학회 가을철 정기학술대회 대주제 세션. 서울: 서울대학교.'
+  authors: 박대민.
+  date: '2025.11'
+  year: 2025
+  text: '신유물론에서 신미디어론으로. 한국언론정보학회 가을철 정기학술대회 대주제 세션. 서울: 서울대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c013
+  raw: '박대민. (2025.11). 지역 언론사의 AI 크롤러 대응: robots.txt 내용분석. 사이버커뮤니케이션학회 가을철 정기학술대회. 서울: 숙명여자대학교.'
+  authors: 박대민.
+  date: '2025.11'
+  year: 2025
+  text: '지역 언론사의 AI 크롤러 대응: robots.txt 내용분석. 사이버커뮤니케이션학회 가을철 정기학술대회. 서울: 숙명여자대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c014
+  raw: '박대민. (2025.10). AI 검색 시대의 지역 언론의 대응 방안. 춘천: 강원언론학회 세미나.'
+  authors: 박대민.
+  date: '2025.10'
+  year: 2025
+  text: 'AI 검색 시대의 지역 언론의 대응 방안. 춘천: 강원언론학회 세미나.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c015
+  raw: '박정일, 박대민, 온병원 (2025.10). 뉴스 인용문 활용 QA 데이터세트. 한국언론학회 가을철 정기학술대회. 서울: 성균관대학교. (공동교신저자)'
+  authors: 박정일, 박대민, 온병원
+  date: '2025.10'
+  year: 2025
+  text: '뉴스 인용문 활용 QA 데이터세트. 한국언론학회 가을철 정기학술대회. 서울: 성균관대학교. (공동교신저자)'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c016
+  raw: '박대민. (2025.10). 뉴스 기사의 AI 검색엔진 최적화(AIEO) 실행 전략. 한국언론학회 가을철 정기학술대회. 서울: 성균관대학교.'
+  authors: 박대민.
+  date: '2025.10'
+  year: 2025
+  text: '뉴스 기사의 AI 검색엔진 최적화(AIEO) 실행 전략. 한국언론학회 가을철 정기학술대회. 서울: 성균관대학교.'
+  recent: true
+  gs_cites: 0
+  in_scholar: true
+- id: c017
+  raw: '박대민. (2025.10). 한국 언론사의 AI 크롤러 정책: robots.txt 분석을 중심으로. 한국언론학회 가을철 정기학술대회. 서울: 성균관대학교.'
+  authors: 박대민.
+  date: '2025.10'
+  year: 2025
+  text: '한국 언론사의 AI 크롤러 정책: robots.txt 분석을 중심으로. 한국언론학회 가을철 정기학술대회. 서울: 성균관대학교.'
+  recent: true
+  gs_cites: 0
+  in_scholar: true
+- id: c018
+  raw: '박대민. (2025.8). 공공 인공지능으로서 신뢰할 수 있는 저널리즘 인공지능. 한국미디어정책학회 세미나. 서울: FKI타워 파인.'
+  authors: 박대민.
+  date: '2025.8'
+  year: 2025
+  text: '공공 인공지능으로서 신뢰할 수 있는 저널리즘 인공지능. 한국미디어정책학회 세미나. 서울: FKI타워 파인.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c019
+  raw: '박대민. (2025.5). 한국 AI 담론의 정치화: 2000-2025년 한국 AI 보도에 대한 뉴스 빅데이터 분석. 한국언론정보학회 봄철 정기학술대회 대주제 세션. 부산: 부경대학교.'
+  authors: 박대민.
+  date: '2025.5'
+  year: 2025
+  text: '한국 AI 담론의 정치화: 2000-2025년 한국 AI 보도에 대한 뉴스 빅데이터 분석. 한국언론정보학회 봄철 정기학술대회 대주제 세션. 부산: 부경대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c020
+  raw: '박대민. (2025.5). 인공지능 학습과 자동화된 내용분석을 위한 정확도와 크리펜돌프 알파 간의 환산. 한국언론학회 봄철 정기학술대회. 서울: 이화여자대학교.'
+  authors: 박대민.
+  date: '2025.5'
+  year: 2025
+  text: '인공지능 학습과 자동화된 내용분석을 위한 정확도와 크리펜돌프 알파 간의 환산. 한국언론학회 봄철 정기학술대회. 서울: 이화여자대학교.'
+  recent: true
+  gs_cites: 0
+  in_scholar: true
+- id: c021
+  raw: '박대민, 정민화, 김예지, 정세훈(2025.5). 한국 경제 보도의 논조 편향: KLUE-RoBERTa 기반 전문가 혼합 모델 이용 대규모 내용분석. 한국언론학회 봄철 정기학술대회. 서울: 이화여자대학교.'
+  authors: 박대민, 정민화, 김예지, 정세훈
+  date: '2025.5'
+  year: 2025
+  text: '한국 경제 보도의 논조 편향: KLUE-RoBERTa 기반 전문가 혼합 모델 이용 대규모 내용분석. 한국언론학회 봄철 정기학술대회. 서울: 이화여자대학교.'
+  recent: true
+  gs_cites: 0
+  in_scholar: true
+- id: c022
+  raw: '오창학, 박대민 (2025.5). 한국언론의 중국 관련 경제 뉴스 빅데이터 분석. 한국언론학회 봄철 정기학술대회. 서울: 이화여자대학교. (교신 저자)'
+  authors: 오창학, 박대민
+  date: '2025.5'
+  year: 2025
+  text: '한국언론의 중국 관련 경제 뉴스 빅데이터 분석. 한국언론학회 봄철 정기학술대회. 서울: 이화여자대학교. (교신 저자)'
+  recent: true
+  gs_cites: 0
+  in_scholar: true
+- id: c023
+  raw: '박대민(2025.2). 과학기술 문화연구를 위한 시론. 한국언론학회 미디어 블록체인 & 스타트업 연구회 신년 세미나. 대구: 경북대학교.'
+  authors: 박대민
+  date: '2025.2'
+  year: 2025
+  text: '과학기술 문화연구를 위한 시론. 한국언론학회 미디어 블록체인 & 스타트업 연구회 신년 세미나. 대구: 경북대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c024
+  raw: '박대민(2024.12). RoBERTa 기반 미세조정 모델을 활용한 경제 보도의 편향 연구. 한국커뮤니케이션학회 가을철 정기학술대회. 서울: 경희대학교.'
+  authors: 박대민
+  date: '2024.12'
+  year: 2024
+  text: 'RoBERTa 기반 미세조정 모델을 활용한 경제 보도의 편향 연구. 한국커뮤니케이션학회 가을철 정기학술대회. 서울: 경희대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c025
+  raw: '박대민(2024.11). 현대 시장 자유주의 통치성 연구: 대상, 이론, 방법, 그리고 동아시아적 의의. 한국언론정보학회 가을철 정기학술대회 대주제 세션. 서울: 연세대학교.'
+  authors: 박대민
+  date: '2024.11'
+  year: 2024
+  text: '현대 시장 자유주의 통치성 연구: 대상, 이론, 방법, 그리고 동아시아적 의의. 한국언론정보학회 가을철 정기학술대회 대주제 세션. 서울: 연세대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c026
+  raw: '박대민, 최서인, 온병원(2024.10). 경제 뉴스 분석을 위한 논조 학습데이터세트 구축 및 논조 분석을 위한 미세조정 앙상블 모델 개발. 한국언론학회 가을철 정기학술대회. 공주: 공주대학교.'
+  authors: 박대민, 최서인, 온병원
+  date: '2024.10'
+  year: 2024
+  text: '경제 뉴스 분석을 위한 논조 학습데이터세트 구축 및 논조 분석을 위한 미세조정 앙상블 모델 개발. 한국언론학회 가을철 정기학술대회. 공주: 공주대학교.'
+  recent: true
+  gs_cites: null
+  in_scholar: false
+- id: c027
+  raw: '박대민(2024.8). 나의 논문쓰기에 대하여: “한류 보도 21년: 뉴스 빅데이터로 본 한류의 산업화, 금융화, 그리고 스타트업화”를 중심으로. 한국언론정보학회 릴레이 배달 세미나. 대전: 충남대학교.'
+  authors: 박대민
+  date: '2024.8'
+  year: 2024
+  text: '나의 논문쓰기에 대하여: “한류 보도 21년: 뉴스 빅데이터로 본 한류의 산업화, 금융화, 그리고 스타트업화”를 중심으로. 한국언론정보학회 릴레이 배달 세미나. 대전: 충남대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c028
+  raw: '박대민(2024.8). 미디어 커뮤니케이션 교육의 인공지능 전환. 한국방송학회 ‘AI 시대의 미디어 교육: 새로운 개념과 방법론의 탐색’ 특별 세미나. 서울: 한국프레스센터.'
+  authors: 박대민
+  date: '2024.8'
+  year: 2024
+  text: '미디어 커뮤니케이션 교육의 인공지능 전환. 한국방송학회 ‘AI 시대의 미디어 교육: 새로운 개념과 방법론의 탐색’ 특별 세미나. 서울: 한국프레스센터.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c029
+  raw: '박한나, 박대민(2024.3). ESG 이슈에 대한 뉴스 빅데이터 분석과 언론의 역할. 한국언론학회 기업의 친환경 사회 책임 활동인 ‘환경(Environment)·사회(Social)·지배구조(Governance)’와 언론·미디어의 상생적 역할. 한국언론학회 심포지엄. 서울: 관훈클럽 정신영기금. (교신 저자)'
+  authors: 박한나, 박대민
+  date: '2024.3'
+  year: 2024
+  text: 'ESG 이슈에 대한 뉴스 빅데이터 분석과 언론의 역할. 한국언론학회 기업의 친환경 사회 책임 활동인 ‘환경(Environment)·사회(Social)·지배구조(Governance)’와 언론·미디어의 상생적 역할. 한국언론학회 심포지엄. 서울: 관훈클럽 정신영기금. (교신 저자)'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c030
+  raw: '박대민(2024.1). 미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로. 한국언론학회 미디어 블록체인 & 스타트업 연구회 인공지능(AI) 미디어 리터러시 세미나. 서울: 서강대학교'
+  authors: 박대민
+  date: '2024.1'
+  year: 2024
+  text: '미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로. 한국언론학회 미디어 블록체인 & 스타트업 연구회 인공지능(AI) 미디어 리터러시 세미나. 서울: 서강대학교'
+  recent: false
+  gs_cites: 0
+  in_scholar: true
+- id: c031
+  raw: '박대민(2023.11). 저널리즘 인공지능의 가치: 사실성과 공정성의 조건으로 투명성과 다양성. 2023년 한국언론정보학회 가을철정기학술대회 대주제 세션. 대전: 충남대학교.'
+  authors: 박대민
+  date: '2023.11'
+  year: 2023
+  text: '저널리즘 인공지능의 가치: 사실성과 공정성의 조건으로 투명성과 다양성. 2023년 한국언론정보학회 가을철정기학술대회 대주제 세션. 대전: 충남대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c032
+  raw: '박대민(2023.11). 생성 인공지능은 대중예술 작품을 창작할 수 있는가? : 미디어 인공지능의 가치로서 심미성. 2023년 한국방송학회 가을철정기학술대회 대주제 세션. 안산: 한양대학교 에리카캠퍼스.'
+  authors: 박대민
+  date: '2023.11'
+  year: 2023
+  text: '생성 인공지능은 대중예술 작품을 창작할 수 있는가? : 미디어 인공지능의 가치로서 심미성. 2023년 한국방송학회 가을철정기학술대회 대주제 세션. 안산: 한양대학교 에리카캠퍼스.'
+  recent: false
+  gs_cites: 0
+  in_scholar: true
+- id: c033
+  raw: '박대민(2023.9). 언론 신뢰도와 신뢰할 수 있는 인공지능 간 통약 가능성: 신뢰할 수 있는 인공지능 기반 저널리즘 인공지능의 모색. 2023년 언론과사회 기획세미나. 서울: 포레스트구구.'
+  authors: 박대민
+  date: '2023.9'
+  year: 2023
+  text: '언론 신뢰도와 신뢰할 수 있는 인공지능 간 통약 가능성: 신뢰할 수 있는 인공지능 기반 저널리즘 인공지능의 모색. 2023년 언론과사회 기획세미나. 서울: 포레스트구구.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c034
+  raw: '박대민(2023.5). 의미연결망은 사회연결망이 아니다: 몇 가지 방법론적 이슈들. 2023년 한국언론학회 봄철 정기학술대회. 제주: 제주신화월드. 56-57.'
+  authors: 박대민
+  date: '2023.5'
+  year: 2023
+  text: '의미연결망은 사회연결망이 아니다: 몇 가지 방법론적 이슈들. 2023년 한국언론학회 봄철 정기학술대회. 제주: 제주신화월드. 56-57.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c035
+  raw: '박대민(2022.12). 방송 동영상 활용 AI 학습데이터의 표준화: AI허브 방송 동영상 데이터셋의 클래스를 중심으로. 한국소프트웨어종합학술대회 AI데이터질개선 오픈랩 워크샵. 제주: 라마다플라자제주호텔.'
+  authors: 박대민
+  date: '2022.12'
+  year: 2022
+  text: '방송 동영상 활용 AI 학습데이터의 표준화: AI허브 방송 동영상 데이터셋의 클래스를 중심으로. 한국소프트웨어종합학술대회 AI데이터질개선 오픈랩 워크샵. 제주: 라마다플라자제주호텔.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c036
+  raw: You, J., Park, D., Song, J., & Suh, B. (2022). A Labeling Task Design for Supporting Recent Algorithmic Needs. The 2022 IEEE International Conference on Big Data Workshop MIDP-2022. Osaka, Japan, December. pp. 2689-2698, https://doi.org/10.1109/BigData55660.2022.10020415.
+  authors: You, J., Park, D., Song, J., & Suh, B.
+  date: '2022'
+  year: 2022
+  text: A Labeling Task Design for Supporting Recent Algorithmic Needs. The 2022 IEEE International Conference on Big Data Workshop MIDP-2022. Osaka, Japan, December. pp. 2689-2698, https://doi.org/10.1109/BigData55660.2022.10020415.
+  recent: false
+  gs_cites: 5
+  in_scholar: true
+- id: c037
+  raw: '박대민(2022.11). 통과하면 사실로 인정되는 인공지능을 만들 수 있는가? 설명가능한 인공지능을 통한 사실성 제도로서 언론의 재구성에 대한 시론. 2022년 언론과사회 기획세미나: 저널리즘의 정당성 위기. 서울: 포레스트구구.'
+  authors: 박대민
+  date: '2022.11'
+  year: 2022
+  text: '통과하면 사실로 인정되는 인공지능을 만들 수 있는가? 설명가능한 인공지능을 통한 사실성 제도로서 언론의 재구성에 대한 시론. 2022년 언론과사회 기획세미나: 저널리즘의 정당성 위기. 서울: 포레스트구구.'
+  recent: false
+  gs_cites: 2
+  in_scholar: true
+- id: c038
+  raw: '박대민(2022.10). 방송 동영상 활용 AI 학습데이터의 설계 및 표준화에 대한 시행 연구. 2022년 한국언론학회 가을철 정기학술대회. 서울: 서울대학교.'
+  authors: 박대민
+  date: '2022.10'
+  year: 2022
+  text: '방송 동영상 활용 AI 학습데이터의 설계 및 표준화에 대한 시행 연구. 2022년 한국언론학회 가을철 정기학술대회. 서울: 서울대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c039
+  raw: '박대민(2022.8). 제로클릭: 시각화에서 메타버스까지 디지털 영상에서 재매개를 통한 실재와 가상의 구성 비판. 제20회 문화연구캠프. 서울: 서강대학교.'
+  authors: 박대민
+  date: '2022.8'
+  year: 2022
+  text: '제로클릭: 시각화에서 메타버스까지 디지털 영상에서 재매개를 통한 실재와 가상의 구성 비판. 제20회 문화연구캠프. 서울: 서강대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c040
+  raw: '박대민, 유경한, 곽은아, 강지안(2022.5). 국내 언론사의 블록체인 기반 비즈니스모델 사례 연구. 2022년 한국언론학회 봄철 정기학술대회. 공주: 국립공주대학교.'
+  authors: 박대민, 유경한, 곽은아, 강지안
+  date: '2022.5'
+  year: 2022
+  text: '국내 언론사의 블록체인 기반 비즈니스모델 사례 연구. 2022년 한국언론학회 봄철 정기학술대회. 공주: 국립공주대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c041
+  raw: '박대민, 이규탁, 김수정, 정재호, 윤원미(2021.11). 한류 보도 21년: 뉴스 빅데이터로 본 한류의 산업화, 금융화, 그리고 스타트업화. 한국언론정보학회 2021 가을철 정기학술대회. 서울: 한국언론진흥재단 미디어연구원.'
+  authors: 박대민, 이규탁, 김수정, 정재호, 윤원미
+  date: '2021.11'
+  year: 2021
+  text: '한류 보도 21년: 뉴스 빅데이터로 본 한류의 산업화, 금융화, 그리고 스타트업화. 한국언론정보학회 2021 가을철 정기학술대회. 서울: 한국언론진흥재단 미디어연구원.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c042
+  raw: '박대민(2021.11). 방송 동영상 기반 인공지능 학습데이터 구축과 PR 분야에서 인공지능의 활용 가능성. 한국PR학회 2021 가을철 정기학술대회. 서울: 경희대학교.'
+  authors: 박대민
+  date: '2021.11'
+  year: 2021
+  text: '방송 동영상 기반 인공지능 학습데이터 구축과 PR 분야에서 인공지능의 활용 가능성. 한국PR학회 2021 가을철 정기학술대회. 서울: 경희대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c043
+  raw: '박대민(2021.11). 정보 통치성 시대의 사실성 관행. 한국언론정보학회 알고리즘 플랫폼 시대 뉴스통신사의 저널리즘 역할과 책무 세미나. 서울: 프레스센터.'
+  authors: 박대민
+  date: '2021.11'
+  year: 2021
+  text: '정보 통치성 시대의 사실성 관행. 한국언론정보학회 알고리즘 플랫폼 시대 뉴스통신사의 저널리즘 역할과 책무 세미나. 서울: 프레스센터.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c044
+  raw: '박대민, 유재연(2021.10.). 한국대중문화아카이브연구원 구축 전략. 한국 대중문화아카이브 구축: 기술, 제도, 추진 전략. 시흥: 서울대학교.'
+  authors: 박대민, 유재연
+  date: 2021.10.
+  year: 2021
+  text: '한국대중문화아카이브연구원 구축 전략. 한국 대중문화아카이브 구축: 기술, 제도, 추진 전략. 시흥: 서울대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c045
+  raw: '이성민, 이재원, 박대민, 서희정, 유용민(2021.10). 미디어 혁신의 영역으로서 정기간행물 생태계 다시 보기: 독립잡지와 뉴스레터를 중심으로. 한국언론학회 2021 가을철 정기학술대회. 춘천: 한림대학교.'
+  authors: 이성민, 이재원, 박대민, 서희정, 유용민
+  date: '2021.10'
+  year: 2021
+  text: '미디어 혁신의 영역으로서 정기간행물 생태계 다시 보기: 독립잡지와 뉴스레터를 중심으로. 한국언론학회 2021 가을철 정기학술대회. 춘천: 한림대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c046
+  raw: Park, D.(2021.5). Big Data Analytics and Media AI for Data-Driven Journalism Studies. Korean American Communication Association Program, 2021 Association for Education in Journalism and Mass Communication Annual Conference, United States, August.
+  authors: Park, D.
+  date: '2021.5'
+  year: 2021
+  text: Big Data Analytics and Media AI for Data-Driven Journalism Studies. Korean American Communication Association Program, 2021 Association for Education in Journalism and Mass Communication Annual Conference, United States, August.
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c047
+  raw: '박대민(2021.5). 기술 복제 시대의 아우라: 미디어 블록체인으로서 대체 불가능 토큰과 예술계의 탈중앙화. 한국언론학회 2021 봄철 정기학술대회. 서울: 대한상공회의소.'
+  authors: 박대민
+  date: '2021.5'
+  year: 2021
+  text: '기술 복제 시대의 아우라: 미디어 블록체인으로서 대체 불가능 토큰과 예술계의 탈중앙화. 한국언론학회 2021 봄철 정기학술대회. 서울: 대한상공회의소.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c048
+  raw: '민경영, 이동인, 박대민(2020.10). 데이터루의 지속가능한 데이터저널리즘 전략. 한국언론학회 2020 가을철 정기학술대회. 서울: 한국언론진흥재단 미디어교육원. (교신 저자)'
+  authors: 민경영, 이동인, 박대민
+  date: '2020.10'
+  year: 2020
+  text: '데이터루의 지속가능한 데이터저널리즘 전략. 한국언론학회 2020 가을철 정기학술대회. 서울: 한국언론진흥재단 미디어교육원. (교신 저자)'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c049
+  raw: '박대민(2020.10). 국내 빅데이터 거래소의 탐색적 분석: 공공성에 따른 카테고리 특성. 한국언론학회 2020 가을철 정기학술대회. 서울: 한국언론진흥재단 미디어교육원.'
+  authors: 박대민
+  date: '2020.10'
+  year: 2020
+  text: '국내 빅데이터 거래소의 탐색적 분석: 공공성에 따른 카테고리 특성. 한국언론학회 2020 가을철 정기학술대회. 서울: 한국언론진흥재단 미디어교육원.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c050
+  raw: '박대민, 변기영, 정대수(2020.7). 대용량 보도 동영상의 인공지능 학습데이터 클래스 정의. 한국언론학회 2020 봄철 정기학술대회. 대구: 경북대학교.'
+  authors: 박대민, 변기영, 정대수
+  date: '2020.7'
+  year: 2020
+  text: '대용량 보도 동영상의 인공지능 학습데이터 클래스 정의. 한국언론학회 2020 봄철 정기학술대회. 대구: 경북대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c051
+  raw: '박대민(2019.10). 미디어 스타트업 투자연결망 분석. 한국언론학회 2019 가을철 정기학술대회. 서울: 한국외국어대학교.'
+  authors: 박대민
+  date: '2019.10'
+  year: 2019
+  text: '미디어 스타트업 투자연결망 분석. 한국언론학회 2019 가을철 정기학술대회. 서울: 한국외국어대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c052
+  raw: '박대민(2019.10). 로컬 플랫폼의 역사: 플랫폼 경쟁과 플랫폼리스. 한국언론학회 로컬 플랫폼, 플랫폼의 미래 세미나. 서울: HJ비즈니스센터.'
+  authors: 박대민
+  date: '2019.10'
+  year: 2019
+  text: '로컬 플랫폼의 역사: 플랫폼 경쟁과 플랫폼리스. 한국언론학회 로컬 플랫폼, 플랫폼의 미래 세미나. 서울: HJ비즈니스센터.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c053
+  raw: '박대민(2019.5). 뉴스 빅데이터 기반 수학적 저널리즘 연구를 위한 시론. 한국언론학회 2019 봄철 정기학술대회 대주제 세션. 광주: 국립아시아문화전당.'
+  authors: 박대민
+  date: '2019.5'
+  year: 2019
+  text: '뉴스 빅데이터 기반 수학적 저널리즘 연구를 위한 시론. 한국언론학회 2019 봄철 정기학술대회 대주제 세션. 광주: 국립아시아문화전당.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c054
+  raw: Park, D.(2019). Chineseization and De-Chineseization of Fine Dust News Reporting in Korea through News Big Data Analysis. the 25^(th) Korean Society for Journalism & Study and Japan Society for Studies in Journalism and Mass Communication Joint Symposium, Seoul, Korea, July.
+  authors: Park, D.
+  date: '2019'
+  year: 2019
+  text: Chineseization and De-Chineseization of Fine Dust News Reporting in Korea through News Big Data Analysis. the 25^(th) Korean Society for Journalism & Study and Japan Society for Studies in Journalism and Mass Communication Joint Symposium, Seoul, Korea, July.
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c055
+  raw: '박대민(2018.10). 미디어 블록체인의 합리성, 플랫폼리스. 한국언론학회 2018 가을철 정기학술대회. 서울: 한양대학교.'
+  authors: 박대민
+  date: '2018.10'
+  year: 2018
+  text: '미디어 블록체인의 합리성, 플랫폼리스. 한국언론학회 2018 가을철 정기학술대회. 서울: 한양대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c056
+  raw: '박대민(2018.10). 미디어 블록체인은 어떤 문제를 해결하려 하는가? 한국소통학회 2018 가을철 정기학술대회. 서울: 한양대학교.'
+  authors: 박대민
+  date: '2018.10'
+  year: 2018
+  text: '미디어 블록체인은 어떤 문제를 해결하려 하는가? 한국소통학회 2018 가을철 정기학술대회. 서울: 한양대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c057
+  raw: '박대민(2018.5). 시장 자유주의 통치성으로서 정보통치성: 스타트업 담론의 계보학적 분석. 사이버커뮤니케이션학회 봄철 정기학술대회. 라카이샌드파인리조트, 강릉. (신진학자 우수논문상)'
+  authors: 박대민
+  date: '2018.5'
+  year: 2018
+  text: '시장 자유주의 통치성으로서 정보통치성: 스타트업 담론의 계보학적 분석. 사이버커뮤니케이션학회 봄철 정기학술대회. 라카이샌드파인리조트, 강릉. (신진학자 우수논문상)'
+  recent: false
+  gs_cites: 4
+  in_scholar: true
+- id: c058
+  raw: '박대민(2018.5). 미디어 혁신을 위한 블록체인: 블록체인 기반 미디어 스타트업 네트워크 구상. 한국언론정보학회 봄철 정기학술대회. 서울: 한국예술종합학교.'
+  authors: 박대민
+  date: '2018.5'
+  year: 2018
+  text: '미디어 혁신을 위한 블록체인: 블록체인 기반 미디어 스타트업 네트워크 구상. 한국언론정보학회 봄철 정기학술대회. 서울: 한국예술종합학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c059
+  raw: '박대민(2018.1). 미디어 스타트업의 비즈니스 모델링: 미디어 비즈니스 모델 삼각형. 한국HCI학술대회, 하이원리조트 컨벤션센터, 정선.'
+  authors: 박대민
+  date: '2018.1'
+  year: 2018
+  text: '미디어 스타트업의 비즈니스 모델링: 미디어 비즈니스 모델 삼각형. 한국HCI학술대회, 하이원리조트 컨벤션센터, 정선.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c060
+  raw: '박대민(2017.11.17). 정보통치성 시대의 뉴스 미디어 스타트업. 정보통신정책학회 가을철 정기학술대회, 서울: 서울상공회의소.'
+  authors: 박대민
+  date: 2017.11.17
+  year: 2017
+  text: '정보통치성 시대의 뉴스 미디어 스타트업. 정보통신정책학회 가을철 정기학술대회, 서울: 서울상공회의소.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c061
+  raw: 'Park, D., & Kim, O.(2017). The child must be protected: News big data analysis of reporting children in Korean media for 20 years. 2017 Association for Education in Journalism and Mass Communication Annual Conference, Chicago, United States, August.'
+  authors: Park, D., & Kim, O.
+  date: '2017'
+  year: 2017
+  text: 'The child must be protected: News big data analysis of reporting children in Korean media for 20 years. 2017 Association for Education in Journalism and Mass Communication Annual Conference, Chicago, United States, August.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c062
+  raw: '박대민(2017.6). 의미연결망 분석을 이용한 자동화된 담론분석 방법. 한국헬스커뮤니케이션학회 전기 정기학술대회. 서울: 서강대학교.'
+  authors: 박대민
+  date: '2017.6'
+  year: 2017
+  text: '의미연결망 분석을 이용한 자동화된 담론분석 방법. 한국헬스커뮤니케이션학회 전기 정기학술대회. 서울: 서강대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c063
+  raw: 'Park, D., & Lee, G.(2017). Hallyu, 16 years: Politicalization of Hallyu through automated discourse analysis, 2017 Inter Asia Cultural Studies Conference, Seoul, Korea, July.'
+  authors: Park, D., & Lee, G.
+  date: '2017'
+  year: 2017
+  text: 'Hallyu, 16 years: Politicalization of Hallyu through automated discourse analysis, 2017 Inter Asia Cultural Studies Conference, Seoul, Korea, July.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c064
+  raw: Hong, S., Park, D., Ryoo, K., & Park, S.(2017). Comparative analysis of Academic Discourse on Hallyu between Korean Journals and English Journals. 2017 Inter Asia Cultural Studies Conference, Seoul, Korea, July. (Corresponding author)
+  authors: Hong, S., Park, D., Ryoo, K., & Park, S.
+  date: '2017'
+  year: 2017
+  text: Comparative analysis of Academic Discourse on Hallyu between Korean Journals and English Journals. 2017 Inter Asia Cultural Studies Conference, Seoul, Korea, July. (Corresponding author)
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c065
+  raw: '정용국, 박대민(2016.6). 신문, 뉴스에 나타난 아동의 모습. 한국방송통신대학교 통합인문학연구소 15회 정기학술대회. 서울: 한국방송통신대학교. (교신저자)'
+  authors: 정용국, 박대민
+  date: '2016.6'
+  year: 2016
+  text: '신문, 뉴스에 나타난 아동의 모습. 한국방송통신대학교 통합인문학연구소 15회 정기학술대회. 서울: 한국방송통신대학교. (교신저자)'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c066
+  raw: '박대민(2016.5). 뉴스 빅데이터 혁신 생태계의 가능성. 한국언론정보학회 봄철 정기학술대회, 안산: 한양대학교 에리카캠퍼스.'
+  authors: 박대민
+  date: '2016.5'
+  year: 2016
+  text: '뉴스 빅데이터 혁신 생태계의 가능성. 한국언론정보학회 봄철 정기학술대회, 안산: 한양대학교 에리카캠퍼스.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c067
+  raw: '박대민(2016.5.). 신문 26년: 150만 건 기사의 뉴스 빅데이터 분석을 통해 본 언론의 복합적 편향성. 한국언론학회 봄철 정기학술대회, 서울: 이화여자대학교.'
+  authors: 박대민
+  date: 2016.5.
+  year: 2016
+  text: '신문 26년: 150만 건 기사의 뉴스 빅데이터 분석을 통해 본 언론의 복합적 편향성. 한국언론학회 봄철 정기학술대회, 서울: 이화여자대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c068
+  raw: '박대민, 오세욱(2016.4.). 방송 뉴스 빅데이터 분석의 가능성. 한국방송학회 봄철 정기학술대회, 전주: 전북대학교.'
+  authors: 박대민, 오세욱
+  date: 2016.4.
+  year: 2016
+  text: '방송 뉴스 빅데이터 분석의 가능성. 한국방송학회 봄철 정기학술대회, 전주: 전북대학교.'
+  recent: false
+  gs_cites: 6
+  in_scholar: true
+- id: c069
+  raw: 'Park, D.(2016). Toward a debating machine: A news sentence network analysis algorithm based on similarity and cooccurrence. In Proceedings of HCI Korea 2016, (pp. 491-498). Hanbit Media, Inc..'
+  authors: Park, D.
+  date: '2016'
+  year: 2016
+  text: 'Toward a debating machine: A news sentence network analysis algorithm based on similarity and cooccurrence. In Proceedings of HCI Korea 2016, (pp. 491-498). Hanbit Media, Inc..'
+  recent: false
+  gs_cites: 1
+  in_scholar: true
+- id: c070
+  raw: '박대민(2015.11.). News media network analysis: Comparing media systems mathematically by news sources. 사이버커뮤니케이션학회 가을철 정기학술대회. 서울: 서울대학교.'
+  authors: 박대민
+  date: 2015.11.
+  year: 2015
+  text: 'News media network analysis: Comparing media systems mathematically by news sources. 사이버커뮤니케이션학회 가을철 정기학술대회. 서울: 서울대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c071
+  raw: '박대민(2015.11.). 뉴스 빅데이터 분석의 토대로서 뉴스 의미연결망 분석방법과 사례. 한국방송학회 가을철 정기학술대회. 용인: 단국대학교 죽전캠퍼스.'
+  authors: 박대민
+  date: 2015.11.
+  year: 2015
+  text: '뉴스 빅데이터 분석의 토대로서 뉴스 의미연결망 분석방법과 사례. 한국방송학회 가을철 정기학술대회. 용인: 단국대학교 죽전캠퍼스.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c072
+  raw: '박대민(2015.11.). 토론 기계는 가능한가: 규칙 기반 뉴스 문장 연결망 분석 모형의 제안. 한국방송학회 가을철 정기학술대회. 용인: 단국대학교 죽전캠퍼스.'
+  authors: 박대민
+  date: 2015.11.
+  year: 2015
+  text: '토론 기계는 가능한가: 규칙 기반 뉴스 문장 연결망 분석 모형의 제안. 한국방송학회 가을철 정기학술대회. 용인: 단국대학교 죽전캠퍼스.'
+  recent: false
+  gs_cites: 3
+  in_scholar: true
+- id: c073
+  raw: '박대민(2015.10.). 개체명과 주제 중심의 뉴스 의미연결망 분석. 한국언론학회 가을철 정기학술대회. 대전: 충남대학교.'
+  authors: 박대민
+  date: 2015.10.
+  year: 2015
+  text: '개체명과 주제 중심의 뉴스 의미연결망 분석. 한국언론학회 가을철 정기학술대회. 대전: 충남대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c074
+  raw: '박대민(2015.5.). 뉴스자연어처리. 한국언론학회 봄철 정기학술대회. 포항: POSTEC.'
+  authors: 박대민
+  date: 2015.5.
+  year: 2015
+  text: '뉴스자연어처리. 한국언론학회 봄철 정기학술대회. 포항: POSTEC.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c075
+  raw: '박대민, 박진우(2014.11.). 발전주의와 신자유주의의 금융저널리즘: ‘양적 완화’ 관련 대중매체담론의 정보원과 인용문 분석. 한국언론정보학회 가을철 정기학술대회. 서울: 서울대학교.'
+  authors: 박대민, 박진우
+  date: 2014.11.
+  year: 2014
+  text: '발전주의와 신자유주의의 금융저널리즘: ‘양적 완화’ 관련 대중매체담론의 정보원과 인용문 분석. 한국언론정보학회 가을철 정기학술대회. 서울: 서울대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c076
+  raw: '박대민(2014.10.). 사회 아닌 사회: 서민주택 금융담론의 사회적 정당화와 금융통치성의 대두. 한국언론학회 가을철 정기학술대회. 서울: 고려대학교.'
+  authors: 박대민
+  date: 2014.10.
+  year: 2014
+  text: '사회 아닌 사회: 서민주택 금융담론의 사회적 정당화와 금융통치성의 대두. 한국언론학회 가을철 정기학술대회. 서울: 고려대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c077
+  raw: '최순욱, 박대민(2014.5.). 컴퓨터 게임에 나타난 통치 메커니즘의 표상: 전략 시뮬레이션게임 <삼국지 3>의 사례. 한국언론학회 봄철 정기학술대회. 충주: 건국대학교 충주캠퍼스. (교신저자)'
+  authors: 최순욱, 박대민
+  date: 2014.5.
+  year: 2014
+  text: '컴퓨터 게임에 나타난 통치 메커니즘의 표상: 전략 시뮬레이션게임 <삼국지 3>의 사례. 한국언론학회 봄철 정기학술대회. 충주: 건국대학교 충주캠퍼스. (교신저자)'
+  recent: false
+  gs_cites: 0
+  in_scholar: true
+- id: c078
+  raw: '박대민, 김기남, 강남용, 서봉원, 하효지, 온병원(2014.2.). 저널리즘 가치에 기초한 알고리즘을 이용한 뉴스의 시각화. 한국HCI학회 학술대회. 정선: 하이원리조트 컨벤션센터.'
+  authors: 박대민, 김기남, 강남용, 서봉원, 하효지, 온병원
+  date: 2014.2.
+  year: 2014
+  text: '저널리즘 가치에 기초한 알고리즘을 이용한 뉴스의 시각화. 한국HCI학회 학술대회. 정선: 하이원리조트 컨벤션센터.'
+  recent: false
+  gs_cites: 3
+  in_scholar: true
+- id: c079
+  raw: '박대민(2013.10.). 뉴스 정보원 인용에서 척도 없는 연결망 현상과 언론의 편향성. 한국언론학회 가을철 정기학술대회. 서울: 건국대학교.'
+  authors: 박대민
+  date: 2013.10.
+  year: 2013
+  text: '뉴스 정보원 인용에서 척도 없는 연결망 현상과 언론의 편향성. 한국언론학회 가을철 정기학술대회. 서울: 건국대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c080
+  raw: 'Park, D., & Lee, S.(2013). A dream of SM Entertainment: Cultural sub-imperialism, developmentalism, and financialization of KPOP. 2013 Inter-Asia Cultural Studies Graduate Conference, Singapore, Singapore, July.'
+  authors: Park, D., & Lee, S.
+  date: '2013'
+  year: 2013
+  text: 'A dream of SM Entertainment: Cultural sub-imperialism, developmentalism, and financialization of KPOP. 2013 Inter-Asia Cultural Studies Graduate Conference, Singapore, Singapore, July.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c081
+  raw: '박대민(2013.5.). 금융문화연구: 금융시장의 표면에 대한 탐구. 한국언론학회 봄철 정기학술대회. 여수: 디오션호텔.'
+  authors: 박대민
+  date: 2013.5.
+  year: 2013
+  text: '금융문화연구: 금융시장의 표면에 대한 탐구. 한국언론학회 봄철 정기학술대회. 여수: 디오션호텔.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c082
+  raw: '박대민(2012.11.). 컴퓨터 보조 담론분석으로서 정보원연결망분석. 사이버커뮤니케이션학회 추계학술대회. 서울: 한국외국어대학교.'
+  authors: 박대민
+  date: 2012.11.
+  year: 2012
+  text: '컴퓨터 보조 담론분석으로서 정보원연결망분석. 사이버커뮤니케이션학회 추계학술대회. 서울: 한국외국어대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c083
+  raw: '박대민(2011.2.). 정보원 활용을 통한 신문사의 타당성 요구 응답 전략: 동아일보와 한겨레신문의 4대강 관련 정보원 연결망 분석. 15회 한국언론학회 대학원생 컨퍼런스. 용인: 한화리조트 (대학원생 최우수논문상)'
+  authors: 박대민
+  date: 2011.2.
+  year: 2011
+  text: '정보원 활용을 통한 신문사의 타당성 요구 응답 전략: 동아일보와 한겨레신문의 4대강 관련 정보원 연결망 분석. 15회 한국언론학회 대학원생 컨퍼런스. 용인: 한화리조트 (대학원생 최우수논문상)'
+  recent: false
+  gs_cites: 2
+  in_scholar: true
+- id: c084
+  raw: '박대민(2012.8.). 경제병행성: 미디어체계와 경제체계의 관계. 10회 문화연구캠프. 양평: 양평리조트호.'
+  authors: 박대민
+  date: 2012.8.
+  year: 2012
+  text: '경제병행성: 미디어체계와 경제체계의 관계. 10회 문화연구캠프. 양평: 양평리조트호.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c085
+  raw: 'Park, D.(2012). The tabloidization of newspapers after the introduction of comprehensive programming channels: a case of Maeil Business Newspaper. the 2012 four round joint international symposium, Melbourne, Australia, April.'
+  authors: Park, D.
+  date: '2012'
+  year: 2012
+  text: 'The tabloidization of newspapers after the introduction of comprehensive programming channels: a case of Maeil Business Newspaper. the 2012 four round joint international symposium, Melbourne, Australia, April.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c086
+  raw: 'Park, D.(2010). Rethinking the cause and effect of the Korean Wave in East Asia: booming Korean dramas under the financial instability and rebuilding the East Asian cultural identity. 2010 ACS Crossroads Annual Conference, Hong Kong, China, June.'
+  authors: Park, D.
+  date: '2010'
+  year: 2010
+  text: 'Rethinking the cause and effect of the Korean Wave in East Asia: booming Korean dramas under the financial instability and rebuilding the East Asian cultural identity. 2010 ACS Crossroads Annual Conference, Hong Kong, China, June.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c087
+  raw: 'Park, D.(2009). The growth of business newspapers as an indication of the change in South Korean developmentalist mentality after the 1998 currency crisis: the case of the Maeil Business Newspaper. the UT-SNU-HKCU-ANU Joint Symposium, Tokyo, Japan, October.'
+  authors: Park, D.
+  date: '2009'
+  year: 2009
+  text: 'The growth of business newspapers as an indication of the change in South Korean developmentalist mentality after the 1998 currency crisis: the case of the Maeil Business Newspaper. the UT-SNU-HKCU-ANU Joint Symposium, Tokyo, Japan, October.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c088
+  raw: '박대민(2009.7.). 문화체계의 식민화로서 언론사의 저가격 현상. <서울대학교 언론정보학과 10회 대학원생 논문발표회 논문집>, 152-176. 서울: 서울대학교.'
+  authors: 박대민
+  date: 2009.7.
+  year: 2009
+  text: '문화체계의 식민화로서 언론사의 저가격 현상. <서울대학교 언론정보학과 10회 대학원생 논문발표회 논문집>, 152-176. 서울: 서울대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c089
+  raw: '朴大珉(2005). スタ-クレプト: ブルドウォー>から見たデジタル映像の視點修行分析. 2005 SNU-TU Symposium, Toyko, Japan, August.'
+  authors: 朴大珉
+  date: '2005'
+  year: 2005
+  text: 'スタ-クレプト: ブルドウォー>から見たデジタル映像の視點修行分析. 2005 SNU-TU Symposium, Toyko, Japan, August.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+- id: c090
+  raw: '박대민(2003.8.). 음악에서의 언어성과 이미지성. 제1회 문화연구캠프. 춘천: 강원대학교.'
+  authors: 박대민
+  date: 2003.8.
+  year: 2003
+  text: '음악에서의 언어성과 이미지성. 제1회 문화연구캠프. 춘천: 강원대학교.'
+  recent: false
+  gs_cites: null
+  in_scholar: false
+sources:
+  kci: null
+  scholar: '2026-12-05'

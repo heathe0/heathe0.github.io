@@ -1,0 +1,8 @@
+# 출판 목록 자동 갱신 설정 (scripts/update_publications.py가 읽는다)
+scholar_user: GBD8cQUAAAAJ          # Google Scholar 프로필 ID
+kci_queries: ["박대민"]               # KCI 논문 검색어 (동명이인은 pending_kci.yml로 분리됨)
+kci_author_ko: "박대민"
+kci_author_en: "Daemin Park"
+# KCI 상세 페이지의 소속에 이 단어가 있으면 본인 논문 후보로 표시한다
+affiliation_hints: ["광운대", "선문대", "한국언론진흥재단", "서울대학교", "서강대학교"]
+scholar_match_threshold: 0.9        # CV 항목과 Scholar 항목을 같은 논문으로 볼 제목 유사도

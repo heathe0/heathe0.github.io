@@ -1,0 +1,79 @@
+2026|0|Erratum: K-TONE: 한국어 경제 뉴스 논조 분석을 위한 데이터세트 구축
+2026|0|K-TONE: 한국어 경제 뉴스 논조 분석을 위한 데이터세트 구축
+2025|2|Perceptions of China in South Korean Broadcast Media: Bifurcated Frames of Politics and Economy
+2025|0|Qwen 기반 DQN 강화학습을 활용한 인용문 QA 데이터셋 최적화 연구
+2025|0|한국 언론사의 AI 크롤러 정책-robot. txt 분석을 중심으로
+2025|0|뉴스 기사의 AI 검색엔진 최적화 (AIEO) 실행 전략
+2025|0|인용문 활용 지면별 QA 벤치마크 데이터세트 구축 방안-한국언론진흥재단< 빅카인즈> 를 중심으로
+2025|0|한국 경제 보도의 논조편향: KLUE-RoBERTa 기반 전문가 혼합 모델 이용 분석
+2025|0|인공지능 학습과 자동화된 내용 분석을 위한 정확도와 크리펜돌프 알파 간의 환산
+2025|0|한국언론의 중국 관련 경제 뉴스 빅데이터 분석
+2025|0|Tailored Sentiment Analysis of Economic News Based on a Mixture of Quotation and Attribute Encoders
+2025|1|한국방송의 중국 관련 정치 보도 빅데이터 분석
+2025|0|한국 언론의 동조화된 파편화: 뉴스 정보원 순위별 파편화 지수 분석
+2025|11|Production and correction of misinformation about fine dust in the Korean news media
+2024|0|미디어 인공지능
+2024|39|Literature review of AI hallucination research since the advent of ChatGPT
+2024|13|Agendas on nursing in South Korea media: natural language processing and network analysis
+2023|2|편향의 위상학: 1650 만 건 기사의 뉴스 정보원 연결망 분석을 통해 파악한 인용 방식의 보편적 분포로서 두터운 꼬리 분포 / Topology of Media Bias
+2023|0|생성 인공지능은 대중예술 작품을 창작할 수 있는가
+2023|7|신뢰할 수 있는 인공지능 기반의 저널리즘 인공지능: 언론 신뢰와 인공지능 신뢰성 간 통약가능성을 바탕으로 / Journalism Artificial Intelligence
+2023|2|‘통과하면 사실로 인정되는 인공지능’을 만들 수있는가 : 설명가능한 인공지능을 통한 사실성 제도로서 언론의 재구성을 위한 시론/Artificial Intelligence as a Factuality Machine
+2023|2|방송 동영상 활용 AI 학습데이터의 표준화: AI 허브의 데이터세트 관련 문서를 통한 객체, 행동, 상황 클래스 설계/Standardization of AI Learning Data
+2023|1|미디어 블록체인 비즈니스 모델의 설계 4 원칙: 언론사 사례 분석을 바탕으로/The Four Principles of Media Blockchain Business Models
+2022|5|A labeling task design for supporting recent algorithmic needs
+2022|1|블록체인 기반 신문사 비즈니스 모델
+2022|3|한류의 산업화, 금융화, 그리고 스타트업화: 한류와 K-POP 보도 21 년치 뉴스 빅데이터 분석을 중심으로/Industrialization
+2022|5|Industrialization, financialization, and startupization of the Korean Wave
+2022|7|ESG 이슈에 관한 뉴스 빅데이터 분석 연구/Media Coverage of ESG: Big Data Approach
+2022|2|언론사 블록체인 비즈니스 모델 정립을 위한 핵심요인 중요도 평가/Evaluation of the Importance of Key Factors
+2022|7|미디어 인공지능: 컴퓨터 비전 관련 딥러닝 모델의 미디어 동영상 분야 적용 가능성에 관한 연구/A Study on the Applicability
+2021|5|NFT 아트: 예술계의 탈중앙화와 흔적의 아우라/NFT Art : Decentralization of the Art World
+2021|15|NFT 아트: 예술계의 탈중앙화와 흔적의 아우라 [NFT Art: decentralization of the art world and aura of traces]
+2020|5|인공지능과 정보통치성: 인공지능과 자동화 사회에 대한 알고리듬 통치성의 비판적 확장으로서 정보통치성/Artificial Intelligence and Informational Governmentality
+2019|29|Geography of Hallyu studies: Analysis of academic discourse on Hallyu in international research
+2019|4|시장 자유주의 통치성으로서 정보통치성: 스타트업 담론의 계보학적 분석/Informational governmentality as a market liberal government
+2018|8|미디어 블록체인의 크립토이코노믹스: 스팀잇 비판과 대안 모형/Cryptoeconomics of Media Blockchain
+2018|5|미디어 블록체인, 플랫폼리스의 기술
+2018|3|뉴스 미디어 스타트업 액셀러레이터
+2018|0|유사도, 기사 공동 출현, 정보원에 기초한 뉴스 문장연결망 분석 알고리즘 제안/A news sentence network analysis algorithm
+2017|13|Knowledge Network Analysis on Hallyu Research/한류연구의 지식연결망 분석
+2017|4|뉴스 미디어 스타트업: 생태계와 비즈니스 모델
+2017|3|미디어 문화기술의 활성화 방안
+2017|0|중국 보도 10 년: 뉴스 빅데이터 분석으로 본 10 대 사건
+2017|2|Hallyuyeongu-ui jisigyeongyeolmang bunseok
+2016|0|경제위기 시기 보도의 뉴스 빅데이터 분석: 외환위기 (1997-1999) 와 금융위기 (2007-2009)
+2016|0|2016 인터넷 언론 백서
+2016|10|Understanding the network fundamentals of news sources associated with a specific topic
+2016|0|사용자 참여 뉴스 빅데이터 서비스 연구
+2016|47|Automated time series content analysis with news big data analytics
+2016|0|한류 16년: 뉴스 빅데이터로 본 한류 보도, 지금은 케이팝 시대
+2016|0|AI 21 년: 뉴스 빅데이터로 본 인공지능의 역사
+2016|0|인공지능 21년: 뉴스 빅데이터로 본 인공지능의 역사
+2016|0|방송 뉴스 빅데이터의 가능성
+2016|0|신문 26년: 뉴스 빅데이터로 본 신문 보도의 역사
+2016|36|Natural Language Processing of News Articles: A Case of NewsSource beta/뉴스 기사의 자연어처리
+2016|1|Toward a debating machine: A news sentence network analysis algorithm based on similarity and cooccurrence
+2016|0|뉴스 빅데이터 분석을 통해 본 아동 담론 10년
+2016|6|방송 뉴스 빅데이터 분석의 가능성/Big data analytics of broadcasting news
+2015|0|쉽게 풀어쓴 IT 용어사전 365
+2015|6|스트럭처 저널리즘, 데이터 저널리즘을 넘어서
+2015|0|신문에서 본 IT 용어 100 단어 풀이
+2015|3|토론기계는 가능한가?: 규칙 기반 뉴스 문장연결망 분석 모형의 제안
+2015|2|청년실업, 언론보도와 국민인식
+2015|2|망언의 네트워크: 신문뉴스 빅데이터 분석으로 본 일본 망언보도 10년사
+2015|10|뉴스 빅데이터 분석시스템 연구/News big data analysis system
+2015|12|양적완화 정책에 대한 국내 언론 보도의 정보원 및 인용문 분석: 경제 저널리즘의 신자유주의적 경향에 대한 비판적 고찰
+2015|21|사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 〈동아일보〉와〈한겨레신문〉의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석
+2014|7|스마트 미디어 뉴스 생태계의 혁신 전략
+2014|11|Financial governmentality as market liberal governmentality
+2014|2|하버마스, 루만, 들뢰즈· 가타리, 데리다의 이론을 통한 일반 대중매체 체계론의 제안/The general mass media system theory
+2014|4|How legacy media and digital natives approach standards in the digital age
+2014|3|저널리즘 가치에 기초한 알고리즘을 이용한 뉴스 시각화
+2014|20|Biases by bursts of quoting sources in journalism/뉴스 정보원 인용에서의 폭발성과 언론의 편향성
+2014|8|금융에 관한 문화연구를 위한 시론: 금융시장과 생활세계 간의 경계에 대한 탐구를 위하여/An essay on cultural studies of finance
+2014|0|컴퓨터 게임에 나타난 통치메커니즘의 의 표상: 전략 시뮬레이션 게임 『삼국지 3』의 사례/Representation of governmental mechanism
+2012|59|News source network analysis as big data analytics of news articles
+2011|2|정보원 활용을 통한 신문사의 타당성 요구 응답 전략: 동아일보와 한겨레신문의 4 대강 관련 정보원 연결망 분석
+2010|5|사회적 과학기술 발전을 위한 새로운 시민참여모형: 온라인과학상점/Online science shop
+2006|4|가상세계를 통한 사회체계의 시뮬레이션 가능성에 관한 연구
