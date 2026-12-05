@@ -17,7 +17,7 @@
 
 <h1 id="recent">{{ i.recent_papers[L] }}</h1>
 <ol class="pub-list" start="1">
-{% assign recent_arts = d.articles | sort: 'cv_no' %}{% for a in recent_arts limit: 6 %}{% include pub-item.html rec=a %}{% endfor %}
+{% assign recent_arts = d.articles | sort: 'cv_no' %}{% assign since_y = site.time | date: '%Y' | minus: 2 %}{% for a in recent_arts %}{% assign ay = a.year | plus: 0 %}{% if ay >= since_y %}{% include pub-item.html rec=a %}{% endif %}{% endfor %}
 </ol>
 <p><a href="{{ base_path }}{{ pfx }}/publications/">{{ i.view_papers[L] }}</a> · <a href="{{ base_path }}{{ pfx }}/books/">{{ i.view_books[L] }}</a></p>
 
