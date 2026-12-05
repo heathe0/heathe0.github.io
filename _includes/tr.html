@@ -1,2 +1,2 @@
-{% comment %}언어별 필드 선택. 사용: {% include tr.html o=항목 f='title' %} → tr_out (L 은 부모에서 지정). 필드 title_en 이 없으면 title 을 쓴다.{% endcomment %}
+{% comment %}언어별 필드 선택. 사용: include tr.html o=항목 f='title'  → tr_out (L 은 부모에서 지정). 필드 title_en 이 없으면 title 을 쓴다.{% endcomment %}
 {% assign tr_k = include.f | append: '_' | append: L %}{% assign tr_out = include.o[tr_k] | default: include.o[include.f] %}

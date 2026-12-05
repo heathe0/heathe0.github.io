@@ -1,4 +1,4 @@
-{% comment %} 저자(날짜). 본문 형식의 항목. 사용: {% include gen-item.html rec=x %} 번역은 _data/tr_items.yml (id 기준) {% endcomment %}
+{% comment %} 저자(날짜). 본문 형식의 항목. 사용: include gen-item.html rec=x  번역은 _data/tr_items.yml (id 기준) {% endcomment %}
 {% assign r = include.rec %}
 {% assign L = page.lang | default: 'ko' %}{% assign i = site.data.i18n %}
 {% include au.html a=r.authors %}

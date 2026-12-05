@@ -1,5 +1,8 @@
 # 변경 이력
 
+## 0.100.1 (2026-12-05)
+- Jekyll 빌드 오류 수정: 주석({% comment %}) 안에 적은 include 사용 예시를 Jekyll이 구문 검사해 실패하던 문제(au·org·tr·gen-item·pub-item)
+
 ## 0.100 (2026-12-05)
 - 인용 기준을 Google Scholar로 변경(논문별·총계 모두 Scholar 인용, 라벨 'Google Scholar 인용'). 인용 상위 5편 재산정. CV 2번 K-TONE 국문 제목을 KCI 표기로 정정. 서지 기준 안내문 갱신(국문 논문 KCI, 영문 논문 Google Scholar)
 

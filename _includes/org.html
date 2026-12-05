@@ -1,2 +1,2 @@
-{% comment %}기관명 링크. 사용: {% include org.html t=문자열 %} → org_out (이미 이스케이프됨, 그대로 출력). L 은 부모에서 지정. 대상은 _data/orgs.yml{% endcomment %}
+{% comment %}기관명 링크. 사용: include org.html t=문자열  → org_out (이미 이스케이프됨, 그대로 출력). L 은 부모에서 지정. 대상은 _data/orgs.yml{% endcomment %}
 {% assign org_out = include.t | escape %}{% assign org_k = L | append: '_m' %}{% for o in site.data.orgs %}{% for m in o[org_k] %}{% assign m_e = m | escape %}{% if org_out contains m_e %}{% capture org_lk %}<a href="{{ o.url }}" target="_blank" rel="noopener">{{ m_e }}</a>{% endcapture %}{% assign org_out = org_out | replace: m_e, org_lk %}{% endif %}{% endfor %}{% endfor %}
