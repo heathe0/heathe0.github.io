@@ -21,7 +21,7 @@ O = [
  ("knou","https://www.knou.ac.kr",["방송통신대학교"],"Korea National Open University","Korea National Open University","放送通信大学校","韩国放送通信大学","韓國放送通信大學校"),
  ("hkbu","https://www.hkbu.edu.hk",["홍콩침례대학교"],"Hong Kong Baptist University","Hong Kong Baptist University","香港バプテスト大学","香港浸会大学","香港浸會大學"),
  ("yale","https://www.yale.edu",["Yale University"],"Yale University","Yale University","イェール大学","耶鲁大学",None,"예일대학교"),
- ("kpf","https://www.kpf.or.kr",["한국언론진흥재단","한국언론 진흥재단"],"Korea Press Foundation","Korea Press Foundation","韓国言論振興財団","韩国言论振兴财团",None,"한국언론진흥재단"),
+ ("kpf","https://www.kpf.or.kr",["한국언론진흥재단","한국언론 진흥재단"],"Korea Press Foundation","Korea Press Foundation","韓国言論振興財団","韩国言论振兴财团","韓國言論振興財團","한국언론진흥재단"),
  ("nrf","https://www.nrf.re.kr",["한국연구재단"],"National Research Foundation of Korea","National Research Foundation of Korea","韓国研究財団","韩国研究财团",None,"한국연구재단"),
  ("mcst","https://www.mcst.go.kr",["문화체육관광부"],"Ministry of Culture, Sports and Tourism","Ministry of Culture, Sports and Tourism","文化体育観光部","文化体育观光部","文化體育觀光部"),
  ("kcc","https://www.kcc.go.kr",["방송통신위원회"],"Korea Communications Commission","Korea Communications Commission","放送通信委員会","广播通信委员会",None,"방송통신위원회"),

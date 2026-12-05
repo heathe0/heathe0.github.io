@@ -11,7 +11,7 @@ BOOKS = {  # id: (title en/ja/zh, publisher en/ja/zh)
  "b009": (("A Study of News Big Data Analysis Systems","ニュースビッグデータ分析システム研究","新闻大数据分析系统研究"),None),
  "b010": (("Innovation Strategies for the Smart Media News Ecosystem","スマートメディア・ニュースエコシステムの革新戦略","智能媒体新闻生态创新战略"),None),
 }
-KPF = ("Seoul: Korea Press Foundation","ソウル:한국언론진흥재단","首尔:한국언론진흥재단")
+KPF = ("Seoul: Korea Press Foundation","ソウル:韓國言論振興財團","首尔:韓國言論振興財團")
 MEDIA = [  # (date, press) : (title en/ja/zh), (press en/ja/zh)
  (("2025.10.24","연합뉴스"),("Gangwon Journalists Association, Korean Society for Journalism and Communication Studies, and Press Arbitration Commission Hold AI Utilization Strategy Seminar","江原記者協会・한국언론학회・言論仲裁委員会、AI活用戦略セミナー","江原记者协会、한국언론학회、新闻仲裁委员会举办AI应用战略研讨会"),("Yonhap News Agency","聯合ニュース","联合通讯社")),
  (("2025.8.27","스포츠동아"),("Korean Society for Media Policy Studies Holds Academic Seminar on 'Coexistence of AI and Journalism'","한국미디어정책학회、『AIとジャーナリズムの共存』学術セミナー","한국미디어정책학회举办“人工智能与新闻业共存”学术研讨会"),("Sports Donga","スポーツ東亜","体育东亚")),
