@@ -1,5 +1,8 @@
 # 변경 이력
 
+## 0.108.1 (2026-12-06)
+- AIEO 마크업 정리: 테마 기본 Person·Organization JSON-LD 제거(jsonld.html 로 일원화)
+
 ## 0.108 (2026-12-06)
 - AIEO: robots.txt(학습 차단·검색 허용), llms.txt, Person·ScholarlyArticle·Book JSON-LD, hreflang 링크, 페이지별 description
 

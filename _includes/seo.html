@@ -108,7 +108,8 @@ Twitter username (site.twitter.username), matching upstream behavior.
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.social %}
+{% comment %} 테마 기본 Person 마크업은 jsonld.html 로 대체 {% endcomment %}
+{% if false %}
   <script type="application/ld+json">
     {
       "@context" : "http://schema.org",
@@ -158,7 +159,7 @@ Twitter username (site.twitter.username), matching upstream behavior.
   {% endif %}
 {% endif %}
 
-{% if site.og_image %}
+{% if false %}
   <script type="application/ld+json">
     {
       "@context": "http://schema.org",
