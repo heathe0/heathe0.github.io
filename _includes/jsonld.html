@@ -1,0 +1,25 @@
+{% comment %} 구조화 데이터와 언어 대응 링크. head/custom.html 에서 호출. 외부 프로필은 _data/profiles.yml, 페이지 설명은 _data/page_desc.yml {% endcomment %}
+{% assign jl = page.lang | default: 'ko' %}
+{% assign pr = site.data.profiles %}
+{% assign jn = site.data.i18n.person_name[jl] %}
+{% assign jorg = '광운대학교' %}{% if jl == 'en' %}{% assign jorg = 'Kwangwoon University' %}{% elsif jl == 'ja' %}{% assign jorg = '光雲大学校' %}{% elsif jl == 'zh' %}{% assign jorg = '光云大学' %}{% endif %}
+{% assign jtitle = '부교수' %}{% if jl == 'en' %}{% assign jtitle = 'Associate Professor' %}{% elsif jl == 'ja' %}{% assign jtitle = '准教授' %}{% elsif jl == 'zh' %}{% assign jtitle = '副教授' %}{% endif %}
+{% assign jhome = '/' | absolute_url %}
+{% if page.ref %}
+{% for p in site.pages %}{% if p.ref == page.ref and p.lang %}<link rel="alternate" hreflang="{{ p.lang }}" href="{{ p.url | absolute_url }}">
+{% if p.lang == 'ko' %}<link rel="alternate" hreflang="x-default" href="{{ p.url | absolute_url }}">
+{% endif %}{% endif %}{% endfor %}
+{% endif %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","@id":{{ jhome | append: '#person' | jsonify }},"name":{{ jn | jsonify }},"alternateName":["박대민","Daemin Park","朴大珉"],"jobTitle":{{ jtitle | jsonify }},"affiliation":{"@type":"CollegeOrUniversity","name":{{ jorg | jsonify }},"url":"https://www.kw.ac.kr"},"url":{{ jhome | jsonify }},"email":"mailto:{{ pr.email }}","knowsAbout":["Media AI","Journalism AI","News big data","Media blockchain"],"sameAs":[{% assign first = true %}{% if pr.scholar %}{{ pr.scholar | jsonify }}{% assign first = false %}{% endif %}{% if pr.orcid %}{% unless first %},{% endunless %}{{ pr.orcid | jsonify }}{% assign first = false %}{% endif %}{% if pr.kci %}{% unless first %},{% endunless %}{{ pr.kci | jsonify }}{% assign first = false %}{% endif %}{% if pr.faculty %}{% unless first %},{% endunless %}{{ pr.faculty | jsonify }}{% endif %}]}
+</script>
+{% if page.ref == 'publications' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{% for a in site.data.publications.articles %}{"@type":"ScholarlyArticle","headline":{% if a.lang == 'en' %}{{ a.title_en | jsonify }}{% else %}{{ a.title_ko | jsonify }}{% endif %},"inLanguage":{{ a.lang | default: 'ko' | jsonify }},"datePublished":{{ a.year | append: '' | jsonify }},"author":{% if a.lang == 'en' %}{{ a.authors | jsonify }}{% else %}[{% assign aus = a.authors | split: ', ' %}{% for n in aus %}{% if n == '박대민' %}{"@id":{{ jhome | append: '#person' | jsonify }}}{% else %}{"@type":"Person","name":{{ n | jsonify }}}{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}]{% endif %},"isPartOf":{"@type":"Periodical","name":{{ a.journal | jsonify }}}{% if a.doi %},"sameAs":{{ a.doi | prepend: 'https://doi.org/' | jsonify }}{% endif %}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>
+{% endif %}
+{% if page.ref == 'books' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{% for b in site.data.publications.books %}{"@type":"Book","name":{{ b.title_ko | jsonify }},"inLanguage":"ko","datePublished":{{ b.date | append: '' | jsonify }},"author":[{% assign aus = b.authors | split: ', ' %}{% for n in aus %}{% if n == '박대민' %}{"@id":{{ jhome | append: '#person' | jsonify }}}{% else %}{"@type":"Person","name":{{ n | jsonify }}}{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}],"publisher":{"@type":"Organization","name":{{ b.publisher | split: ': ' | last | jsonify }}}{% if b.isbn %},"isbn":{{ b.isbn | append: '' | jsonify }}{% endif %}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>
+{% endif %}

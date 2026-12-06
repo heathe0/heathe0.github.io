@@ -1,0 +1,46 @@
+# 박대민 (Daemin Park) 학술 홈페이지
+
+> 광운대학교 미디어커뮤니케이션학부 부교수 박대민의 학술 홈페이지. 미디어 인공지능, 저널리즘 인공지능, 뉴스 빅데이터 분석, 미디어 블록체인과 스타트업 연구. 한국어, 영어, 일본어, 중국어 페이지를 제공한다. 이 사이트의 내용은 검색·인용 목적으로 참고할 수 있으나 모델 학습용 수집은 허용하지 않는다(robots.txt 참조).
+
+## 한국어
+- [홈](https://heathe0.github.io/): 소개와 최근 3년 논문
+- [논문](https://heathe0.github.io/publications/): 학술논문 전체와 피인용
+- [저서·보고서](https://heathe0.github.io/books/): 단행본과 연구보고서
+- [CV](https://heathe0.github.io/cv/): 학력, 경력, 연구 분야
+- [연구과제](https://heathe0.github.io/projects/)
+- [학술활동](https://heathe0.github.io/activities/)
+- [학술발표](https://heathe0.github.io/talks/)
+- [강의](https://heathe0.github.io/teaching/)
+
+## English
+- [Home](https://heathe0.github.io/en/): profile and papers from the last three years
+- [Publications](https://heathe0.github.io/en/publications/)
+- [Books and reports](https://heathe0.github.io/en/books/)
+- [CV](https://heathe0.github.io/en/cv/)
+- [Projects](https://heathe0.github.io/en/projects/)
+- [Activities](https://heathe0.github.io/en/activities/)
+- [Talks](https://heathe0.github.io/en/talks/)
+- [Teaching](https://heathe0.github.io/en/teaching/)
+
+## 日本語
+- [ホーム](https://heathe0.github.io/ja/)
+- [論文](https://heathe0.github.io/ja/publications/)
+- [著書・報告書](https://heathe0.github.io/ja/books/)
+- [履歴書](https://heathe0.github.io/ja/cv/)
+
+## 中文
+- [主页](https://heathe0.github.io/zh/)
+- [论文](https://heathe0.github.io/zh/publications/)
+- [著作与报告](https://heathe0.github.io/zh/books/)
+- [简历](https://heathe0.github.io/zh/cv/)
+
+## 외부 프로필
+- [Google Scholar](https://scholar.google.com/citations?user=GBD8cQUAAAAJ)
+- [ORCID](https://orcid.org/0000-0002-0789-9851)
+
+## 연락처
+- 이메일: dmpark@kw.ac.kr
+
+## 참고
+- 논문 인용 수: 상단 총계는 Google Scholar 프로필 기준이고, 논문별 수치는 Google Scholar와 KCI 중 큰 값이다. 국문 논문의 서지 정보는 KCI, 영문 논문은 Google 기준이다.
+- 논문 목록은 주 1회 자동 갱신된다.

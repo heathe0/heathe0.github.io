@@ -1,5 +1,8 @@
 # 변경 이력
 
+## 0.108 (2026-12-06)
+- AIEO: robots.txt(학습 차단·검색 허용), llms.txt, Person·ScholarlyArticle·Book JSON-LD, hreflang 링크, 페이지별 description
+
 ## 0.107.4 (2026-12-05)
 - 책 표지 이미지 추가 (b007 b008 b010) 및 b009 표지 교체
 

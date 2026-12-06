@@ -1,0 +1,6 @@
+# 외부 프로필 주소. JSON-LD sameAs 와 llms.txt 에 사용. 비어 있는 항목은 출력하지 않음.
+scholar: https://scholar.google.com/citations?user=GBD8cQUAAAAJ
+orcid: https://orcid.org/0000-0002-0789-9851
+kci:
+faculty:
+email: dmpark@kw.ac.kr
