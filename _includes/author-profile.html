@@ -29,7 +29,7 @@
         <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{% assign loc_txt = i.author_location[L] | default: author.location %}{% if site.data.profiles.location_url %}<a class="loc-link" href="{{ site.data.profiles.location_url }}" target="_blank" rel="noopener">{{ loc_txt }}</a>{% else %}{{ loc_txt }}{% endif %}</li>
       {% endif %}
       {% if author.employer %}
-        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ i.author_employer[L] | default: author.employer }}</li>
+        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{% assign emp_txt = i.author_employer[L] | default: author.employer %}{% include org.html t=emp_txt %}{{ org_out }}</li>
       {% endif %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
