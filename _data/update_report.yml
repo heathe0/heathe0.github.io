@@ -4,4 +4,4 @@ cv_only: []
 status:
   kci: ok
   scholar: skipped/failed
-  run: '2026-12-05'
+  run: '2026-12-07'

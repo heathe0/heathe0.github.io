@@ -1,5 +1,8 @@
 # 변경 이력
 
+## 0.109 (2026-12-07)
+- KCI·Google Scholar 자동 갱신 (출판 목록, 피인용, 영문 제목)
+
 ## 0.108.1 (2026-12-06)
 - AIEO 마크업 정리: 테마 기본 Person·Organization JSON-LD 제거(jsonld.html 로 일원화)
 
