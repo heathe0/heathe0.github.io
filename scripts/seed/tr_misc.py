@@ -10,6 +10,9 @@ BOOKS = {  # id: (title en/ja/zh, publisher en/ja/zh)
  "b008": (("A Study of User-Participatory News Big Data Services","利用者参加型ニュースビッグデータサービス研究","用户参与型新闻大数据服务研究"),None),
  "b009": (("A Study of News Big Data Analysis Systems","ニュースビッグデータ分析システム研究","新闻大数据分析系统研究"),None),
  "b010": (("Innovation Strategies for the Smart Media News Ecosystem","スマートメディア・ニュースエコシステムの革新戦略","智能媒体新闻生态创新战略"),None),
+ "r001": (("Innovation Challenges for Journalism in the AX Era","AX時代のジャーナリズムの革新課題","AX时代新闻业的创新课题"),None),
+ "r002": (("A Statistical Survey of Science Coverage in Korean Media (2024–2025)","2024-25年 国内科学報道の現況統計調査","2024—25年国内科学新闻报道现状统计调查"),("Seoul: Korea Foundation for Science and Creativity","ソウル:韓国科学創意財団","首尔:韩国科学创意财团")),
+ "r003": (("How Should Yonhap News Articles Change in the AI Era?","AI時代に連合ニュースの記事はどう変わるべきか","人工智能时代联合通讯社的报道应如何改变"),("Seoul: Korea News Agency Commission","ソウル:ニュース通信振興会","首尔:新闻通信振兴会")),
 }
 KPF = ("Seoul: Korea Press Foundation","ソウル:韓國言論振興財團","首尔:韓國言論振興財團")
 MEDIA = [  # (date, press) : (title en/ja/zh), (press en/ja/zh)

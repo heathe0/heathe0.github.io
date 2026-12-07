@@ -943,6 +943,33 @@ articles:
   cites: 9
   cites_source: KCI
 books:
+- id: r001
+  raw: '김선호, 박대민, 박소영, 이혜림(근간). <AX 시대 저널리즘의 혁신 과제>. 서울: 한국언론진흥재단.'
+  authors: 김선호, 박대민, 박소영, 이혜림
+  date: 근간
+  year: null
+  title_ko: AX 시대 저널리즘의 혁신 과제
+  publisher: '서울: 한국언론진흥재단'
+  gs_cites: null
+  in_scholar: false
+- id: r002
+  raw: '박대민, 김창욱, 오창학, 이상규(2026.2). <2024-25년 국내 과학 언론 보도 현황 통계 조사>. 서울: 한국과학창의재단.'
+  authors: 박대민, 김창욱, 오창학, 이상규
+  date: '2026.2'
+  year: 2026
+  title_ko: 2024-25년 국내 과학 언론 보도 현황 통계 조사
+  publisher: '서울: 한국과학창의재단'
+  gs_cites: null
+  in_scholar: false
+- id: r003
+  raw: '박대민, 최순욱(2025.12). <AI 시대 연합뉴스의 기사는 어떻게 달라져야 하나>. 서울: 뉴스통신진흥회.'
+  authors: 박대민, 최순욱
+  date: '2025.12'
+  year: 2025
+  title_ko: AI 시대 연합뉴스의 기사는 어떻게 달라져야 하나
+  publisher: '서울: 뉴스통신진흥회'
+  gs_cites: null
+  in_scholar: false
 - id: b001
   raw: '박대민(2024). <미디어 인공지능: 영상 분야의 딥러닝 활용을 중심으로 (방송문화진흥총서 238)>. 서울: 율곡출판사. (ISBN: 9791191812695, 2024년 세종도서 학술부문 추천도서)'
   authors: 박대민
@@ -1064,30 +1091,6 @@ books:
   cites: 7
   cites_source: Scholar
 reports:
-- id: r001
-  raw: '김선호, 박대민, 박소영, 이혜림(근간). <AX 시대 저널리즘의 혁신 과제>. 서울: 한국언론진흥재단.'
-  authors: 김선호, 박대민, 박소영, 이혜림
-  date: 근간
-  year: null
-  text: '<AX 시대 저널리즘의 혁신 과제>. 서울: 한국언론진흥재단.'
-  gs_cites: null
-  in_scholar: false
-- id: r002
-  raw: '박대민, 김창욱, 오창학, 이상규(2026.2). <2024-25년 국내 과학 언론 보도 현황 통계 조사>. 서울: 한국과학창의재단.'
-  authors: 박대민, 김창욱, 오창학, 이상규
-  date: '2026.2'
-  year: 2026
-  text: '<2024-25년 국내 과학 언론 보도 현황 통계 조사>. 서울: 한국과학창의재단.'
-  gs_cites: null
-  in_scholar: false
-- id: r003
-  raw: '박대민, 최순욱(2025.12). <AI 시대 연합뉴스의 기사는 어떻게 달라져야 하나>. 서울: 뉴스통신진흥회.'
-  authors: 박대민, 최순욱
-  date: '2025.12'
-  year: 2025
-  text: '<AI 시대 연합뉴스의 기사는 어떻게 달라져야 하나>. 서울: 뉴스통신진흥회.'
-  gs_cites: null
-  in_scholar: false
 - id: r004
   raw: '박대민(2024.1). 4장 신뢰할 수 있는 인공지능과 인공지능 윤리. 박찬경 (편), <인공지능 시대의 윤리 또는 윤리적 인공지능: 기술, 정책, 철학>. 대구: 대구경북지역혁신플랫폼 전자정보기기사업단. URL: https://aiethics.netlify.app/tai.'
   authors: 박대민

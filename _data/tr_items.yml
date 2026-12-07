@@ -511,18 +511,6 @@ t052:
   en: 'The Seoul Skyline and the Direction of Urban Growth. National New Growth Engine: The Super High-Rise Construction Industry. 10th International Symposium, Korea Super High-Rise Building Forum.'
   ja: ソウルのスカイラインと都市成長の方向. 『国家新成長動力、超高層建築産業』. 第10回 韓国超高層建築フォーラム 国際シンポジウム.
   zh: 首尔天际线与城市增长方向. 《国家新增长动力:超高层建筑产业》. 第10届韩国超高层建筑论坛国际研讨会.
-r001:
-  en: 'Innovation Challenges for Journalism in the AX Era. Seoul: Korea Press Foundation.'
-  ja: 『AX時代のジャーナリズムの革新課題』. ソウル:韓国言論振興財団.
-  zh: 《AX时代新闻业的创新课题》. 首尔:韩国言论振兴财团.
-r002:
-  en: '2024–25 Statistical Survey of Domestic Science News Coverage. Seoul: Korea Foundation for the Advancement of Science and Creativity.'
-  ja: 『2024-25年 国内科学報道の現況統計調査』. ソウル:韓国科学創意財団.
-  zh: 《2024—25年国内科学新闻报道现状统计调查》. 首尔:韩国科学创意财团.
-r003:
-  en: 'How Should Yonhap News Articles Change in the AI Era?. Seoul: Korea News Agency Commission.'
-  ja: 『AI時代に連合ニュースの記事はどう変わるべきか』. ソウル:ニュース通信振興会.
-  zh: 《人工智能时代联合通讯社的报道应如何改变》. 首尔:新闻通信振兴会.
 r004:
   en: 'Chapter 4: Trustworthy Artificial Intelligence and AI Ethics. In C. Park (Ed.), Ethics in the Age of AI or Ethical AI: Technology, Policy, Philosophy. Daegu: Electronic Information Devices Project Group, Daegu-Gyeongbuk Regional Innovation Platform. URL: https://aiethics.netlify.app/tai.'
   ja: '第4章 信頼できる人工知能と人工知能倫理. 朴賛景(編)『人工知能時代の倫理または倫理的人工知能:技術、政策、哲学』. 大邱:大邱慶北地域革新プラットフォーム 電子情報機器事業団. URL: https://aiethics.netlify.app/tai.'
@@ -701,6 +689,27 @@ b010:
   pub_en: 'Seoul: Korea Press Foundation'
   pub_ja: ソウル:韓国言論振興財団
   pub_zh: 首尔:韩国言论振兴财团
+r001:
+  en: Innovation Challenges for Journalism in the AX Era
+  ja: AX時代のジャーナリズムの革新課題
+  zh: AX时代新闻业的创新课题
+  pub_en: 'Seoul: Korea Press Foundation'
+  pub_ja: ソウル:韓国言論振興財団
+  pub_zh: 首尔:韩国言论振兴财团
+r002:
+  en: A Statistical Survey of Science Coverage in Korean Media (2024–2025)
+  ja: 2024-25年 国内科学報道の現況統計調査
+  zh: 2024—25年国内科学新闻报道现状统计调查
+  pub_en: 'Seoul: Korea Foundation for Science and Creativity'
+  pub_ja: ソウル:韓国科学創意財団
+  pub_zh: 首尔:韩国科学创意财团
+r003:
+  en: How Should Yonhap News Articles Change in the AI Era?
+  ja: AI時代に連合ニュースの記事はどう変わるべきか
+  zh: 人工智能时代联合通讯社的报道应如何改变
+  pub_en: 'Seoul: Korea News Agency Commission'
+  pub_ja: ソウル:ニュース通信振興会
+  pub_zh: 首尔:新闻通信振兴会
 2025.10.24|연합뉴스:
   en: Gangwon Journalists Association, Korean Society for Journalism and Communication Studies, and Press Arbitration Commission Hold AI Utilization Strategy Seminar
   ja: 江原記者協会・韓国言論学会・言論仲裁委員会、AI活用戦略セミナー
