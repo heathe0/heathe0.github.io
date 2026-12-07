@@ -77,6 +77,7 @@ def walk(v, fn):
 def sub(lang,s):
     for o in O:
         d={"en":o[4],"ja":o[5],"zh":o[6]}[lang]
+        if d in final(o,lang) and final(o,lang) in s: continue   # 초안이 최종형의 일부일 때 반복 치환 방지
         s=re.sub(re.escape(d).replace(r"\(\?!\ Studies\)","(?! Studies)") if "(?!" not in d else re.escape("Korean Society for Communication")+"(?! Studies)", final(o,lang), s)
     return s
 # 중소벤처기업부: 공식 명칭으로 한국어 원문 교정
@@ -95,6 +96,12 @@ for o in O:
         t=final(o,L)
         e[L+"_m"]=[] if (L,t) in seen else [t]; seen.add((L,t))
     reg.append(e)
+# 학부 홈페이지(교원 소개) 링크. 대학 링크보다 앞에 두어야 하며, org.html 이 중복 링크를 막는다.
+reg.insert(0,{"key":"kwmedia","url":"https://www.kwmedia.info/%EB%B0%95%EB%8C%80%EB%AF%BC",
+ "ko_m":["광운대학교 미디어커뮤니케이션학부"],
+ "en_m":["Division of Media and Communication, Kwangwoon University","Kwangwoon University, Division of Media and Communication"],
+ "ja_m":["光雲大学校 メディアコミュニケーション学部"],
+ "zh_m":["光云大学 媒体传播学部"]})
 (R/"_data"/"orgs.yml").write_text("# 기관·학회 링크 레지스트리 (scripts/seed/apply_orgs.py 가 생성)\n"+yaml.safe_dump(reg,allow_unicode=True,sort_keys=False,width=1000),encoding="utf-8")
 print(len(reg),"orgs linked")
 

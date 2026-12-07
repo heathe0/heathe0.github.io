@@ -1,4 +1,15 @@
 # 기관·학회 링크 레지스트리 (scripts/seed/apply_orgs.py 가 생성)
+- key: kwmedia
+  url: https://www.kwmedia.info/%EB%B0%95%EB%8C%80%EB%AF%BC
+  ko_m:
+  - 광운대학교 미디어커뮤니케이션학부
+  en_m:
+  - Division of Media and Communication, Kwangwoon University
+  - Kwangwoon University, Division of Media and Communication
+  ja_m:
+  - 光雲大学校 メディアコミュニケーション学部
+  zh_m:
+  - 光云大学 媒体传播学部
 - key: kwangwoon
   url: https://www.kw.ac.kr
   ko_m:

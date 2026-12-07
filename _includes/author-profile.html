@@ -26,7 +26,7 @@
     <ul class="author__urls social-icons">
       <!-- Font Awesome icons / Biographic information  -->
       {% if author.location %}
-        <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ i.author_location[L] | default: author.location }}</li>
+        <li class="author__desktop"><i class="fas fa-fw fa-location-dot icon-pad-right" aria-hidden="true"></i>{% assign loc_txt = i.author_location[L] | default: author.location %}{% if site.data.profiles.location_url %}<a href="{{ site.data.profiles.location_url }}" target="_blank" rel="noopener">{{ loc_txt }}</a>{% else %}{{ loc_txt }}{% endif %}</li>
       {% endif %}
       {% if author.employer %}
         <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ i.author_employer[L] | default: author.employer }}</li>
