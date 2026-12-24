@@ -1,7 +1,7 @@
-updated: '2026-12-21'
+updated: '2026-12-24'
 articles:
 - id: a038
-  cv_no: 38
+  cv_no: 39
   group: kci
   raw: '박대민(2013). 뉴스 기사의 빅데이터 분석 방법으로서 뉴스 정보원 연결망 분석. <한국언론학보>, 57권 6호, 233-261. (단독, KCI-IF 2013(2년): 2.57, 피인용: 72)'
   role: 단독
@@ -25,7 +25,7 @@ articles:
   cites_source: KCI
   featured: true
 - id: a026
-  cv_no: 26
+  cv_no: 27
   group: kci
   raw: '박대민(2016). 장기 시계열 내용 분석을 위한 뉴스 빅데이터 분석의 활용 가능성: 100만 건 기사의 정보원과 주제로 본 신문 26년. <한국언론학보>, 60권 5호, 353-407. (단독, KCI-IF 2016(2년): 1.75, 피인용: 54)'
   role: 단독
@@ -49,7 +49,7 @@ articles:
   cites_source: KCI
   featured: true
 - id: a008
-  cv_no: 8
+  cv_no: 9
   group: kci
   raw: '박대민, 이한종(2024). 챗GPT 등장 이후 인공지능 환각 연구 문헌 검토. <정보화정책>. 31권 2호. 3-38. (1저자 겸 교신 저자, KCI-IF 2023(2년): 4.08, 피인용: 31)'
   role: 1저자겸교신저자
@@ -67,13 +67,13 @@ articles:
   title_en: 'Literature Review of AI Hallucination Research Since the Advent of ChatGPT: Focusing on Papers from arXiv'
   title_en_source: KCI
   role_label: 제1저자 겸 교신저자
-  gs_cites: 39
+  gs_cites: 40
   in_scholar: true
-  cites: 39
+  cites: 40
   cites_source: Scholar
   featured: true
 - id: a029
-  cv_no: 29
+  cv_no: 30
   group: kci
   raw: '박대민(2016). 뉴스 기사의 자연어처리: <뉴스소스 베타>를 중심으로. <커뮤니케이션이론>, 12권 1호, 4-52. (단독, KCI-IF 2016(2년): 1.36, 피인용: 34)'
   role: 단독
@@ -90,13 +90,13 @@ articles:
   title_en: 'Natural Language Processing of News Articles: A Case of ‘NewsSource beta'
   title_en_source: KCI
   role_label: 단독저자
-  gs_cites: 36
+  gs_cites: 37
   in_scholar: true
-  cites: 36
+  cites: 37
   cites_source: Scholar
   featured: true
 - id: a030
-  cv_no: 30
+  cv_no: 31
   group: kci
   raw: '박대민(2015). 사실기사의 직접인용에 대한 이중의 타당성 문제의 검토: 동아일보와 한겨레신문의 4대강 추진 논란 기사에 대한 뉴스 정보원 연결망 및 인용문 분석. <한국언론학보>, 59권 5호, 121-151. (단독, KCI-IF 2015(2년): 1.96, 피인용: 32)'
   role: 단독
@@ -118,13 +118,34 @@ articles:
   cites: 32
   cites_source: KCI
   featured: true
-- id: a001
+- id: a044
   cv_no: 1
   group: kci
-  raw: '오창학, 박대민(2026). 한국 언론의 중국 관련 사회 보도 빅데이터 분석. <중국지식네트워크>. 28권. 113-156. (교신 저자, KCI-IF 2025(2년): 0.5, 피인용: 0)'
+  raw: '오창학, 박대민(2026). 한국 언론의 중국 관련 문화 보도 빅데이터 분석. <현대중국연구>. 28권 3호. 435-473. (교신 저자, KCI-IF 2025(2년): 0.41, 피인용: 0)'
   role: 교신저자
   cv_cites: 0
-  impact: 'KCI-IF 2025(2년): 0.5'
+  impact: 'KCI-IF 2025(2년): 0.41'
+  authors: 오창학, 박대민
+  year: 2026
+  title_ko: 한국 언론의 중국 관련 문화 보도 빅데이터 분석
+  journal: 현대중국연구
+  vol: 28권 3호. 435-473
+  lang: ko
+  kci_cites: 0
+  title_en: Big Data Analysis of South Korean Media’s China-Related Cultural News Coverage
+  title_en_source: 번역(KCI 영문 제목 확인 전)
+  role_label: 교신저자
+  gs_cites: null
+  in_scholar: false
+  cites: 0
+  cites_source: KCI
+- id: a001
+  cv_no: 2
+  group: kci
+  raw: '오창학, 박대민(2026). 한국 언론의 중국 관련 사회 보도 빅데이터 분석. <중국지식네트워크>. 28권. 113-156. (교신 저자, KCI-IF 2025(2년): 0.55, 피인용: 0)'
+  role: 교신저자
+  cv_cites: 0
+  impact: 'KCI-IF 2025(2년): 0.55'
   authors: 오창학, 박대민
   year: 2026
   title_ko: 한국 언론의 중국 관련 사회 보도 빅데이터 분석
@@ -141,11 +162,11 @@ articles:
   cites: 0
   cites_source: KCI
 - id: a002
-  cv_no: 2
+  cv_no: 3
   group: kci
-  raw: '박대민, 정민화, 김예지, 정세훈(2026). K-TONE: 한국어 경제 뉴스 논조 분석을 위한 데이터세트 구축. <언론정보연구>. 63권 1호. 1-47.( KCI-IF 2025(2년): 2.28, 피인용: 0)'
+  raw: '박대민, 정민화, 김예지, 정세훈(2026). K-TONE: 한국어 경제 뉴스 논조 분석을 위한 데이터세트 구축. <언론정보연구>. 63권 1호. 1-47.( KCI-IF 2025(2년): 2.56, 피인용: 0)'
   cv_cites: 0
-  impact: 'KCI-IF 2025(2년): 2.28'
+  impact: 'KCI-IF 2025(2년): 2.56'
   authors: 박대민, 정민화, 김예지, 정세훈
   year: 2026
   title_ko: 'K-TONE: 한국어 경제 뉴스 논조 분석을 위한 데이터세트 구축'
@@ -158,12 +179,12 @@ articles:
   title_en: 'K-TONE: Korean Tone Analysis Dataset for Economic News'
   title_en_source: KCI
   note: '정오표: 언론정보연구 63권 3호, 199-200 (KCI ART003367851)'
-  gs_cites: null
-  in_scholar: false
+  gs_cites: 0
+  in_scholar: true
   cites: 0
-  cites_source: KCI
+  cites_source: Scholar
 - id: a003
-  cv_no: 3
+  cv_no: 4
   group: kci
   raw: '오창학, 박대민(2025). 한국 언론의 중국 관련 경제 뉴스 빅데이터 분석. <중소연구>. 49권 3호. 155-185. (교신 저자, KCI-IF 2024(2년): 1.01, 피인용: 0)'
   role: 교신저자
@@ -186,7 +207,7 @@ articles:
   cites: 0
   cites_source: Scholar
 - id: a004
-  cv_no: 4
+  cv_no: 5
   group: kci
   raw: '최서인, 박대민, 온병원(2025). 인용문 및 속성 인코더 혼합 모델 기반 경제 뉴스 맞춤형 감성 분석. <정보과학회 논문지>. 52권 4호. 319-330. https://doi.org/10.5626/JOK.2025.52.4.319 (공동교신저자, KCI-IF 2023(2년): 0.29, 피인용: 0)'
   role: 공동교신저자
@@ -209,7 +230,7 @@ articles:
   cites: 0
   cites_source: Scholar
 - id: a005
-  cv_no: 5
+  cv_no: 6
   group: kci
   raw: '오창학, 박대민(2025). 한국 방송의 중국 관련 정치 보도 빅데이터 분석. <현대중국연구>. 26권 4호. 337-368. (교신 저자, KCI-IF 2023(2년): 0.7, 피인용: 2)'
   role: 교신저자
@@ -232,7 +253,7 @@ articles:
   cites: 2
   cites_source: KCI
 - id: a006
-  cv_no: 6
+  cv_no: 7
   group: kci
   raw: '박대민(2025). 한국 언론의 동조화된 파편화: 뉴스 정보원 순위별 파편화 지수 분석. <한국언론학보>. 69권 1호. 114-152. (단독 저자, KCI-IF 2023(2년): 3.27, 피인용: 2)'
   role: 단독저자
@@ -255,7 +276,7 @@ articles:
   cites: 2
   cites_source: KCI
 - id: a007
-  cv_no: 7
+  cv_no: 8
   group: kci
   raw: 'Park, D., Lee, H. & Jeong, S. (2025). Production and correction of misinformation about fine dust in the Korean news media: A big data analysis of news from 2009 to 2019. American Behavioral Scientist, 69(2). 219-230, DOI: 10.1177/00027642221118287 (1저자, SSCI, JCR-IF(2024): 2.3, 피인용: 12)'
   role: 1저자
@@ -275,7 +296,7 @@ articles:
   cites: 11
   cites_source: Scholar
 - id: a040
-  cv_no: 40
+  cv_no: 41
   group: other
   raw: 'Bai, G., Wu, C., & Park, D. (2025). Perceptions of China in South Korean broadcast media: Bifurcated frames of politics and economy. Journal of Asian Governance, 2(4), 31–63. (공동교신, 비등재, 피인용: 0) https://doi.org/10.63851/001c.154118.'
   role: 공동교신
@@ -293,7 +314,7 @@ articles:
   cites: 2
   cites_source: Scholar
 - id: a009
-  cv_no: 9
+  cv_no: 10
   group: kci
   raw: 'Park, D., Kim, D. & Park, A. (2024). Agendas on nursing in South Korea media: Natural language processing and network analysis of news from 2005 to 2022. Journal of Medical Internet Research, 26. DOI: 10.2196/50518 (1저자, SCIE, Q1, JCR-IF(2023): 7.4, 피인용: 10)'
   role: 1저자
@@ -313,7 +334,7 @@ articles:
   cites: 13
   cites_source: Scholar
 - id: a010
-  cv_no: 10
+  cv_no: 11
   group: kci
   raw: '박대민(2023). 편향의 위상학: 1650만 건 기사의 뉴스 정보원 연결망 분석과 두터운 꼬리 분포. <한국언론학보>. 67권 6호. 189-222. (단독 저자, KCI-IF 2022(2년): 2.99, 피인용: 3)'
   role: 단독저자
@@ -335,7 +356,7 @@ articles:
   cites: 3
   cites_source: KCI
 - id: a011
-  cv_no: 11
+  cv_no: 12
   group: kci
   raw: '박대민(2023). 신뢰할 수 있는 인공지능 기반의 저널리즘 인공지능: 언론 신뢰와 인공지능 신뢰성의 통약가능성을 바탕으로. <언론과사회>. 31권 4호. 5-47. (단독 저자, KCI-IF 2022(2년): 1.25, 피인용: 11)'
   role: 단독저자
@@ -358,7 +379,7 @@ articles:
   cites: 11
   cites_source: KCI
 - id: a012
-  cv_no: 12
+  cv_no: 13
   group: kci
   raw: '박대민(2023). ‘통과하면 사실로 인정되는 인공지능’을 만들 수 있는가: 설명가능한 인공지능을 통한 사실성 제도로서 언론의 재구성을 위한 시론. <언론과사회>. 31권 2호. 139-181. (단독 저자, KCI-IF 2022(2년): 1.25, 피인용: 1)'
   role: 단독저자
@@ -382,7 +403,7 @@ articles:
   cites: 2
   cites_source: Scholar
 - id: a013
-  cv_no: 13
+  cv_no: 14
   group: kci
   raw: '박대민(2023). 방송 동영상 활용 AI 학습데이터의 표준화: AI 허브의 데이터셋 관련 문서를 통한 객체, 행동, 상황 클래스 설계 분석을 중심으로. <방송과커뮤니케이션>. 24권 1호. 32-101. (단독 저자, KCI-IF 2021(2년): 2.0, 피인용: 2)'
   role: 단독저자
@@ -406,7 +427,7 @@ articles:
   cites: 2
   cites_source: Scholar
 - id: a014
-  cv_no: 14
+  cv_no: 15
   group: kci
   raw: '박대민, 유경한, 강지안(2023). 미디어 블록체인 비즈니스 모델의 설계 4원칙: 언론사 사례 분석을 바탕으로. <한국언론학보>. 67권 1호. 38-81. (1저자, KCI-IF 2022(2년): 2.99, 피인용: 1)'
   role: 1저자
@@ -429,7 +450,7 @@ articles:
   cites: 1
   cites_source: Scholar
 - id: a015
-  cv_no: 15
+  cv_no: 16
   group: kci
   raw: '유경한, 곽은아, 박대민(2022). 언론사 블록체인 비즈니스 모델 정립을 위한 핵심 요인 중요도 평가. <정보통신정책연구>. 29권 4호. 57-95. (교신 저자, KCI-IF 2021(2년): 1.35, 피인용: 2)'
   role: 교신저자
@@ -446,12 +467,12 @@ articles:
   title_en: Evaluation of the Importance of Key Factors for Establishing News Media’s Blockchain Business Model
   title_en_source: KCI
   role_label: 교신저자
-  gs_cites: 2
+  gs_cites: 3
   in_scholar: true
-  cites: 2
+  cites: 3
   cites_source: Scholar
 - id: a016
-  cv_no: 16
+  cv_no: 17
   group: kci
   raw: '박한나, 박대민(2022). ESG 이슈에 관한 뉴스 빅데이터 분석 연구. <광고PR실학연구>. 15권 4호. 146-176. (교신 저자, KCI-IF 2021(2년): 1.6, 피인용: 25, 2023년 한국광고PR실학회 ‘올해의 논문상’)'
   role: 교신저자
@@ -475,7 +496,7 @@ articles:
   cites: 25
   cites_source: KCI
 - id: a017
-  cv_no: 17
+  cv_no: 18
   group: kci
   raw: '박대민, 이규탁(2022). 한류의 산업화, 금융화, 그리고 스타트업화: 한류와 K-POP 보도 21년치 뉴스 빅데이터 분석을 중심으로. <한국언론정보학보>. 112호, 7-66. (1저자, KCI-IF 2021(2년): 1.87, 피인용: 15)'
   role: 1저자
@@ -497,7 +518,7 @@ articles:
   cites: 15
   cites_source: KCI
 - id: a018
-  cv_no: 18
+  cv_no: 19
   group: kci
   raw: '박대민(2022). 미디어 인공지능: 컴퓨터 비전 분야 딥러닝 모델의 미디어 동영상 적용 가능성에 관한 연구. <커뮤니케이션이론>. 18권 1호, 111-154. (단독, KCI-IF 2021(2년): 1.96, 피인용: 15)'
   role: 단독
@@ -519,7 +540,7 @@ articles:
   cites: 15
   cites_source: KCI
 - id: a041
-  cv_no: 41
+  cv_no: 42
   group: other
   raw: 'You, J., Park, D., Song, J., & Suh, B. (2022). A labeling task design for supporting algorithmic needs: Facilitating worker diversity and reducing AI Bias. arXiv:2205.08076. (2저자, 비등재, 피인용: 0)'
   role: 2저자
@@ -534,7 +555,7 @@ articles:
   gs_cites: null
   in_scholar: false
 - id: a019
-  cv_no: 19
+  cv_no: 20
   group: kci
   raw: '박대민(2021). NFT 아트: 예술계의 탈중앙화와 흔적의 아우라. <한국언론정보학보>. 109권, 127-152. (단독, KCI-IF 2021(2년): 1.87, 피인용: 26)'
   role: 단독
@@ -556,7 +577,7 @@ articles:
   cites: 28
   cites_source: KCI
 - id: a020
-  cv_no: 20
+  cv_no: 21
   group: kci
   raw: '박대민(2020). 인공지능과 정보통치성: 인공지능과 자동화 사회에 대한 알고리듬 통치성의 비판적 확장으로서 정보통치성. <언론정보연구>. 57권 4호. 56-95. (단독, KCI-IF 2020(2년): 2.24, 피인용: 12)'
   role: 단독
@@ -580,7 +601,7 @@ articles:
   cites: 12
   cites_source: KCI
 - id: a021
-  cv_no: 21
+  cv_no: 22
   group: kci
   raw: 'Hong, S., Park, S., Park, D. & Oh, S.(2019). Geography of Hallyu Studies: Analysis of Academic Discourse on Hallyu in International Research. Korea Journal. 59(2). 111-143. (교신, A&HCI/SCOPUS, 피인용: 27)'
   role: 교신
@@ -601,7 +622,7 @@ articles:
   cites: 29
   cites_source: Scholar
 - id: a022
-  cv_no: 22
+  cv_no: 23
   group: kci
   raw: '박대민(2019). 시장 자유주의 통치성으로서 정보통치성: 스타트업 담론의 계보학적 분석. <한국언론학보>. 63권 2호, 177-209. (단독, KCI-IF 2019(2년): 1.88, 피인용: 5)'
   role: 단독
@@ -625,7 +646,7 @@ articles:
   cites: 5
   cites_source: KCI
 - id: a023
-  cv_no: 23
+  cv_no: 24
   group: kci
   raw: '박대민(2018). 미디어 블록체인의 크립토이코노믹스: 스팀잇 비판과 대안 모형. <사이버커뮤니케이션학보>. 35권 4호, 145-202. (단독, KCI-IF 2018(2년): 1.64, 피인용: 9)'
   role: 단독
@@ -649,7 +670,7 @@ articles:
   cites: 9
   cites_source: KCI
 - id: a024
-  cv_no: 24
+  cv_no: 25
   group: kci
   raw: '박대민, 서봉원, 김상현, 유재연, 송정우(2018). 유사도, 기사 공동 출현, 정보원에 기초한 뉴스 문장연결망 분석 알고리즘 제안. <커뮤니케이션이론>, 14권 3호. 5-57. (1저자, KCI-IF 2020(2년): 1.62, 피인용: 3)'
   role: 1저자
@@ -672,7 +693,7 @@ articles:
   cites: 3
   cites_source: KCI
 - id: a025
-  cv_no: 25
+  cv_no: 26
   group: kci
   raw: '홍석경, 박대민, 박소정(2017). 한류 연구의 지식연결망 분석. <한국언론학보>, 61권 6호. 318-353. (교신 저자, KCI-IF 2017(2년): 1.81, 피인용: 20)'
   role: 교신저자
@@ -690,12 +711,12 @@ articles:
   title_en: Knowledge Network Analysis on Hallyu Research
   title_en_source: KCI
   role_label: 교신저자
-  gs_cites: 13
+  gs_cites: 15
   in_scholar: true
   cites: 20
   cites_source: KCI
 - id: a027
-  cv_no: 27
+  cv_no: 28
   group: kci
   raw: 'Park, D., Kim, G., & On, B. (2016). Understanding the network fundamentals of the news sources associated with a specific topic. Information Sciences. 327, 32-52. (1저자, SCI Q1, JCR-IF 2016(2년): 4.832, 피인용: 11)'
   role: 1저자
@@ -714,7 +735,7 @@ articles:
   cites: 10
   cites_source: Scholar
 - id: a028
-  cv_no: 28
+  cv_no: 29
   group: kci
   raw: '박대민, 오세욱(2016). 방송 뉴스 빅데이터 분석의 가능성. <방송문화연구>, 28권 1호, 7-51. (1저자, KCI-IF 2016(2년): 1.95, 피인용: 12)'
   role: 1저자
@@ -737,7 +758,7 @@ articles:
   cites: 12
   cites_source: KCI
 - id: a042
-  cv_no: 42
+  cv_no: 43
   group: other
   raw: '김옥태, 박대민(2016). 뉴스 빅데이터 분석을 통해 본 아동 담론 10년. <통합인문학연구>, 8권 2호, 63-87. (교신, 비등재, 피인용: 0)'
   role: 교신
@@ -754,7 +775,7 @@ articles:
   cites: 0
   cites_source: Scholar
 - id: a043
-  cv_no: 43
+  cv_no: 44
   group: other
   raw: '박대민(2016). 신문의 미래: 빅데이터가 된 뉴스. <도서관>, 390호. 96-121. (단독, 비등재, 피인용: 0)'
   role: 단독
@@ -769,7 +790,7 @@ articles:
   gs_cites: null
   in_scholar: false
 - id: a031
-  cv_no: 31
+  cv_no: 32
   group: kci
   raw: '박대민, 박진우(2015). 양적 완화 정책에 대한 국내 언론 보도의 정보원 및 인용문 분석: 경제 저널리즘의 신자유주의적 경향에 대한 비판적 고찰. <한국언론학보>, 59권 1호, 37-61. (1저자, KCI-IF 2017(2년): 1.96, 피인용: 15)'
   role: 1저자
@@ -791,7 +812,7 @@ articles:
   cites: 15
   cites_source: KCI
 - id: a032
-  cv_no: 32
+  cv_no: 33
   group: kci
   raw: '박대민(2014). 시장 자유주의 통치성의 계보학: 1980년대 이후 선호하는 인간의 통치로서 금융통치성의 대두. <커뮤니케이션이론>, 10권 4호, 224-262. (단독, KCI-IF 2014(2년): 1.24, 피인용: 13)'
   role: 단독
@@ -813,7 +834,7 @@ articles:
   cites: 13
   cites_source: KCI
 - id: a033
-  cv_no: 33
+  cv_no: 34
   group: kci
   raw: '박대민, 김기남, 강남용, 서봉원, 하효지, 온병원(2014). 저널리즘 가치에 기초한 알고리즘을 이용한 뉴스의 시각화. <한국HCI학회 논문지>, 9권 2호, 5-12. (1저자, KCI-IF 2014(2년): 0.47, 피인용: 3)'
   role: 1저자
@@ -835,7 +856,7 @@ articles:
   cites: 3
   cites_source: Scholar
 - id: a034
-  cv_no: 34
+  cv_no: 35
   group: kci
   raw: '박대민, 최순욱(2014). 컴퓨터 게임에 나타난 통치 메커니즘의 표상: 전략 시뮬레이션게임 ‘삼국지 3’의 사례. <사이버커뮤니케이션학보>, 31권 3호, 53-94. (1저자, KCI-IF 2014(2년): 2.3, 피인용: 0)'
   role: 1저자
@@ -857,7 +878,7 @@ articles:
   cites: 0
   cites_source: Scholar
 - id: a035
-  cv_no: 35
+  cv_no: 36
   group: kci
   raw: '박대민(2014). 하버마스, 루만, 들뢰즈, 가타리의 이론을 통한 일반 대중매체 체계이론의 제안. <한국언론정보학보>, 67호, 119-151. (단독, KCI-IF 2014(2년): 1.47, 피인용: 3)'
   role: 단독
@@ -879,7 +900,7 @@ articles:
   cites: 3
   cites_source: KCI
 - id: a036
-  cv_no: 36
+  cv_no: 37
   group: kci
   raw: '박대민(2014). 뉴스 정보원 인용에서의 폭발성과 언론의 편향성. <커뮤니케이션 이론>, 10권 1호, 295-324. (단독, KCI-IF 2014(2년): 1.24, 피인용: 22)'
   role: 단독
@@ -901,7 +922,7 @@ articles:
   cites: 22
   cites_source: KCI
 - id: a037
-  cv_no: 37
+  cv_no: 38
   group: kci
   raw: '박대민(2014). 금융에 관한 문화연구를 위한 시론: 금융시장과 생활세계 간의 경계에 대한 탐구를 위하여. <한국언론학보>, 58권 1호, 95-122. (KCI-IF 2014(2년): 1.94, 피인용: 8)'
   cv_cites: 8
@@ -921,7 +942,7 @@ articles:
   cites: 8
   cites_source: Scholar
 - id: a039
-  cv_no: 39
+  cv_no: 40
   group: kci
   raw: '박대민, 이중식(2010). 사회적 과학기술 발전을 위한 새로운 시민참여모형: 온라인과학상점. <커뮤니케이션이론>, 6권 2호, 6-47. (1저자, KCI-IF 2010(2년): 1.9, 피인용: 9)'
   role: 1저자
@@ -938,7 +959,7 @@ articles:
   title_en: 'Online Science Shop: an Improved Participatory Model for Social Science and Technology'
   title_en_source: KCI
   role_label: 제1저자
-  gs_cites: 5
+  gs_cites: 6
   in_scholar: true
   cites: 9
   cites_source: KCI
@@ -2064,4 +2085,4 @@ conferences:
   in_scholar: false
 sources:
   kci: '2026-12-21'
-  scholar: '2026-12-05'
+  scholar: '2026-12-24'

@@ -184,7 +184,7 @@ def seed_scholar(path):
     for line in open(path, encoding="utf-8"):
         y, c, t = line.rstrip("\n").split("|", 2)
         papers.append({"title": t, "year": y, "cites": int(c)})
-    return {"stats": {"citations": 492, "citations_5y": 306, "h_index": 11, "h_index_5y": 9, "i10_index": 15, "i10_index_5y": 9}, "papers": papers}
+    return {"stats": {"citations": 499, "citations_5y": 311, "h_index": 11, "h_index_5y": 10, "i10_index": 15, "i10_index_5y": 10}, "papers": papers}
 
 def fetch_scholar():
     try:
