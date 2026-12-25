@@ -510,13 +510,13 @@ awards:
   text_zh: 广告PR实学会 年度论文奖(关于ESG议题的新闻大数据分析研究)
 - field: 논문
   year: '2018'
-  text: '<사이버커뮤니케이션학회> 신진학자 우수논문상 (시장 자유주의 통치성의 계보학: 스타트업 담론을 통해 본 정보통치성의 대두)'
+  text: '<사이버커뮤니케이션학회> 신진학자 우수논문상 (시장 자유주의 통치성으로서 정보통치성: 스타트업 담론의 계보학적 분석)'
   field_en: Paper
   field_ja: 論文
   field_zh: 论文
-  text_en: 'Early Career Scholar Excellent Paper Award, Cybercommunication Academic Society (A Genealogy of Market-Liberal Governmentality: The Rise of Information Governmentality through Startup Discourse)'
-  text_ja: サイバーコミュニケーション学会 新進学者優秀論文賞(市場自由主義統治性の系譜学:スタートアップ言説から見た情報統治性の台頭)
-  text_zh: 网络传播学会 新锐学者优秀论文奖(市场自由主义治理性的谱系学:从创业话语看信息治理性的兴起)
+  text_en: 'Early Career Scholar Excellent Paper Award, Cybercommunication Academic Society (Information Governmentality as Market-Liberal Governmentality: A Genealogical Analysis of Startup Discourse)'
+  text_ja: サイバーコミュニケーション学会 新進学者優秀論文賞(市場自由主義統治性としての情報統治性:スタートアップ言説の系譜学的分析)
+  text_zh: 网络传播学会 新锐学者优秀论文奖(作为市场自由主义治理性的信息治理性:创业话语的谱系学分析)
 - field: 논문
   year: '2014'
   text: '서울대학교 박사학위 우수논문상 (담론의 금융화: 서민주택담론으로 본 한국 금융통치성의 대두)'
@@ -1278,6 +1278,12 @@ projects:
   role_ja: 補助研究員
   role_zh: 助理研究员
 columns:
+- id: m014
+  raw: '박대민(2026.12). [미디어&AI 트렌드] 한국 언론의 AI 보도 분석. <신문과방송>. 서울: 한국언론진흥재단.'
+  authors: 박대민
+  date: '2026.12'
+  year: 2026
+  text: '[미디어&AI 트렌드] 한국 언론의 AI 보도 분석. <신문과방송>. 서울: 한국언론진흥재단.'
 - id: m001
   raw: '박대민(2023.1). [미디어포럼]. 2022 데이터저널리즘 코리아 컨퍼런스: 5회째 맞은 한국 데이터저널리즘 어워드, 아동∙여성∙소수자 인권에 주목. <신문과방송>. 서울: 한국언론진흥재단.'
   authors: 박대민

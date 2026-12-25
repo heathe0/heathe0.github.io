@@ -43,6 +43,11 @@ jobs:
       - name: Minify JS files
         run: |
           uglifyjs assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js -c -m -o assets/js/main.min.js
+      - name: Build research map data
+        # 논문·피인용 데이터가 바뀌면 연구지도도 함께 갱신된다
+        run: |
+          python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q pyyaml
+          /tmp/venv/bin/python scripts/build_graph.py
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v6.0.0

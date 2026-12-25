@@ -38,6 +38,7 @@ view_books: {ko: 저서·보고서 보기, en: Books and reports, ja: 著書・�
 # 메뉴
 nav_publications: {ko: 논문, en: Papers, ja: 論文, zh: 论文}
 nav_books: {ko: 저서·보고서, en: Books & Reports, ja: 著書・報告書, zh: 著作与报告}
+nav_map: {ko: 연구지도, en: Research Map, ja: 研究マップ, zh: 研究图谱}
 nav_talks: {ko: 학술발표·강연, en: Talks, ja: 学会発表・講演, zh: 学术报告与讲座}
 nav_projects: {ko: 연구과제, en: Projects, ja: 研究課題, zh: 科研项目}
 nav_teaching: {ko: 강의, en: Teaching, ja: 講義, zh: 教学}

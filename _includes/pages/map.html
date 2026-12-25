@@ -1,0 +1,95 @@
+{% comment %}연구지도. 문자열: _data/graph_i18n.yml, 데이터: assets/data/research-map-언어.json, 스크립트: assets/js/research-map.js{% endcomment %}
+{% assign L = page.lang | default: 'ko' %}{% assign u = site.data.graph_i18n.ui %}{% case L %}{% when 'en' %}{% assign n = 1 %}{% when 'ja' %}{% assign n = 2 %}{% when 'zh' %}{% assign n = 3 %}{% else %}{% assign n = 0 %}{% endcase %}
+<style>
+/* 이 페이지는 옆 단 없이 전체 폭을 쓴다. 색은 사이트 테마를 따른다 */
+#main .archive{float:none;width:100%;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+.kg{color-scheme:light;--bg:var(--global-bg-color);--ink:var(--global-text-color);line-height:1.55}
+html[data-theme="dark"] .kg{color-scheme:dark}
+.kg *{box-sizing:border-box;min-width:0}
+.kg{--f-ai:light-dark(#2563d6,#7aa7ff);--f-jai:light-dark(#d4460a,#ff9560);--f-news:light-dark(#0a7f73,#3fcdbb);--f-chain:light-dark(#7a3fc4,#bd93f5);--f-gov:light-dark(#b81d55,#ff7ba6);--f-cul:light-dark(#8a6800,#e0b93a);--ln:light-dark(#d9d9d4,#3a3a37);--soft:light-dark(#f3f3ef,#232321);--mut:light-dark(#5d5d58,#a9a9a2)}
+.kg h2{font-size:21px;line-height:1.3;margin:0 0 4px;border:0;padding:0}.kg label{margin:0;font-weight:400}.kg select,.kg input[type=search]{width:auto;margin:0;box-shadow:none}.kg button{margin:0}.kg dl{padding:0}.kg dt,.kg dd{font-weight:400}.kg li{margin:0}
+.kg p{margin:0;max-width:44em}
+.kg .mut{color:var(--mut);font-size:14px}
+.kg button,.kg select,.kg input[type=search]{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--ln);border-radius:6px;min-height:40px;padding:4px 12px}
+.kg input[type=search]{font-size:16px}
+.kg button{cursor:pointer}.kg :is(button,select,input,summary,a):focus-visible{outline:3px solid var(--f-ai);outline-offset:1px}
+.kg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.kg .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kg label{font-size:14px;color:var(--mut);display:flex;gap:6px;align-items:center}
+.kg .views{margin:18px 0 6px}
+.kg .views button{font-weight:600;min-height:44px}
+</style>
+<div class="kg" id="kg">
+  <div class="row views" role="group" aria-label="{{ u.views[n] }}" id="views">
+    <button data-v="paper">{{ u.v_paper[n] }}</button><button data-v="kw">{{ u.v_kw[n] }}</button><button data-v="au">{{ u.v_au[n] }}</button><button data-v="all">{{ u.v_all[n] }}</button>
+  </div>
+  <p class="mut" id="what"></p>
+
+<style>
+.kg .bar{margin:12px 0;gap:8px 14px}
+.kg .types button{min-height:36px;padding:2px 11px;font-size:14px;border-radius:18px}
+.kg .types svg{vertical-align:-1px;margin-right:4px}
+.kg .stage{display:grid;grid-template-columns:minmax(0,1fr) 300px;border:1px solid var(--ln);border-radius:8px;overflow:hidden}
+.kg .net{position:relative;height:min(68vh,640px);min-height:430px}
+.kg canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+.kg .zoom{position:absolute;right:10px;bottom:10px;display:flex;gap:6px}
+.kg .zoom button{min-width:40px;padding:4px 10px}
+.kg .cnt{position:absolute;left:12px;top:10px;font-size:14px;color:var(--mut);pointer-events:none}
+.kg .side{border-left:1px solid var(--ln);padding:14px 16px;font-size:15px;line-height:1.5;overflow:auto;height:min(68vh,640px);min-height:430px}
+.kg .side h3,.kg .tip h3{font-size:16px;line-height:1.4;margin:0 0 4px}
+.kg .side ul{list-style:none;margin:6px 0 0;padding:0}
+.kg .side li button{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--ln);border-radius:0;padding:7px 0;font-size:14px;line-height:1.4;min-height:36px;background:none}
+.kg .side li button:hover{text-decoration:underline}
+.kg dl{margin:8px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 10px;font-size:14px}
+.kg dt{color:var(--mut)}.kg dd{margin:0;overflow-wrap:anywhere}
+.kg .aw{font-weight:600}
+.kg .key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin:10px 0 0}
+.kg .key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px}
+.kg .tip{position:fixed;z-index:50;width:min(340px,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:1px solid var(--ink);border-radius:8px;padding:11px 14px;font-size:14px;line-height:1.5;pointer-events:none;box-shadow:0 6px 24px rgb(0 0 0/.22)}
+.kg .tip[hidden]{display:none}.kg .tip dl{margin-bottom:0}
+@media(max-width:860px){.kg .stage{grid-template-columns:minmax(0,1fr)}.kg .side{border-left:0;border-top:1px solid var(--ln);height:auto;min-height:0;max-height:420px}.kg .net{height:58vh;min-height:380px}}
+</style>
+  <div class="row bar types" role="group" aria-label="{{ u.kinds[n] }}" id="types"></div>
+  <div class="row bar">
+    <input type="search" id="q" placeholder="{{ u.search[n] }}" aria-label="{{ u.search[n] }}">
+    <label>{{ u.size[n] }} <select id="size"><option value="max">{{ u.s_max[n] }}</option><option value="kci">{{ u.s_kci[n] }}</option><option value="gs">{{ u.s_gs[n] }}</option><option value="count">{{ u.s_count[n] }}</option><option value="deg">{{ u.s_deg[n] }}</option></select></label>
+    <label id="basisL">{{ u.basis[n] }} <select id="basis"><option value="kw">{{ u.b_kw[n] }}</option><option value="au">{{ u.b_au[n] }}</option><option value="both">{{ u.b_both[n] }}</option></select></label>
+    <label>{{ u.role[n] }} <select id="role"><option value="">{{ u.r_all[n] }}</option><option value="단독">{{ u.r_solo[n] }}</option><option value="제1">{{ u.r_first[n] }}</option><option value="교신">{{ u.r_corr[n] }}</option></select></label>
+    <button id="award" aria-pressed="false">{{ u.award[n] }}</button>
+    <button id="ego" aria-pressed="false">{{ u.ego[n] }}</button>
+    <button id="dense" aria-pressed="false">{{ u.dense[n] }}</button>
+    <button id="time" aria-pressed="false">{{ u.time[n] }}</button>
+    <button id="reset">{{ u.reset[n] }}</button>
+  </div>
+  <div class="stage">
+    <div class="net" id="net"><canvas id="cv" role="img" aria-label="{{ u.aria[n] }}"></canvas><div class="cnt" id="cnt"></div>
+      <div class="zoom"><button id="zi" aria-label="{{ u.zin[n] }}">+</button><button id="zo" aria-label="{{ u.zout[n] }}">−</button><button id="zf">{{ u.zfit[n] }}</button></div></div>
+    <aside class="side" id="side" aria-live="polite"></aside>
+  </div>
+  <div class="key" id="key"></div>
+
+<style>
+.kg section{margin-top:34px}
+.kg .yr{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;margin-top:12px}
+.kg .yr svg,.kg #mx svg,.kg #kci svg,.kg #pc svg{display:block;width:100%;overflow:visible}
+.kg svg text{fill:var(--ink);font-size:13px}.kg svg .m{fill:var(--mut)}
+.kg .scroll{overflow-x:auto}
+.kg #mx .r{cursor:pointer}.kg #mx .r:hover text{text-decoration:underline}
+</style>
+  <section><h2>{{ u.h_period[n] }}</h2>
+    <p class="mut">{{ u.p_period[n] }}</p>
+    <div class="yr"><div class="row" style="flex-direction:column;align-items:stretch"><button id="play">{{ u.play[n] }}</button><span id="range" style="text-align:center;font-size:15px"></span></div><div id="hist"></div></div>
+  </section>
+  <section><h2>{{ u.h_mx[n] }}</h2>
+    <p class="mut">{{ u.p_mx[n] }}</p>
+    <div class="scroll" id="mx"></div></section>
+  <section><h2>{{ u.h_pc[n] }}</h2>
+    <p class="mut" id="pcNote"></p><div class="key" id="pcKey" style="margin:8px 0"></div><div id="pc"></div></section>
+  <section><h2>{{ u.h_kci[n] }}</h2>
+    <p class="mut" id="kciNote"></p><div id="kci"></div></section>
+
+  <div class="tip" id="tip" hidden></div>
+</div>
+<script src="{{ '/assets/js/d3.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/research-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script>fetch("{{ '/assets/data/research-map-' | append: L | append: '.json' | relative_url }}?v={{ site.time | date: '%s' }}").then(function(r){return r.json()}).then(researchMap);</script>

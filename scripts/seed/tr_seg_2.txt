@@ -68,3 +68,4 @@ AI시대 우리 아이가 갖춰야 할 역량 ||| Competencies Our Children Nee
 언론사를 위한 AI 검색의 이해 ||| Understanding AI Search for News Organizations ||| 報道機関のためのAI検索の理解 ||| 面向媒体机构的AI搜索入门
 한국신문협회 디지털 혁신을 통한 저널리즘 역량 강화 실무연수 ||| Practical Training on Strengthening Journalism Capacity through Digital Innovation, Korea Newspaper Association ||| 한국신문협회 デジタル革新によるジャーナリズム力量強化実務研修 ||| 한국신문협회 通过数字创新增强新闻业能力实务培训
 미디어 인공지능 ||| Media Artificial Intelligence ||| メディア人工知能 ||| 媒体人工智能
+[미디어&AI 트렌드] 한국 언론의 AI 보도 분석 ||| [Media & AI Trends] An Analysis of AI Coverage in Korean News Media ||| [メディア&AIトレンド] 韓国メディアのAI報道分析 ||| [媒体与AI趋势] 韩国媒体的人工智能报道分析

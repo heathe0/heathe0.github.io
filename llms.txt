@@ -6,6 +6,7 @@
 - [홈](https://heathe0.github.io/): 소개와 최근 3년 논문
 - [논문](https://heathe0.github.io/publications/): 학술논문 전체와 피인용
 - [저서·보고서](https://heathe0.github.io/books/): 단행본과 연구보고서
+- [연구지도](https://heathe0.github.io/map/): 논문·키워드·공저자 연결망. 데이터(JSON): https://heathe0.github.io/assets/data/research-map-ko.json
 - [CV](https://heathe0.github.io/cv/): 학력, 경력, 연구 분야
 - [연구과제](https://heathe0.github.io/projects/)
 - [학술활동](https://heathe0.github.io/activities/)
@@ -16,6 +17,7 @@
 - [Home](https://heathe0.github.io/en/): profile and papers from the last three years
 - [Publications](https://heathe0.github.io/en/publications/)
 - [Books and reports](https://heathe0.github.io/en/books/)
+- [Research map](https://heathe0.github.io/en/map/): paper, keyword and co-author networks
 - [CV](https://heathe0.github.io/en/cv/)
 - [Projects](https://heathe0.github.io/en/projects/)
 - [Activities](https://heathe0.github.io/en/activities/)
@@ -26,12 +28,14 @@
 - [ホーム](https://heathe0.github.io/ja/)
 - [論文](https://heathe0.github.io/ja/publications/)
 - [著書・報告書](https://heathe0.github.io/ja/books/)
+- [研究マップ](https://heathe0.github.io/ja/map/)
 - [履歴書](https://heathe0.github.io/ja/cv/)
 
 ## 中文
 - [主页](https://heathe0.github.io/zh/)
 - [论文](https://heathe0.github.io/zh/publications/)
 - [著作与报告](https://heathe0.github.io/zh/books/)
+- [研究图谱](https://heathe0.github.io/zh/map/)
 - [简历](https://heathe0.github.io/zh/cv/)
 
 ## 외부 프로필
