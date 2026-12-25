@@ -8,7 +8,6 @@ ui:
   kinds: [항목 종류, Item types, 項目の種類, 条目类型]
   search: [제목·저자·키워드 검색, "Search title, author, keyword", タイトル・著者・キーワード検索, 搜索标题、作者、关键词]
   size: [크기, Size, 大きさ, 大小]
-  s_max: [피인용 (KCI·Scholar 중 큰 값), Citations (higher of KCI and Scholar), 被引用数 (KCIとScholarの大きい方), 被引次数 (KCI与Scholar取大)]
   s_kci: [피인용 (KCI), Citations (KCI), 被引用数 (KCI), 被引次数 (KCI)]
   s_gs: [피인용 (Google Scholar), Citations (Google Scholar), 被引用数 (Google Scholar), 被引次数 (Google Scholar)]
   s_count: [항목 수, Number of items, 項目数, 条目数]

@@ -5,8 +5,8 @@ const EGO='박대민',TY=['국문 논문','영어 논문','저서·연구서','�
 const SH={'국문 논문':'circle','영어 논문':'hex','저서·연구서':'square','보고서·북챕터':'diamond','학술대회 발표':'triangle','초청 강연':'down','매체 기고':'cross','학위논문':'star'};
 const items=D.items,byId=new Map(items.map(d=>[d.id,d]));
 const Y0=d3.min(items,d=>d.year),Y1=d3.max(items,d=>d.year),years=d3.range(Y0,Y1+1);
-const cite=(d,m)=>m==='kci'?d.kci||0:m==='gs'?d.gs||0:Math.max(d.kci||0,d.gs||0);
-const init=()=>({view:'paper',types:new Set(TY.slice(0,4)),a:Y0,b:Y1,q:'',kw:null,size:'max',basis:'kw',role:'',award:false,ego:true,dense:false,time:false});
+const cite=(d,m)=>(m==='kci'?d.kci:d.gs)||0;
+const init=()=>({view:'paper',types:new Set(TY.slice(0,4)),a:Y0,b:Y1,q:'',kw:null,size:'gs',basis:'kw',role:'',award:false,ego:true,dense:false,time:false});
 let S=init(),sel=null,hov=null,G={nodes:[],links:[]},adj=new Map(),timer=null;
 const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
@@ -14,11 +14,11 @@ const U=D.ui,nm=x=>D.names[x]||x,ty=t=>D.types[t]||t,tx=(k,o={})=>(U[k]||'').rep
 /* 주소에 필터 상태를 남긴다 */
 const Q0=init();
 function toURL(){const q=new URLSearchParams();if(S.view!==Q0.view)q.set('view',S.view);if([...S.types].join()!==[...Q0.types].join())q.set('types',TY.map((t,i)=>S.types.has(t)?i:'').filter(x=>x!=='').join('.'));
-  if(S.a!==Y0||S.b!==Y1)q.set('years',S.a+'-'+S.b);for(const k of['q','kw','role'])if(S[k])q.set(k,S[k]);if(S.size!==(S.view==='kw'||S.view==='au'?'count':'max'))q.set('size',S.size);if(S.basis!=='kw')q.set('basis',S.basis);
+  if(S.a!==Y0||S.b!==Y1)q.set('years',S.a+'-'+S.b);for(const k of['q','kw','role'])if(S[k])q.set(k,S[k]);if(S.size!==(S.view==='kw'||S.view==='au'?'count':'gs'))q.set('size',S.size);if(S.basis!=='kw')q.set('basis',S.basis);
   for(const k of['award','dense','time'])if(S[k])q.set(k,1);if(!S.ego)q.set('ego',0);const s=q.toString();try{history.replaceState(null,'',location.pathname+(s?'?'+s:''))}catch(e){}}
-function fromURL(){const q=new URLSearchParams(location.search),v=q.get('view');if(['paper','kw','au','all'].includes(v)){S.view=v;S.size=v==='kw'||v==='au'?'count':'max'}
+function fromURL(){const q=new URLSearchParams(location.search),v=q.get('view');if(['paper','kw','au','all'].includes(v)){S.view=v;S.size=v==='kw'||v==='au'?'count':'gs'}
   if(q.has('types'))S.types=new Set(q.get('types').split('.').filter(x=>x!=='').map(i=>TY[+i]).filter(Boolean));const y=(q.get('years')||'').match(/^(\d{4})-(\d{4})$/);if(y){S.a=Math.max(Y0,Math.min(Y1,+y[1]));S.b=Math.max(S.a,Math.min(Y1,+y[2]))}
-  S.q=q.get('q')||'';if(D.kwField[q.get('kw')])S.kw=q.get('kw');if(['단독','제1','교신'].includes(q.get('role')))S.role=q.get('role');if(['max','kci','gs','count','deg'].includes(q.get('size')))S.size=q.get('size');if(['au','both'].includes(q.get('basis')))S.basis=q.get('basis');
+  S.q=q.get('q')||'';if(D.kwField[q.get('kw')])S.kw=q.get('kw');if(['단독','제1','교신'].includes(q.get('role')))S.role=q.get('role');if(['gs','kci','count','deg'].includes(q.get('size')))S.size=q.get('size');if(['au','both'].includes(q.get('basis')))S.basis=q.get('basis');
   for(const k of['award','dense','time'])if(q.get(k)==='1')S[k]=true;if(q.get('ego')==='0')S.ego=false}
 /* ---- 필터 ---- */
 const match=(d,noYear)=>S.types.has(d.t)&&(noYear||d.year>=S.a&&d.year<=S.b)&&(!S.award||d.aw)&&(!S.role||(d.rc||'').includes(S.role))
@@ -44,7 +44,7 @@ function build(){
   if(S.view==='paper'&&!S.dense){const m=new Map();links.forEach(e=>[e.source,e.target].forEach(i=>(m.get(i)||m.set(i,[]).get(i)).push(e)));
     const keep=new Set();for(const l of m.values()){l.sort((x,y)=>y.w-x.w);const cut=l[Math.min(3,l.length)-1].w-1e-9;l.forEach(e=>e.w>=cut&&keep.add(e))}links=links.filter(e=>keep.has(e))}
   const nodes=[...N.values()],deg=new Map();links.forEach(e=>[e.source,e.target].forEach(i=>deg.set(i,(deg.get(i)||0)+1)));
-  for(const o of nodes){o.deg=deg.get(o.id)||0;const m=S.size==='kci'||S.size==='gs'?S.size:'max';
+  for(const o of nodes){o.deg=deg.get(o.id)||0;const m=S.size==='kci'?'kci':'gs';
     o.c=o.k==='item'?cite(o.d,m):d3.sum(o.list,d=>cite(d,m));
     const v=S.size==='deg'?o.deg:S.size==='count'?(o.k==='item'?null:o.n):o.c;
     o.v=v;o.r=v===null?6:o.k==='item'?4+(S.size==='deg'?1.5:2.1)*Math.sqrt(v):4+(S.size==='count'?3:S.size==='deg'?2.4:1.2)*Math.sqrt(v)}
@@ -104,7 +104,7 @@ function draw(){
   cx.globalAlpha=1}
 
 /* ---- 팝업·상세 ---- */
-const cit=d=>[d.kci!=null?`KCI ${d.kci}`:'',d.gs!=null?`Scholar ${d.gs}`:''].filter(Boolean).join(', ');
+const cit=d=>[d.gs!=null?`Scholar ${d.gs}`:'',d.kci!=null?`KCI ${d.kci}`:''].filter(Boolean).join(', ');
 function info(d,full){const r=(a,b)=>b?`<dt>${a}</dt><dd>${b}</dd>`:'';
   return`<h3>${esc(d.title)}</h3>${d.en?`<div class="mut">${esc(d.en)}</div>`:''}<dl>${r(U.d_kind,esc(ty(d.t))+(d.role?', '+esc(d.role):''))}${r(U.d_au,esc(d.au.map(nm).join(', ')))}${r(U.d_year,d.forth?U.forth:esc(d.date||d.year))}${r(U.d_venue,esc(d.venue))}${r(U.d_cite,cit(d))}${r(U.d_if,esc(d.impact))}${r(U.d_kw,esc((d.kw||[]).map(nm).join(', ')))}${r(U.d_aw,d.aw&&`<span class="aw">${d.aw.map(esc).join('<br>')}</span>`)}${r(U.d_pj,d.pj&&d.pj.map(esc).join('<br>'))}</dl>${full?`<div class="row">${d.kciUrl?`<a href="${esc(d.kciUrl)}" target="_blank" rel="noopener">KCI</a>`:''}${d.doi?`<a href="https://doi.org/${esc(d.doi)}" target="_blank" rel="noopener">DOI</a>`:''}</div>`:''}`}
 function group(o){const y=d3.extent(o.list,d=>d.year),c=d3.rollups(o.list,v=>v.length,d=>d.t);
@@ -119,7 +119,7 @@ function side(){const o=sel&&node(sel);
     if(S.view==='paper'&&e.length)h+=`<p style="margin-top:10px;font-weight:600">${U.linked}</p><ul>${e.map(e=>{const p=e.source.id===sel?e.target:e.source;return`<li><button data-id="${esc(p.id)}">${p.year} ${esc(p.name)}<br><span class="mut">${tx('shared',{k:esc([...new Set(e.why)].map(nm).join(', '))})}</span></button></li>`}).join('')}</ul>`}
   $('side').innerHTML=`<button id="unsel" style="float:right;min-height:32px;padding:0 10px;margin:0 0 6px 8px">${U.close}</button>`+h;$('side').scrollTop=0}
 $('side').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='unsel')sel=null;else if(b.dataset.id)sel=b.dataset.id;
-  else if(b.dataset.item){sel=b.dataset.item;if(!node(sel)){S.view='paper';S.size='max';auto=true;update(.8);return}}side();draw()};
+  else if(b.dataset.item){sel=b.dataset.item;if(!node(sel)){S.view='paper';S.size='gs';auto=true;update(.8);return}}side();draw()};
 const hit=(ev)=>{const[x,y]=d3.pointer(ev,cv);let best=null,bd=1e9;for(const o of G.nodes){const dx=T.applyX(o.x)-x,dy=T.applyY(o.y)-y,d=Math.hypot(dx,dy)-o.r*Math.max(.55,Math.min(1.5,T.k));if(d<6&&d<bd){bd=d;best=o}}return best};
 const tip=$('tip'),tw=document.createElement('div');tw.className='kg';tw.append(tip);document.body.append(tw);
 cv.addEventListener('pointermove',ev=>{if(ev.pointerType==='touch'||ev.buttons)return;const o=hit(ev),id=o?.id||null;cv.style.cursor=o?'pointer':'grab';
@@ -151,11 +151,11 @@ function kci(){const el=$('kci'),E=Object.entries(D.kciYear).map(([y,n])=>[+y,n]
   $('kciNote').textContent=U.p_kci}
 
 const TONE=['var(--ink)','var(--f-ai)','var(--f-news)','var(--f-cul)','var(--f-chain)','var(--f-jai)','var(--mut)','var(--f-gov)'];
-function pubCite(){const m=S.size==='kci'||S.size==='gs'?S.size:'max',F=items.filter(d=>match(d,true)&&cite(d,m)),el=$('pc'),w=el.clientWidth,h=210,t=TY.filter(t=>F.some(d=>d.t===t));
+function pubCite(){const m=S.size==='kci'?'kci':'gs',F=items.filter(d=>match(d,true)&&cite(d,m)),el=$('pc'),w=el.clientWidth,h=210,t=TY.filter(t=>F.some(d=>d.t===t));
   if(!F.length){el.innerHTML='';$('pcNote').textContent=U.none_c;return}
   const e=d3.extent(F,d=>d.year),ys=d3.range(e[0],e[1]+1),x=d3.scaleBand(ys,[0,w]).padding(.2),R=d3.rollup(F,v=>d3.sum(v,d=>cite(d,m)),d=>d.year,d=>d.t),tot=y=>d3.sum(R.get(y)?.values()||[]),y=d3.scaleLinear([0,d3.max(ys,tot)],[0,160]);
   el.innerHTML=`<svg height="${h+30}" viewBox="0 -30 ${w} ${h+30}"><text x="0" y="-12" style="font-size:16px;font-weight:600">${tx('total',{n:d3.sum(F,d=>cite(d,m))})}</text>${ys.map((Y,i)=>{let b=188;const c=x(Y)+x.bandwidth()/2,n=tot(Y);return t.map(k=>{const v=R.get(Y)?.get(k)||0;if(!v)return'';b-=y(v);return`<rect x="${x(Y)}" y="${b}" width="${x.bandwidth()}" height="${y(v)}" fill="${TONE[TY.indexOf(k)]}" opacity="${Y>=S.a&&Y<=S.b?1:.25}"><title>${Y} ${esc(ty(k))}: ${v}</title></rect>`}).join('')+(n&&x.bandwidth()>13?`<text x="${c}" y="${b-5}" text-anchor="middle">${n}</text>`:'')+((ys.at(-1)-Y)%(w<560?3:1)?'':`<text class="m" x="${c}" y="206" text-anchor="middle">${w<760?"’"+String(Y).slice(2):Y}</text>`)}).join('')}</svg>`;
-  $('pcNote').textContent=m==='max'?'':U['s_'+m];
+  $('pcNote').textContent=U['s_'+m];
   $('pcKey').innerHTML=t.map(k=>`<span><i style="background:${TONE[TY.indexOf(k)]}"></i>${esc(ty(k))} ${d3.sum(F.filter(d=>d.t===k),d=>cite(d,m))}</span>`).join('')}
 /* ---- 화면 갱신 ---- */
 const WHAT={paper:()=>tx('w_paper',{x:U['x_'+S.basis],y:U['y_'+S.basis]})+(S.dense?'':' '+U.w_strong),kw:()=>U.w_kw,au:()=>U.w_au,all:()=>U.w_all};
@@ -170,7 +170,7 @@ function stop(){if(timer){clearInterval(timer);timer=null;$('play').textContent=
 const mini=t=>`<svg width="12" height="12" viewBox="-7 -7 14 14" aria-hidden="true"><path fill="currentColor" d="${({circle:'M-6,0a6,6 0 1,0 12,0a6,6 0 1,0-12,0',hex:'M6,0L3,5.2L-3,5.2L-6,0L-3-5.2L3-5.2Z',square:'M-5-5H5V5H-5Z',diamond:'M0-7L7,0L0,7L-7,0Z',triangle:'M0-6L6,5H-6Z',down:'M0,6L6-5H-6Z',cross:'M-2-6H2V-2H6V2H2V6H-2V2H-6V-2H-2Z',star:'M0-7L2-2L7-2L3,1L5,6L0,3L-5,6L-3,1L-7-2L-2-2Z'})[SH[t]]}"/></svg>`;
 $('types').innerHTML=TY.map(t=>`<button data-t="${t}">${mini(t)}${esc(ty(t))} ${items.filter(d=>d.t===t).length}</button>`).join('');
 $('types').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.types.has(b.dataset.t)?S.types.delete(b.dataset.t):S.types.add(b.dataset.t);auto=true;update()};
-$('views').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.view=b.dataset.v;S.size=S.view==='kw'||S.view==='au'?'count':'max';sel=null;auto=true;update(1)};
+$('views').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.view=b.dataset.v;S.size=S.view==='kw'||S.view==='au'?'count':'gs';sel=null;auto=true;update(1)};
 for(const k of['size','basis','role'])$(k).onchange=e=>{S[k]=e.target.value;auto=true;update(.5)};
 let qt;$('q').oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{S.q=e.target.value.trim();auto=true;update(.5)},220)};
 for(const k of['award','ego','dense','time'])$(k).onclick=()=>{S[k]=!S[k];auto=true;update(.9)};
