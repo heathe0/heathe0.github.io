@@ -15,10 +15,8 @@ python3 scripts/make-og-image.py
 Requirements:
 
 - Python 3 with [Pillow](https://python-pillow.org) (`pip install Pillow`)
-- A TrueType font; defaults to DejaVu Sans (`/usr/share/fonts/truetype/dejavu`),
+- A Korean font; defaults to Noto Sans CJK (`/usr/share/fonts/opentype/noto`),
   override with the `FONT_DIR` environment variable
-- The site favicon at `images/favicon-512x512.png` (already in the template);
-  it is composited as the card logo
 
 The output is byte-reproducible for a given Pillow/font version and is committed
 to the repo, so the build itself does not need Pillow.
