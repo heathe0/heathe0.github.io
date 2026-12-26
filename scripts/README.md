@@ -5,7 +5,7 @@ Utility scripts for the Academic Pages template.
 ## `make-og-image.py`
 
 Generates the default Open Graph / social preview image at
-`images/og-image.png` (1200x630 PNG) used by `_includes/seo.html` when a page
+`images/og-image-ko.png` and `images/og-image-en.png` (1200x630 PNG) used by `_includes/seo.html` when a page
 does not define its own header image.
 
 ```
