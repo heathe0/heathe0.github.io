@@ -48,6 +48,8 @@ ui:
   side_h: [노드를 가리키거나 누르세요, Point at or select a node, ノードを指すか押してください, 请指向或点击节点]
   side_p: ["가리키면 정보가 뜨고, 누르면 여기에 고정됩니다. 확대는 Ctrl+휠이나 +, − 버튼입니다.", "Point to see details; select to keep them here. Zoom with Ctrl+wheel or the + and − buttons.", "指すと情報が表示され、押すとここに固定されます。拡大はCtrl+ホイールか+、−ボタンです。", "指向时显示信息,点击则固定在此。用Ctrl+滚轮或+、−按钮缩放。"]
   top: [크기 순 상위 노드, Largest nodes, 大きさ上位のノード, 最大的节点]
+  top_st: [연결 강도 순 상위 노드, Top nodes by tie strength, 紐帯の強さ上位のノード, 连接强度最高的节点]
+  p_st: ["연결 강도(tie strength)는 두 사람이 함께 쓴 항목 수이며, 노드별로 모두 더한 값입니다.", "Tie strength is the number of items two people wrote together, summed over each node's ties.", "紐帯の強さ(tie strength)は二人が共に書いた項目数で、ノードごとに合計した値です。", "连接强度(tie strength)为两人共同撰写的条目数,按节点求和。"]
   close: [닫기, Close, 閉じる, 关闭]
   linked: [이어진 항목, Linked items, つながる項目, 相连条目]
   shared: ["공유: {k}", "Shared: {k}", "共有: {k}", "共享: {k}"]

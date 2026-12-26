@@ -44,7 +44,8 @@ function build(){
   if(S.view==='paper'&&!S.dense){const m=new Map();links.forEach(e=>[e.source,e.target].forEach(i=>(m.get(i)||m.set(i,[]).get(i)).push(e)));
     const keep=new Set();for(const l of m.values()){l.sort((x,y)=>y.w-x.w);const cut=l[Math.min(3,l.length)-1].w-1e-9;l.forEach(e=>e.w>=cut&&keep.add(e))}links=links.filter(e=>keep.has(e))}
   const nodes=[...N.values()],deg=new Map();links.forEach(e=>[e.source,e.target].forEach(i=>deg.set(i,(deg.get(i)||0)+1)));
-  for(const o of nodes){o.deg=deg.get(o.id)||0;const m=S.size==='kci'?'kci':'gs';
+  const st=new Map();links.forEach(e=>[e.source,e.target].forEach(i=>st.set(i,(st.get(i)||0)+e.w)));
+  for(const o of nodes){o.deg=deg.get(o.id)||0;o.st=st.get(o.id)||0; /* st: 연결 강도(tie strength) 합 */const m=S.size==='kci'?'kci':'gs';
     o.c=o.k==='item'?cite(o.d,m):d3.sum(o.list,d=>cite(d,m));
     const v=S.size==='deg'?o.deg:S.size==='count'?(o.k==='item'?null:o.n):o.c;
     o.v=v;o.r=v===null?6:o.k==='item'?4+(S.size==='deg'?1.5:2.1)*Math.sqrt(v):4+(S.size==='count'?3:S.size==='deg'?2.4:1.2)*Math.sqrt(v)}
@@ -111,8 +112,8 @@ function group(o){const y=d3.extent(o.list,d=>d.year),c=d3.rollups(o.list,v=>v.l
   return`<h3>${esc(o.name)}</h3><dl><dt>${U.d_kind}</dt><dd>${o.k==='kw'?U.n_kw+', '+esc(D.fields[o.f]):U.n_au}</dd><dt>${U.d_n}</dt><dd>${tx('sum',{n:o.n,k:c.map(([t,n])=>esc(ty(t))+' '+n).join(', ')})}</dd><dt>${U.d_span}</dt><dd>${y[0]===y[1]?y[0]:y.join('–')}</dd><dt>${U.d_csum}</dt><dd>${d3.sum(o.list,d=>cite(d,S.size))}</dd></dl>`}
 const node=id=>G.nodes.find(o=>o.id===id);
 function side(){const o=sel&&node(sel);
-  if(!o){const top=G.nodes.slice().sort((a,b)=>(b.v??b.c)-(a.v??a.c)).slice(0,8);
-    $('side').innerHTML=`<h3>${U.side_h}</h3><p class="mut">${U.side_p}</p><p style="margin-top:12px;font-weight:600">${U.top}</p><ul>${top.map(o=>`<li><button data-id="${esc(o.id)}">${esc(o.name)} <span class="mut">${o.v??o.c}</span></button></li>`).join('')}</ul>`;return}
+  if(!o){const ts=S.view==='au',val=o=>ts?o.st:o.v??o.c,top=G.nodes.slice().sort((a,b)=>val(b)-val(a)||b.n-a.n).slice(0,8);
+    $('side').innerHTML=`<h3>${U.side_h}</h3><p class="mut">${U.side_p}</p><p style="margin-top:12px;font-weight:600">${ts?U.top_st:U.top}</p>${ts?`<p class="mut">${U.p_st}</p>`:''}<ul>${top.map(o=>`<li><button data-id="${esc(o.id)}">${esc(o.name)} <span class="mut">${val(o)}</span></button></li>`).join('')}</ul>`;return}
   let h=o.k==='item'?info(o.d,true):group(o);
   if(o.k!=='item')h+=`<ul>${o.list.slice().sort((a,b)=>b.year-a.year).map(d=>`<li><button data-item="${esc(d.id)}">${d.year} ${esc(d.title)}</button></li>`).join('')}</ul>`;
   else{const e=G.links.filter(e=>e.source.id===sel||e.target.id===sel).sort((a,b)=>b.w-a.w);
